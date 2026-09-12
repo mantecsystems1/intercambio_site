@@ -86,6 +86,13 @@ class RemoteMediaProcessor {
         return `${this.getPublicMediaPrefix()}/thumbnails`;
     }
 
+    getPublicMediumPrefix() {
+        if (this.config.mediumPath && String(this.config.mediumPath).startsWith('/')) {
+            return this.config.mediumPath.replace(/\/$/, '');
+        }
+        return `${this.getPublicMediaPrefix()}/medium`;
+    }
+
     generateServerUrl(relativePath) {
         const baseUrl = (this.config.baseUrl || `http://localhost:${this.config.port}`).replace(/\/$/, '');
         const mediaPath = this.getPublicMediaPrefix();
@@ -96,7 +103,18 @@ class RemoteMediaProcessor {
     generateThumbnailUrl(relativePath) {
         const baseUrl = (this.config.baseUrl || `http://localhost:${this.config.port}`).replace(/\/$/, '');
         const thumbnailsPath = this.getPublicThumbnailsPrefix();
-        return `${baseUrl}${thumbnailsPath}/${this.encodeUrlPathSegments(relativePath)}`;
+        const targetPath = relativePath.replace(/\.[^/.]+$/, '.jpg');
+        return `${baseUrl}${thumbnailsPath}/${this.encodeUrlPathSegments(targetPath)}`;
+    }
+
+    generateMediumUrl(relativePath, type) {
+        if (type === 'video') {
+            return this.generateServerUrl(relativePath);
+        }
+        const baseUrl = (this.config.baseUrl || `http://localhost:${this.config.port}`).replace(/\/$/, '');
+        const mediumPath = this.getPublicMediumPrefix();
+        const targetPath = relativePath.replace(/\.[^/.]+$/, '.jpg');
+        return `${baseUrl}${mediumPath}/${this.encodeUrlPathSegments(targetPath)}`;
     }
 
     // Processa uma pasta específica
@@ -126,12 +144,14 @@ class RemoteMediaProcessor {
         const relativePath = path.relative(this.config.mediaPath, filePath);
         const stats = fs.statSync(filePath);
         
+        const type = this.getMediaType(filename);
         const mediaItem = {
             src: this.generateServerUrl(relativePath),
             thumb: this.generateThumbnailUrl(relativePath),
+            medium: this.generateMediumUrl(relativePath, type),
             filename: filename,
             device: this.detectDevice(filename),
-            type: this.getMediaType(filename),
+            type,
             category: category,
             size: stats.size,
             date: this.extractDate(filename) || stats.mtime,
@@ -297,6 +317,7 @@ class RemoteMediaProcessor {
         const frontendConfig = {
             mediaBaseUrl: `${baseUrl}/${publicPrefix}`,
             useThumbnails: true,
+            useMediumImages: true,
             server: {
                 baseUrl: `http://localhost:${this.config.port}`,
                 mediaPath: this.config.mediaPath,

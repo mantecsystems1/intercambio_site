@@ -1,0 +1,1691 @@
+{
+  "city": "boston",
+  "itemsPerPage": 20,
+  "totalItems": 2904,
+  "totalPages": 146,
+  "pages": [
+    {
+      "page": 1,
+      "path": "/data/boston/pages/page-1.json",
+      "count": 20
+    },
+    {
+      "page": 2,
+      "path": "/data/boston/pages/page-2.json",
+      "count": 20
+    },
+    {
+      "page": 3,
+      "path": "/data/boston/pages/page-3.json",
+      "count": 20
+    },
+    {
+      "page": 4,
+      "path": "/data/boston/pages/page-4.json",
+      "count": 20
+    },
+    {
+      "page": 5,
+      "path": "/data/boston/pages/page-5.json",
+      "count": 20
+    },
+    {
+      "page": 6,
+      "path": "/data/boston/pages/page-6.json",
+      "count": 20
+    },
+    {
+      "page": 7,
+      "path": "/data/boston/pages/page-7.json",
+      "count": 20
+    },
+    {
+      "page": 8,
+      "path": "/data/boston/pages/page-8.json",
+      "count": 20
+    },
+    {
+      "page": 9,
+      "path": "/data/boston/pages/page-9.json",
+      "count": 20
+    },
+    {
+      "page": 10,
+      "path": "/data/boston/pages/page-10.json",
+      "count": 20
+    },
+    {
+      "page": 11,
+      "path": "/data/boston/pages/page-11.json",
+      "count": 20
+    },
+    {
+      "page": 12,
+      "path": "/data/boston/pages/page-12.json",
+      "count": 20
+    },
+    {
+      "page": 13,
+      "path": "/data/boston/pages/page-13.json",
+      "count": 20
+    },
+    {
+      "page": 14,
+      "path": "/data/boston/pages/page-14.json",
+      "count": 20
+    },
+    {
+      "page": 15,
+      "path": "/data/boston/pages/page-15.json",
+      "count": 20
+    },
+    {
+      "page": 16,
+      "path": "/data/boston/pages/page-16.json",
+      "count": 20
+    },
+    {
+      "page": 17,
+      "path": "/data/boston/pages/page-17.json",
+      "count": 20
+    },
+    {
+      "page": 18,
+      "path": "/data/boston/pages/page-18.json",
+      "count": 20
+    },
+    {
+      "page": 19,
+      "path": "/data/boston/pages/page-19.json",
+      "count": 20
+    },
+    {
+      "page": 20,
+      "path": "/data/boston/pages/page-20.json",
+      "count": 20
+    },
+    {
+      "page": 21,
+      "path": "/data/boston/pages/page-21.json",
+      "count": 20
+    },
+    {
+      "page": 22,
+      "path": "/data/boston/pages/page-22.json",
+      "count": 20
+    },
+    {
+      "page": 23,
+      "path": "/data/boston/pages/page-23.json",
+      "count": 20
+    },
+    {
+      "page": 24,
+      "path": "/data/boston/pages/page-24.json",
+      "count": 20
+    },
+    {
+      "page": 25,
+      "path": "/data/boston/pages/page-25.json",
+      "count": 20
+    },
+    {
+      "page": 26,
+      "path": "/data/boston/pages/page-26.json",
+      "count": 20
+    },
+    {
+      "page": 27,
+      "path": "/data/boston/pages/page-27.json",
+      "count": 20
+    },
+    {
+      "page": 28,
+      "path": "/data/boston/pages/page-28.json",
+      "count": 20
+    },
+    {
+      "page": 29,
+      "path": "/data/boston/pages/page-29.json",
+      "count": 20
+    },
+    {
+      "page": 30,
+      "path": "/data/boston/pages/page-30.json",
+      "count": 20
+    },
+    {
+      "page": 31,
+      "path": "/data/boston/pages/page-31.json",
+      "count": 20
+    },
+    {
+      "page": 32,
+      "path": "/data/boston/pages/page-32.json",
+      "count": 20
+    },
+    {
+      "page": 33,
+      "path": "/data/boston/pages/page-33.json",
+      "count": 20
+    },
+    {
+      "page": 34,
+      "path": "/data/boston/pages/page-34.json",
+      "count": 20
+    },
+    {
+      "page": 35,
+      "path": "/data/boston/pages/page-35.json",
+      "count": 20
+    },
+    {
+      "page": 36,
+      "path": "/data/boston/pages/page-36.json",
+      "count": 20
+    },
+    {
+      "page": 37,
+      "path": "/data/boston/pages/page-37.json",
+      "count": 20
+    },
+    {
+      "page": 38,
+      "path": "/data/boston/pages/page-38.json",
+      "count": 20
+    },
+    {
+      "page": 39,
+      "path": "/data/boston/pages/page-39.json",
+      "count": 20
+    },
+    {
+      "page": 40,
+      "path": "/data/boston/pages/page-40.json",
+      "count": 20
+    },
+    {
+      "page": 41,
+      "path": "/data/boston/pages/page-41.json",
+      "count": 20
+    },
+    {
+      "page": 42,
+      "path": "/data/boston/pages/page-42.json",
+      "count": 20
+    },
+    {
+      "page": 43,
+      "path": "/data/boston/pages/page-43.json",
+      "count": 20
+    },
+    {
+      "page": 44,
+      "path": "/data/boston/pages/page-44.json",
+      "count": 20
+    },
+    {
+      "page": 45,
+      "path": "/data/boston/pages/page-45.json",
+      "count": 20
+    },
+    {
+      "page": 46,
+      "path": "/data/boston/pages/page-46.json",
+      "count": 20
+    },
+    {
+      "page": 47,
+      "path": "/data/boston/pages/page-47.json",
+      "count": 20
+    },
+    {
+      "page": 48,
+      "path": "/data/boston/pages/page-48.json",
+      "count": 20
+    },
+    {
+      "page": 49,
+      "path": "/data/boston/pages/page-49.json",
+      "count": 20
+    },
+    {
+      "page": 50,
+      "path": "/data/boston/pages/page-50.json",
+      "count": 20
+    },
+    {
+      "page": 51,
+      "path": "/data/boston/pages/page-51.json",
+      "count": 20
+    },
+    {
+      "page": 52,
+      "path": "/data/boston/pages/page-52.json",
+      "count": 20
+    },
+    {
+      "page": 53,
+      "path": "/data/boston/pages/page-53.json",
+      "count": 20
+    },
+    {
+      "page": 54,
+      "path": "/data/boston/pages/page-54.json",
+      "count": 20
+    },
+    {
+      "page": 55,
+      "path": "/data/boston/pages/page-55.json",
+      "count": 20
+    },
+    {
+      "page": 56,
+      "path": "/data/boston/pages/page-56.json",
+      "count": 20
+    },
+    {
+      "page": 57,
+      "path": "/data/boston/pages/page-57.json",
+      "count": 20
+    },
+    {
+      "page": 58,
+      "path": "/data/boston/pages/page-58.json",
+      "count": 20
+    },
+    {
+      "page": 59,
+      "path": "/data/boston/pages/page-59.json",
+      "count": 20
+    },
+    {
+      "page": 60,
+      "path": "/data/boston/pages/page-60.json",
+      "count": 20
+    },
+    {
+      "page": 61,
+      "path": "/data/boston/pages/page-61.json",
+      "count": 20
+    },
+    {
+      "page": 62,
+      "path": "/data/boston/pages/page-62.json",
+      "count": 20
+    },
+    {
+      "page": 63,
+      "path": "/data/boston/pages/page-63.json",
+      "count": 20
+    },
+    {
+      "page": 64,
+      "path": "/data/boston/pages/page-64.json",
+      "count": 20
+    },
+    {
+      "page": 65,
+      "path": "/data/boston/pages/page-65.json",
+      "count": 20
+    },
+    {
+      "page": 66,
+      "path": "/data/boston/pages/page-66.json",
+      "count": 20
+    },
+    {
+      "page": 67,
+      "path": "/data/boston/pages/page-67.json",
+      "count": 20
+    },
+    {
+      "page": 68,
+      "path": "/data/boston/pages/page-68.json",
+      "count": 20
+    },
+    {
+      "page": 69,
+      "path": "/data/boston/pages/page-69.json",
+      "count": 20
+    },
+    {
+      "page": 70,
+      "path": "/data/boston/pages/page-70.json",
+      "count": 20
+    },
+    {
+      "page": 71,
+      "path": "/data/boston/pages/page-71.json",
+      "count": 20
+    },
+    {
+      "page": 72,
+      "path": "/data/boston/pages/page-72.json",
+      "count": 20
+    },
+    {
+      "page": 73,
+      "path": "/data/boston/pages/page-73.json",
+      "count": 20
+    },
+    {
+      "page": 74,
+      "path": "/data/boston/pages/page-74.json",
+      "count": 20
+    },
+    {
+      "page": 75,
+      "path": "/data/boston/pages/page-75.json",
+      "count": 20
+    },
+    {
+      "page": 76,
+      "path": "/data/boston/pages/page-76.json",
+      "count": 20
+    },
+    {
+      "page": 77,
+      "path": "/data/boston/pages/page-77.json",
+      "count": 20
+    },
+    {
+      "page": 78,
+      "path": "/data/boston/pages/page-78.json",
+      "count": 20
+    },
+    {
+      "page": 79,
+      "path": "/data/boston/pages/page-79.json",
+      "count": 20
+    },
+    {
+      "page": 80,
+      "path": "/data/boston/pages/page-80.json",
+      "count": 20
+    },
+    {
+      "page": 81,
+      "path": "/data/boston/pages/page-81.json",
+      "count": 20
+    },
+    {
+      "page": 82,
+      "path": "/data/boston/pages/page-82.json",
+      "count": 20
+    },
+    {
+      "page": 83,
+      "path": "/data/boston/pages/page-83.json",
+      "count": 20
+    },
+    {
+      "page": 84,
+      "path": "/data/boston/pages/page-84.json",
+      "count": 20
+    },
+    {
+      "page": 85,
+      "path": "/data/boston/pages/page-85.json",
+      "count": 20
+    },
+    {
+      "page": 86,
+      "path": "/data/boston/pages/page-86.json",
+      "count": 20
+    },
+    {
+      "page": 87,
+      "path": "/data/boston/pages/page-87.json",
+      "count": 20
+    },
+    {
+      "page": 88,
+      "path": "/data/boston/pages/page-88.json",
+      "count": 20
+    },
+    {
+      "page": 89,
+      "path": "/data/boston/pages/page-89.json",
+      "count": 20
+    },
+    {
+      "page": 90,
+      "path": "/data/boston/pages/page-90.json",
+      "count": 20
+    },
+    {
+      "page": 91,
+      "path": "/data/boston/pages/page-91.json",
+      "count": 20
+    },
+    {
+      "page": 92,
+      "path": "/data/boston/pages/page-92.json",
+      "count": 20
+    },
+    {
+      "page": 93,
+      "path": "/data/boston/pages/page-93.json",
+      "count": 20
+    },
+    {
+      "page": 94,
+      "path": "/data/boston/pages/page-94.json",
+      "count": 20
+    },
+    {
+      "page": 95,
+      "path": "/data/boston/pages/page-95.json",
+      "count": 20
+    },
+    {
+      "page": 96,
+      "path": "/data/boston/pages/page-96.json",
+      "count": 20
+    },
+    {
+      "page": 97,
+      "path": "/data/boston/pages/page-97.json",
+      "count": 20
+    },
+    {
+      "page": 98,
+      "path": "/data/boston/pages/page-98.json",
+      "count": 20
+    },
+    {
+      "page": 99,
+      "path": "/data/boston/pages/page-99.json",
+      "count": 20
+    },
+    {
+      "page": 100,
+      "path": "/data/boston/pages/page-100.json",
+      "count": 20
+    },
+    {
+      "page": 101,
+      "path": "/data/boston/pages/page-101.json",
+      "count": 20
+    },
+    {
+      "page": 102,
+      "path": "/data/boston/pages/page-102.json",
+      "count": 20
+    },
+    {
+      "page": 103,
+      "path": "/data/boston/pages/page-103.json",
+      "count": 20
+    },
+    {
+      "page": 104,
+      "path": "/data/boston/pages/page-104.json",
+      "count": 20
+    },
+    {
+      "page": 105,
+      "path": "/data/boston/pages/page-105.json",
+      "count": 20
+    },
+    {
+      "page": 106,
+      "path": "/data/boston/pages/page-106.json",
+      "count": 20
+    },
+    {
+      "page": 107,
+      "path": "/data/boston/pages/page-107.json",
+      "count": 20
+    },
+    {
+      "page": 108,
+      "path": "/data/boston/pages/page-108.json",
+      "count": 20
+    },
+    {
+      "page": 109,
+      "path": "/data/boston/pages/page-109.json",
+      "count": 20
+    },
+    {
+      "page": 110,
+      "path": "/data/boston/pages/page-110.json",
+      "count": 20
+    },
+    {
+      "page": 111,
+      "path": "/data/boston/pages/page-111.json",
+      "count": 20
+    },
+    {
+      "page": 112,
+      "path": "/data/boston/pages/page-112.json",
+      "count": 20
+    },
+    {
+      "page": 113,
+      "path": "/data/boston/pages/page-113.json",
+      "count": 20
+    },
+    {
+      "page": 114,
+      "path": "/data/boston/pages/page-114.json",
+      "count": 20
+    },
+    {
+      "page": 115,
+      "path": "/data/boston/pages/page-115.json",
+      "count": 20
+    },
+    {
+      "page": 116,
+      "path": "/data/boston/pages/page-116.json",
+      "count": 20
+    },
+    {
+      "page": 117,
+      "path": "/data/boston/pages/page-117.json",
+      "count": 20
+    },
+    {
+      "page": 118,
+      "path": "/data/boston/pages/page-118.json",
+      "count": 20
+    },
+    {
+      "page": 119,
+      "path": "/data/boston/pages/page-119.json",
+      "count": 20
+    },
+    {
+      "page": 120,
+      "path": "/data/boston/pages/page-120.json",
+      "count": 20
+    },
+    {
+      "page": 121,
+      "path": "/data/boston/pages/page-121.json",
+      "count": 20
+    },
+    {
+      "page": 122,
+      "path": "/data/boston/pages/page-122.json",
+      "count": 20
+    },
+    {
+      "page": 123,
+      "path": "/data/boston/pages/page-123.json",
+      "count": 20
+    },
+    {
+      "page": 124,
+      "path": "/data/boston/pages/page-124.json",
+      "count": 20
+    },
+    {
+      "page": 125,
+      "path": "/data/boston/pages/page-125.json",
+      "count": 20
+    },
+    {
+      "page": 126,
+      "path": "/data/boston/pages/page-126.json",
+      "count": 20
+    },
+    {
+      "page": 127,
+      "path": "/data/boston/pages/page-127.json",
+      "count": 20
+    },
+    {
+      "page": 128,
+      "path": "/data/boston/pages/page-128.json",
+      "count": 20
+    },
+    {
+      "page": 129,
+      "path": "/data/boston/pages/page-129.json",
+      "count": 20
+    },
+    {
+      "page": 130,
+      "path": "/data/boston/pages/page-130.json",
+      "count": 20
+    },
+    {
+      "page": 131,
+      "path": "/data/boston/pages/page-131.json",
+      "count": 20
+    },
+    {
+      "page": 132,
+      "path": "/data/boston/pages/page-132.json",
+      "count": 20
+    },
+    {
+      "page": 133,
+      "path": "/data/boston/pages/page-133.json",
+      "count": 20
+    },
+    {
+      "page": 134,
+      "path": "/data/boston/pages/page-134.json",
+      "count": 20
+    },
+    {
+      "page": 135,
+      "path": "/data/boston/pages/page-135.json",
+      "count": 20
+    },
+    {
+      "page": 136,
+      "path": "/data/boston/pages/page-136.json",
+      "count": 20
+    },
+    {
+      "page": 137,
+      "path": "/data/boston/pages/page-137.json",
+      "count": 20
+    },
+    {
+      "page": 138,
+      "path": "/data/boston/pages/page-138.json",
+      "count": 20
+    },
+    {
+      "page": 139,
+      "path": "/data/boston/pages/page-139.json",
+      "count": 20
+    },
+    {
+      "page": 140,
+      "path": "/data/boston/pages/page-140.json",
+      "count": 20
+    },
+    {
+      "page": 141,
+      "path": "/data/boston/pages/page-141.json",
+      "count": 20
+    },
+    {
+      "page": 142,
+      "path": "/data/boston/pages/page-142.json",
+      "count": 20
+    },
+    {
+      "page": 143,
+      "path": "/data/boston/pages/page-143.json",
+      "count": 20
+    },
+    {
+      "page": 144,
+      "path": "/data/boston/pages/page-144.json",
+      "count": 20
+    },
+    {
+      "page": 145,
+      "path": "/data/boston/pages/page-145.json",
+      "count": 20
+    },
+    {
+      "page": 146,
+      "path": "/data/boston/pages/page-146.json",
+      "count": 4
+    }
+  ],
+  "categories": [
+    {
+      "name": "Acomodações",
+      "label": "Acomodações",
+      "slug": "acomodacoes",
+      "count": 12,
+      "totalPages": 1,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/acomodacoes/page-1.json",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "Cientistas Cristãos",
+      "label": "Cientistas Cristãos",
+      "slug": "cientistas-cristaos",
+      "count": 431,
+      "totalPages": 22,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/cientistas-cristaos/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/cientistas-cristaos/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/cientistas-cristaos/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/cientistas-cristaos/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/boston/categories/cientistas-cristaos/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/boston/categories/cientistas-cristaos/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/boston/categories/cientistas-cristaos/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/boston/categories/cientistas-cristaos/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/boston/categories/cientistas-cristaos/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/boston/categories/cientistas-cristaos/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/boston/categories/cientistas-cristaos/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/boston/categories/cientistas-cristaos/page-12.json",
+          "count": 20
+        },
+        {
+          "page": 13,
+          "path": "/data/boston/categories/cientistas-cristaos/page-13.json",
+          "count": 20
+        },
+        {
+          "page": 14,
+          "path": "/data/boston/categories/cientistas-cristaos/page-14.json",
+          "count": 20
+        },
+        {
+          "page": 15,
+          "path": "/data/boston/categories/cientistas-cristaos/page-15.json",
+          "count": 20
+        },
+        {
+          "page": 16,
+          "path": "/data/boston/categories/cientistas-cristaos/page-16.json",
+          "count": 20
+        },
+        {
+          "page": 17,
+          "path": "/data/boston/categories/cientistas-cristaos/page-17.json",
+          "count": 20
+        },
+        {
+          "page": 18,
+          "path": "/data/boston/categories/cientistas-cristaos/page-18.json",
+          "count": 20
+        },
+        {
+          "page": 19,
+          "path": "/data/boston/categories/cientistas-cristaos/page-19.json",
+          "count": 20
+        },
+        {
+          "page": 20,
+          "path": "/data/boston/categories/cientistas-cristaos/page-20.json",
+          "count": 20
+        },
+        {
+          "page": 21,
+          "path": "/data/boston/categories/cientistas-cristaos/page-21.json",
+          "count": 20
+        },
+        {
+          "page": 22,
+          "path": "/data/boston/categories/cientistas-cristaos/page-22.json",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "Começo",
+      "label": "Começo",
+      "slug": "comeco",
+      "count": 46,
+      "totalPages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/comeco/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/comeco/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/comeco/page-3.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "Desembarque em Boston",
+      "label": "Desembarque em Boston",
+      "slug": "desembarque-em-boston",
+      "count": 21,
+      "totalPages": 2,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/desembarque-em-boston/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/desembarque-em-boston/page-2.json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "diversas",
+      "label": "diversas",
+      "slug": "diversas",
+      "count": 29,
+      "totalPages": 2,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/diversas/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/diversas/page-2.json",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "EC College",
+      "label": "EC College",
+      "slug": "ec-college",
+      "count": 78,
+      "totalPages": 4,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/ec-college/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/ec-college/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/ec-college/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/ec-college/page-4.json",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "Freedom Trail",
+      "label": "Freedom Trail",
+      "slug": "freedom-trail",
+      "count": 217,
+      "totalPages": 11,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/freedom-trail/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/freedom-trail/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/freedom-trail/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/freedom-trail/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/boston/categories/freedom-trail/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/boston/categories/freedom-trail/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/boston/categories/freedom-trail/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/boston/categories/freedom-trail/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/boston/categories/freedom-trail/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/boston/categories/freedom-trail/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/boston/categories/freedom-trail/page-11.json",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "name": "Harvard",
+      "label": "Harvard",
+      "slug": "harvard",
+      "count": 913,
+      "totalPages": 46,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/harvard/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/harvard/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/harvard/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/harvard/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/boston/categories/harvard/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/boston/categories/harvard/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/boston/categories/harvard/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/boston/categories/harvard/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/boston/categories/harvard/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/boston/categories/harvard/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/boston/categories/harvard/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/boston/categories/harvard/page-12.json",
+          "count": 20
+        },
+        {
+          "page": 13,
+          "path": "/data/boston/categories/harvard/page-13.json",
+          "count": 20
+        },
+        {
+          "page": 14,
+          "path": "/data/boston/categories/harvard/page-14.json",
+          "count": 20
+        },
+        {
+          "page": 15,
+          "path": "/data/boston/categories/harvard/page-15.json",
+          "count": 20
+        },
+        {
+          "page": 16,
+          "path": "/data/boston/categories/harvard/page-16.json",
+          "count": 20
+        },
+        {
+          "page": 17,
+          "path": "/data/boston/categories/harvard/page-17.json",
+          "count": 20
+        },
+        {
+          "page": 18,
+          "path": "/data/boston/categories/harvard/page-18.json",
+          "count": 20
+        },
+        {
+          "page": 19,
+          "path": "/data/boston/categories/harvard/page-19.json",
+          "count": 20
+        },
+        {
+          "page": 20,
+          "path": "/data/boston/categories/harvard/page-20.json",
+          "count": 20
+        },
+        {
+          "page": 21,
+          "path": "/data/boston/categories/harvard/page-21.json",
+          "count": 20
+        },
+        {
+          "page": 22,
+          "path": "/data/boston/categories/harvard/page-22.json",
+          "count": 20
+        },
+        {
+          "page": 23,
+          "path": "/data/boston/categories/harvard/page-23.json",
+          "count": 20
+        },
+        {
+          "page": 24,
+          "path": "/data/boston/categories/harvard/page-24.json",
+          "count": 20
+        },
+        {
+          "page": 25,
+          "path": "/data/boston/categories/harvard/page-25.json",
+          "count": 20
+        },
+        {
+          "page": 26,
+          "path": "/data/boston/categories/harvard/page-26.json",
+          "count": 20
+        },
+        {
+          "page": 27,
+          "path": "/data/boston/categories/harvard/page-27.json",
+          "count": 20
+        },
+        {
+          "page": 28,
+          "path": "/data/boston/categories/harvard/page-28.json",
+          "count": 20
+        },
+        {
+          "page": 29,
+          "path": "/data/boston/categories/harvard/page-29.json",
+          "count": 20
+        },
+        {
+          "page": 30,
+          "path": "/data/boston/categories/harvard/page-30.json",
+          "count": 20
+        },
+        {
+          "page": 31,
+          "path": "/data/boston/categories/harvard/page-31.json",
+          "count": 20
+        },
+        {
+          "page": 32,
+          "path": "/data/boston/categories/harvard/page-32.json",
+          "count": 20
+        },
+        {
+          "page": 33,
+          "path": "/data/boston/categories/harvard/page-33.json",
+          "count": 20
+        },
+        {
+          "page": 34,
+          "path": "/data/boston/categories/harvard/page-34.json",
+          "count": 20
+        },
+        {
+          "page": 35,
+          "path": "/data/boston/categories/harvard/page-35.json",
+          "count": 20
+        },
+        {
+          "page": 36,
+          "path": "/data/boston/categories/harvard/page-36.json",
+          "count": 20
+        },
+        {
+          "page": 37,
+          "path": "/data/boston/categories/harvard/page-37.json",
+          "count": 20
+        },
+        {
+          "page": 38,
+          "path": "/data/boston/categories/harvard/page-38.json",
+          "count": 20
+        },
+        {
+          "page": 39,
+          "path": "/data/boston/categories/harvard/page-39.json",
+          "count": 20
+        },
+        {
+          "page": 40,
+          "path": "/data/boston/categories/harvard/page-40.json",
+          "count": 20
+        },
+        {
+          "page": 41,
+          "path": "/data/boston/categories/harvard/page-41.json",
+          "count": 20
+        },
+        {
+          "page": 42,
+          "path": "/data/boston/categories/harvard/page-42.json",
+          "count": 20
+        },
+        {
+          "page": 43,
+          "path": "/data/boston/categories/harvard/page-43.json",
+          "count": 20
+        },
+        {
+          "page": 44,
+          "path": "/data/boston/categories/harvard/page-44.json",
+          "count": 20
+        },
+        {
+          "page": 45,
+          "path": "/data/boston/categories/harvard/page-45.json",
+          "count": 20
+        },
+        {
+          "page": 46,
+          "path": "/data/boston/categories/harvard/page-46.json",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "name": "Igreja no Quincy",
+      "label": "Igreja no Quincy",
+      "slug": "igreja-no-quincy",
+      "count": 6,
+      "totalPages": 1,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/igreja-no-quincy/page-1.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "M.I.T",
+      "label": "M.I.T",
+      "slug": "m-i-t",
+      "count": 208,
+      "totalPages": 11,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/m-i-t/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/m-i-t/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/m-i-t/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/m-i-t/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/boston/categories/m-i-t/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/boston/categories/m-i-t/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/boston/categories/m-i-t/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/boston/categories/m-i-t/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/boston/categories/m-i-t/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/boston/categories/m-i-t/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/boston/categories/m-i-t/page-11.json",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "Memorial de Guerra",
+      "label": "Memorial de Guerra",
+      "slug": "memorial-de-guerra",
+      "count": 66,
+      "totalPages": 4,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/memorial-de-guerra/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/memorial-de-guerra/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/memorial-de-guerra/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/memorial-de-guerra/page-4.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "Parque",
+      "label": "Parque",
+      "slug": "parque",
+      "count": 247,
+      "totalPages": 13,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/parque/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/parque/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/parque/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/parque/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/boston/categories/parque/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/boston/categories/parque/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/boston/categories/parque/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/boston/categories/parque/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/boston/categories/parque/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/boston/categories/parque/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/boston/categories/parque/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/boston/categories/parque/page-12.json",
+          "count": 20
+        },
+        {
+          "page": 13,
+          "path": "/data/boston/categories/parque/page-13.json",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "Pier",
+      "label": "Pier",
+      "slug": "pier",
+      "count": 55,
+      "totalPages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/pier/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/pier/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/pier/page-3.json",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "name": "Pizza em estabelecimento na John Adams",
+      "label": "Pizza em estabelecimento na John Adams",
+      "slug": "pizza-em-estabelecimento-na-john-adams",
+      "count": 19,
+      "totalPages": 1,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/pizza-em-estabelecimento-na-john-adams/page-1.json",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "name": "Primeiro Tratejo à escola",
+      "label": "Primeiro trajeto à escola",
+      "slug": "primeiro-tratejo-a-escola",
+      "count": 59,
+      "totalPages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/primeiro-tratejo-a-escola/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/primeiro-tratejo-a-escola/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/primeiro-tratejo-a-escola/page-3.json",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "name": "Proximidades da escola",
+      "label": "Proximidades da escola",
+      "slug": "proximidades-da-escola",
+      "count": 13,
+      "totalPages": 1,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/proximidades-da-escola/page-1.json",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "name": "Quincy Center",
+      "label": "Quincy Center",
+      "slug": "quincy-center",
+      "count": 58,
+      "totalPages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/quincy-center/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/quincy-center/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/quincy-center/page-3.json",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "Ruas de Boston",
+      "label": "Ruas de Boston",
+      "slug": "ruas-de-boston",
+      "count": 101,
+      "totalPages": 6,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/ruas-de-boston/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/ruas-de-boston/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/ruas-de-boston/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/ruas-de-boston/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/boston/categories/ruas-de-boston/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/boston/categories/ruas-de-boston/page-6.json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Suprema Corte Michigan",
+      "label": "Suprema Corte Massachusetts",
+      "slug": "suprema-corte-michigan",
+      "count": 198,
+      "totalPages": 10,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/boston/categories/suprema-corte-michigan/page-10.json",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "Videos",
+      "label": "Vídeos",
+      "slug": "videos",
+      "count": 127,
+      "totalPages": 7,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/boston/categories/videos/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/boston/categories/videos/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/boston/categories/videos/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/boston/categories/videos/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/boston/categories/videos/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/boston/categories/videos/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/boston/categories/videos/page-7.json",
+          "count": 7
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-09-12T02:26:27.696Z"
+}

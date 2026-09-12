@@ -1,0 +1,1447 @@
+{
+  "city": "newyork",
+  "itemsPerPage": 20,
+  "totalItems": 2672,
+  "totalPages": 134,
+  "pages": [
+    {
+      "page": 1,
+      "path": "/data/newyork/pages/page-1.json",
+      "count": 20
+    },
+    {
+      "page": 2,
+      "path": "/data/newyork/pages/page-2.json",
+      "count": 20
+    },
+    {
+      "page": 3,
+      "path": "/data/newyork/pages/page-3.json",
+      "count": 20
+    },
+    {
+      "page": 4,
+      "path": "/data/newyork/pages/page-4.json",
+      "count": 20
+    },
+    {
+      "page": 5,
+      "path": "/data/newyork/pages/page-5.json",
+      "count": 20
+    },
+    {
+      "page": 6,
+      "path": "/data/newyork/pages/page-6.json",
+      "count": 20
+    },
+    {
+      "page": 7,
+      "path": "/data/newyork/pages/page-7.json",
+      "count": 20
+    },
+    {
+      "page": 8,
+      "path": "/data/newyork/pages/page-8.json",
+      "count": 20
+    },
+    {
+      "page": 9,
+      "path": "/data/newyork/pages/page-9.json",
+      "count": 20
+    },
+    {
+      "page": 10,
+      "path": "/data/newyork/pages/page-10.json",
+      "count": 20
+    },
+    {
+      "page": 11,
+      "path": "/data/newyork/pages/page-11.json",
+      "count": 20
+    },
+    {
+      "page": 12,
+      "path": "/data/newyork/pages/page-12.json",
+      "count": 20
+    },
+    {
+      "page": 13,
+      "path": "/data/newyork/pages/page-13.json",
+      "count": 20
+    },
+    {
+      "page": 14,
+      "path": "/data/newyork/pages/page-14.json",
+      "count": 20
+    },
+    {
+      "page": 15,
+      "path": "/data/newyork/pages/page-15.json",
+      "count": 20
+    },
+    {
+      "page": 16,
+      "path": "/data/newyork/pages/page-16.json",
+      "count": 20
+    },
+    {
+      "page": 17,
+      "path": "/data/newyork/pages/page-17.json",
+      "count": 20
+    },
+    {
+      "page": 18,
+      "path": "/data/newyork/pages/page-18.json",
+      "count": 20
+    },
+    {
+      "page": 19,
+      "path": "/data/newyork/pages/page-19.json",
+      "count": 20
+    },
+    {
+      "page": 20,
+      "path": "/data/newyork/pages/page-20.json",
+      "count": 20
+    },
+    {
+      "page": 21,
+      "path": "/data/newyork/pages/page-21.json",
+      "count": 20
+    },
+    {
+      "page": 22,
+      "path": "/data/newyork/pages/page-22.json",
+      "count": 20
+    },
+    {
+      "page": 23,
+      "path": "/data/newyork/pages/page-23.json",
+      "count": 20
+    },
+    {
+      "page": 24,
+      "path": "/data/newyork/pages/page-24.json",
+      "count": 20
+    },
+    {
+      "page": 25,
+      "path": "/data/newyork/pages/page-25.json",
+      "count": 20
+    },
+    {
+      "page": 26,
+      "path": "/data/newyork/pages/page-26.json",
+      "count": 20
+    },
+    {
+      "page": 27,
+      "path": "/data/newyork/pages/page-27.json",
+      "count": 20
+    },
+    {
+      "page": 28,
+      "path": "/data/newyork/pages/page-28.json",
+      "count": 20
+    },
+    {
+      "page": 29,
+      "path": "/data/newyork/pages/page-29.json",
+      "count": 20
+    },
+    {
+      "page": 30,
+      "path": "/data/newyork/pages/page-30.json",
+      "count": 20
+    },
+    {
+      "page": 31,
+      "path": "/data/newyork/pages/page-31.json",
+      "count": 20
+    },
+    {
+      "page": 32,
+      "path": "/data/newyork/pages/page-32.json",
+      "count": 20
+    },
+    {
+      "page": 33,
+      "path": "/data/newyork/pages/page-33.json",
+      "count": 20
+    },
+    {
+      "page": 34,
+      "path": "/data/newyork/pages/page-34.json",
+      "count": 20
+    },
+    {
+      "page": 35,
+      "path": "/data/newyork/pages/page-35.json",
+      "count": 20
+    },
+    {
+      "page": 36,
+      "path": "/data/newyork/pages/page-36.json",
+      "count": 20
+    },
+    {
+      "page": 37,
+      "path": "/data/newyork/pages/page-37.json",
+      "count": 20
+    },
+    {
+      "page": 38,
+      "path": "/data/newyork/pages/page-38.json",
+      "count": 20
+    },
+    {
+      "page": 39,
+      "path": "/data/newyork/pages/page-39.json",
+      "count": 20
+    },
+    {
+      "page": 40,
+      "path": "/data/newyork/pages/page-40.json",
+      "count": 20
+    },
+    {
+      "page": 41,
+      "path": "/data/newyork/pages/page-41.json",
+      "count": 20
+    },
+    {
+      "page": 42,
+      "path": "/data/newyork/pages/page-42.json",
+      "count": 20
+    },
+    {
+      "page": 43,
+      "path": "/data/newyork/pages/page-43.json",
+      "count": 20
+    },
+    {
+      "page": 44,
+      "path": "/data/newyork/pages/page-44.json",
+      "count": 20
+    },
+    {
+      "page": 45,
+      "path": "/data/newyork/pages/page-45.json",
+      "count": 20
+    },
+    {
+      "page": 46,
+      "path": "/data/newyork/pages/page-46.json",
+      "count": 20
+    },
+    {
+      "page": 47,
+      "path": "/data/newyork/pages/page-47.json",
+      "count": 20
+    },
+    {
+      "page": 48,
+      "path": "/data/newyork/pages/page-48.json",
+      "count": 20
+    },
+    {
+      "page": 49,
+      "path": "/data/newyork/pages/page-49.json",
+      "count": 20
+    },
+    {
+      "page": 50,
+      "path": "/data/newyork/pages/page-50.json",
+      "count": 20
+    },
+    {
+      "page": 51,
+      "path": "/data/newyork/pages/page-51.json",
+      "count": 20
+    },
+    {
+      "page": 52,
+      "path": "/data/newyork/pages/page-52.json",
+      "count": 20
+    },
+    {
+      "page": 53,
+      "path": "/data/newyork/pages/page-53.json",
+      "count": 20
+    },
+    {
+      "page": 54,
+      "path": "/data/newyork/pages/page-54.json",
+      "count": 20
+    },
+    {
+      "page": 55,
+      "path": "/data/newyork/pages/page-55.json",
+      "count": 20
+    },
+    {
+      "page": 56,
+      "path": "/data/newyork/pages/page-56.json",
+      "count": 20
+    },
+    {
+      "page": 57,
+      "path": "/data/newyork/pages/page-57.json",
+      "count": 20
+    },
+    {
+      "page": 58,
+      "path": "/data/newyork/pages/page-58.json",
+      "count": 20
+    },
+    {
+      "page": 59,
+      "path": "/data/newyork/pages/page-59.json",
+      "count": 20
+    },
+    {
+      "page": 60,
+      "path": "/data/newyork/pages/page-60.json",
+      "count": 20
+    },
+    {
+      "page": 61,
+      "path": "/data/newyork/pages/page-61.json",
+      "count": 20
+    },
+    {
+      "page": 62,
+      "path": "/data/newyork/pages/page-62.json",
+      "count": 20
+    },
+    {
+      "page": 63,
+      "path": "/data/newyork/pages/page-63.json",
+      "count": 20
+    },
+    {
+      "page": 64,
+      "path": "/data/newyork/pages/page-64.json",
+      "count": 20
+    },
+    {
+      "page": 65,
+      "path": "/data/newyork/pages/page-65.json",
+      "count": 20
+    },
+    {
+      "page": 66,
+      "path": "/data/newyork/pages/page-66.json",
+      "count": 20
+    },
+    {
+      "page": 67,
+      "path": "/data/newyork/pages/page-67.json",
+      "count": 20
+    },
+    {
+      "page": 68,
+      "path": "/data/newyork/pages/page-68.json",
+      "count": 20
+    },
+    {
+      "page": 69,
+      "path": "/data/newyork/pages/page-69.json",
+      "count": 20
+    },
+    {
+      "page": 70,
+      "path": "/data/newyork/pages/page-70.json",
+      "count": 20
+    },
+    {
+      "page": 71,
+      "path": "/data/newyork/pages/page-71.json",
+      "count": 20
+    },
+    {
+      "page": 72,
+      "path": "/data/newyork/pages/page-72.json",
+      "count": 20
+    },
+    {
+      "page": 73,
+      "path": "/data/newyork/pages/page-73.json",
+      "count": 20
+    },
+    {
+      "page": 74,
+      "path": "/data/newyork/pages/page-74.json",
+      "count": 20
+    },
+    {
+      "page": 75,
+      "path": "/data/newyork/pages/page-75.json",
+      "count": 20
+    },
+    {
+      "page": 76,
+      "path": "/data/newyork/pages/page-76.json",
+      "count": 20
+    },
+    {
+      "page": 77,
+      "path": "/data/newyork/pages/page-77.json",
+      "count": 20
+    },
+    {
+      "page": 78,
+      "path": "/data/newyork/pages/page-78.json",
+      "count": 20
+    },
+    {
+      "page": 79,
+      "path": "/data/newyork/pages/page-79.json",
+      "count": 20
+    },
+    {
+      "page": 80,
+      "path": "/data/newyork/pages/page-80.json",
+      "count": 20
+    },
+    {
+      "page": 81,
+      "path": "/data/newyork/pages/page-81.json",
+      "count": 20
+    },
+    {
+      "page": 82,
+      "path": "/data/newyork/pages/page-82.json",
+      "count": 20
+    },
+    {
+      "page": 83,
+      "path": "/data/newyork/pages/page-83.json",
+      "count": 20
+    },
+    {
+      "page": 84,
+      "path": "/data/newyork/pages/page-84.json",
+      "count": 20
+    },
+    {
+      "page": 85,
+      "path": "/data/newyork/pages/page-85.json",
+      "count": 20
+    },
+    {
+      "page": 86,
+      "path": "/data/newyork/pages/page-86.json",
+      "count": 20
+    },
+    {
+      "page": 87,
+      "path": "/data/newyork/pages/page-87.json",
+      "count": 20
+    },
+    {
+      "page": 88,
+      "path": "/data/newyork/pages/page-88.json",
+      "count": 20
+    },
+    {
+      "page": 89,
+      "path": "/data/newyork/pages/page-89.json",
+      "count": 20
+    },
+    {
+      "page": 90,
+      "path": "/data/newyork/pages/page-90.json",
+      "count": 20
+    },
+    {
+      "page": 91,
+      "path": "/data/newyork/pages/page-91.json",
+      "count": 20
+    },
+    {
+      "page": 92,
+      "path": "/data/newyork/pages/page-92.json",
+      "count": 20
+    },
+    {
+      "page": 93,
+      "path": "/data/newyork/pages/page-93.json",
+      "count": 20
+    },
+    {
+      "page": 94,
+      "path": "/data/newyork/pages/page-94.json",
+      "count": 20
+    },
+    {
+      "page": 95,
+      "path": "/data/newyork/pages/page-95.json",
+      "count": 20
+    },
+    {
+      "page": 96,
+      "path": "/data/newyork/pages/page-96.json",
+      "count": 20
+    },
+    {
+      "page": 97,
+      "path": "/data/newyork/pages/page-97.json",
+      "count": 20
+    },
+    {
+      "page": 98,
+      "path": "/data/newyork/pages/page-98.json",
+      "count": 20
+    },
+    {
+      "page": 99,
+      "path": "/data/newyork/pages/page-99.json",
+      "count": 20
+    },
+    {
+      "page": 100,
+      "path": "/data/newyork/pages/page-100.json",
+      "count": 20
+    },
+    {
+      "page": 101,
+      "path": "/data/newyork/pages/page-101.json",
+      "count": 20
+    },
+    {
+      "page": 102,
+      "path": "/data/newyork/pages/page-102.json",
+      "count": 20
+    },
+    {
+      "page": 103,
+      "path": "/data/newyork/pages/page-103.json",
+      "count": 20
+    },
+    {
+      "page": 104,
+      "path": "/data/newyork/pages/page-104.json",
+      "count": 20
+    },
+    {
+      "page": 105,
+      "path": "/data/newyork/pages/page-105.json",
+      "count": 20
+    },
+    {
+      "page": 106,
+      "path": "/data/newyork/pages/page-106.json",
+      "count": 20
+    },
+    {
+      "page": 107,
+      "path": "/data/newyork/pages/page-107.json",
+      "count": 20
+    },
+    {
+      "page": 108,
+      "path": "/data/newyork/pages/page-108.json",
+      "count": 20
+    },
+    {
+      "page": 109,
+      "path": "/data/newyork/pages/page-109.json",
+      "count": 20
+    },
+    {
+      "page": 110,
+      "path": "/data/newyork/pages/page-110.json",
+      "count": 20
+    },
+    {
+      "page": 111,
+      "path": "/data/newyork/pages/page-111.json",
+      "count": 20
+    },
+    {
+      "page": 112,
+      "path": "/data/newyork/pages/page-112.json",
+      "count": 20
+    },
+    {
+      "page": 113,
+      "path": "/data/newyork/pages/page-113.json",
+      "count": 20
+    },
+    {
+      "page": 114,
+      "path": "/data/newyork/pages/page-114.json",
+      "count": 20
+    },
+    {
+      "page": 115,
+      "path": "/data/newyork/pages/page-115.json",
+      "count": 20
+    },
+    {
+      "page": 116,
+      "path": "/data/newyork/pages/page-116.json",
+      "count": 20
+    },
+    {
+      "page": 117,
+      "path": "/data/newyork/pages/page-117.json",
+      "count": 20
+    },
+    {
+      "page": 118,
+      "path": "/data/newyork/pages/page-118.json",
+      "count": 20
+    },
+    {
+      "page": 119,
+      "path": "/data/newyork/pages/page-119.json",
+      "count": 20
+    },
+    {
+      "page": 120,
+      "path": "/data/newyork/pages/page-120.json",
+      "count": 20
+    },
+    {
+      "page": 121,
+      "path": "/data/newyork/pages/page-121.json",
+      "count": 20
+    },
+    {
+      "page": 122,
+      "path": "/data/newyork/pages/page-122.json",
+      "count": 20
+    },
+    {
+      "page": 123,
+      "path": "/data/newyork/pages/page-123.json",
+      "count": 20
+    },
+    {
+      "page": 124,
+      "path": "/data/newyork/pages/page-124.json",
+      "count": 20
+    },
+    {
+      "page": 125,
+      "path": "/data/newyork/pages/page-125.json",
+      "count": 20
+    },
+    {
+      "page": 126,
+      "path": "/data/newyork/pages/page-126.json",
+      "count": 20
+    },
+    {
+      "page": 127,
+      "path": "/data/newyork/pages/page-127.json",
+      "count": 20
+    },
+    {
+      "page": 128,
+      "path": "/data/newyork/pages/page-128.json",
+      "count": 20
+    },
+    {
+      "page": 129,
+      "path": "/data/newyork/pages/page-129.json",
+      "count": 20
+    },
+    {
+      "page": 130,
+      "path": "/data/newyork/pages/page-130.json",
+      "count": 20
+    },
+    {
+      "page": 131,
+      "path": "/data/newyork/pages/page-131.json",
+      "count": 20
+    },
+    {
+      "page": 132,
+      "path": "/data/newyork/pages/page-132.json",
+      "count": 20
+    },
+    {
+      "page": 133,
+      "path": "/data/newyork/pages/page-133.json",
+      "count": 20
+    },
+    {
+      "page": 134,
+      "path": "/data/newyork/pages/page-134.json",
+      "count": 12
+    }
+  ],
+  "categories": [
+    {
+      "name": "Central Park",
+      "label": "Central Park",
+      "slug": "central-park",
+      "count": 662,
+      "totalPages": 34,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/central-park/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/central-park/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/central-park/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/central-park/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/central-park/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/newyork/categories/central-park/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/newyork/categories/central-park/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/newyork/categories/central-park/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/newyork/categories/central-park/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/newyork/categories/central-park/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/newyork/categories/central-park/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/newyork/categories/central-park/page-12.json",
+          "count": 20
+        },
+        {
+          "page": 13,
+          "path": "/data/newyork/categories/central-park/page-13.json",
+          "count": 20
+        },
+        {
+          "page": 14,
+          "path": "/data/newyork/categories/central-park/page-14.json",
+          "count": 20
+        },
+        {
+          "page": 15,
+          "path": "/data/newyork/categories/central-park/page-15.json",
+          "count": 20
+        },
+        {
+          "page": 16,
+          "path": "/data/newyork/categories/central-park/page-16.json",
+          "count": 20
+        },
+        {
+          "page": 17,
+          "path": "/data/newyork/categories/central-park/page-17.json",
+          "count": 20
+        },
+        {
+          "page": 18,
+          "path": "/data/newyork/categories/central-park/page-18.json",
+          "count": 20
+        },
+        {
+          "page": 19,
+          "path": "/data/newyork/categories/central-park/page-19.json",
+          "count": 20
+        },
+        {
+          "page": 20,
+          "path": "/data/newyork/categories/central-park/page-20.json",
+          "count": 20
+        },
+        {
+          "page": 21,
+          "path": "/data/newyork/categories/central-park/page-21.json",
+          "count": 20
+        },
+        {
+          "page": 22,
+          "path": "/data/newyork/categories/central-park/page-22.json",
+          "count": 20
+        },
+        {
+          "page": 23,
+          "path": "/data/newyork/categories/central-park/page-23.json",
+          "count": 20
+        },
+        {
+          "page": 24,
+          "path": "/data/newyork/categories/central-park/page-24.json",
+          "count": 20
+        },
+        {
+          "page": 25,
+          "path": "/data/newyork/categories/central-park/page-25.json",
+          "count": 20
+        },
+        {
+          "page": 26,
+          "path": "/data/newyork/categories/central-park/page-26.json",
+          "count": 20
+        },
+        {
+          "page": 27,
+          "path": "/data/newyork/categories/central-park/page-27.json",
+          "count": 20
+        },
+        {
+          "page": 28,
+          "path": "/data/newyork/categories/central-park/page-28.json",
+          "count": 20
+        },
+        {
+          "page": 29,
+          "path": "/data/newyork/categories/central-park/page-29.json",
+          "count": 20
+        },
+        {
+          "page": 30,
+          "path": "/data/newyork/categories/central-park/page-30.json",
+          "count": 20
+        },
+        {
+          "page": 31,
+          "path": "/data/newyork/categories/central-park/page-31.json",
+          "count": 20
+        },
+        {
+          "page": 32,
+          "path": "/data/newyork/categories/central-park/page-32.json",
+          "count": 20
+        },
+        {
+          "page": 33,
+          "path": "/data/newyork/categories/central-park/page-33.json",
+          "count": 20
+        },
+        {
+          "page": 34,
+          "path": "/data/newyork/categories/central-park/page-34.json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Downtown",
+      "label": "Downtown",
+      "slug": "downtown",
+      "count": 179,
+      "totalPages": 9,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/downtown/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/downtown/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/downtown/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/downtown/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/downtown/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/newyork/categories/downtown/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/newyork/categories/downtown/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/newyork/categories/downtown/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/newyork/categories/downtown/page-9.json",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "name": "Empire State Building",
+      "label": "Empire State Building",
+      "slug": "empire-state-building",
+      "count": 359,
+      "totalPages": 18,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/empire-state-building/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/empire-state-building/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/empire-state-building/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/empire-state-building/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/empire-state-building/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/newyork/categories/empire-state-building/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/newyork/categories/empire-state-building/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/newyork/categories/empire-state-building/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/newyork/categories/empire-state-building/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/newyork/categories/empire-state-building/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/newyork/categories/empire-state-building/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/newyork/categories/empire-state-building/page-12.json",
+          "count": 20
+        },
+        {
+          "page": 13,
+          "path": "/data/newyork/categories/empire-state-building/page-13.json",
+          "count": 20
+        },
+        {
+          "page": 14,
+          "path": "/data/newyork/categories/empire-state-building/page-14.json",
+          "count": 20
+        },
+        {
+          "page": 15,
+          "path": "/data/newyork/categories/empire-state-building/page-15.json",
+          "count": 20
+        },
+        {
+          "page": 16,
+          "path": "/data/newyork/categories/empire-state-building/page-16.json",
+          "count": 20
+        },
+        {
+          "page": 17,
+          "path": "/data/newyork/categories/empire-state-building/page-17.json",
+          "count": 20
+        },
+        {
+          "page": 18,
+          "path": "/data/newyork/categories/empire-state-building/page-18.json",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "name": "Estatua da Liberdade",
+      "label": "Estátua da Liberdade",
+      "slug": "estatua-da-liberdade",
+      "count": 373,
+      "totalPages": 19,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-12.json",
+          "count": 20
+        },
+        {
+          "page": 13,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-13.json",
+          "count": 20
+        },
+        {
+          "page": 14,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-14.json",
+          "count": 20
+        },
+        {
+          "page": 15,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-15.json",
+          "count": 20
+        },
+        {
+          "page": 16,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-16.json",
+          "count": 20
+        },
+        {
+          "page": 17,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-17.json",
+          "count": 20
+        },
+        {
+          "page": 18,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-18.json",
+          "count": 20
+        },
+        {
+          "page": 19,
+          "path": "/data/newyork/categories/estatua-da-liberdade/page-19.json",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "name": "Memorial world Trade Center",
+      "label": "Memorial World Trade Center",
+      "slug": "memorial-world-trade-center",
+      "count": 290,
+      "totalPages": 15,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-12.json",
+          "count": 20
+        },
+        {
+          "page": 13,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-13.json",
+          "count": 20
+        },
+        {
+          "page": 14,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-14.json",
+          "count": 20
+        },
+        {
+          "page": 15,
+          "path": "/data/newyork/categories/memorial-world-trade-center/page-15.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "Pier",
+      "label": "Pier",
+      "slug": "pier",
+      "count": 92,
+      "totalPages": 5,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/pier/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/pier/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/pier/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/pier/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/pier/page-5.json",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "Ponte",
+      "label": "Ponte",
+      "slug": "ponte",
+      "count": 238,
+      "totalPages": 12,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/ponte/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/ponte/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/ponte/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/ponte/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/ponte/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/newyork/categories/ponte/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/newyork/categories/ponte/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/newyork/categories/ponte/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/newyork/categories/ponte/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/newyork/categories/ponte/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/newyork/categories/ponte/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/newyork/categories/ponte/page-12.json",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "times square",
+      "label": "Times Square",
+      "slug": "times-square",
+      "count": 256,
+      "totalPages": 13,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/times-square/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/times-square/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/times-square/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/times-square/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/times-square/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/newyork/categories/times-square/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/newyork/categories/times-square/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/newyork/categories/times-square/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/newyork/categories/times-square/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/newyork/categories/times-square/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/newyork/categories/times-square/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/newyork/categories/times-square/page-12.json",
+          "count": 20
+        },
+        {
+          "page": 13,
+          "path": "/data/newyork/categories/times-square/page-13.json",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "name": "Viagem",
+      "label": "Viagem",
+      "slug": "viagem",
+      "count": 223,
+      "totalPages": 12,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/newyork/categories/viagem/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/newyork/categories/viagem/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/newyork/categories/viagem/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/newyork/categories/viagem/page-4.json",
+          "count": 20
+        },
+        {
+          "page": 5,
+          "path": "/data/newyork/categories/viagem/page-5.json",
+          "count": 20
+        },
+        {
+          "page": 6,
+          "path": "/data/newyork/categories/viagem/page-6.json",
+          "count": 20
+        },
+        {
+          "page": 7,
+          "path": "/data/newyork/categories/viagem/page-7.json",
+          "count": 20
+        },
+        {
+          "page": 8,
+          "path": "/data/newyork/categories/viagem/page-8.json",
+          "count": 20
+        },
+        {
+          "page": 9,
+          "path": "/data/newyork/categories/viagem/page-9.json",
+          "count": 20
+        },
+        {
+          "page": 10,
+          "path": "/data/newyork/categories/viagem/page-10.json",
+          "count": 20
+        },
+        {
+          "page": 11,
+          "path": "/data/newyork/categories/viagem/page-11.json",
+          "count": 20
+        },
+        {
+          "page": 12,
+          "path": "/data/newyork/categories/viagem/page-12.json",
+          "count": 3
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-09-12T02:26:27.930Z"
+}

@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "npm run build:data && vite build",
+    "build:data": "node build-gallery-data.cjs",
+    "media:derivatives": "node generate-media-derivatives.cjs",
     "preview": "vite preview",
     "setup-server": "node setup-home-server.cjs",
     "process-remote": "node remote-media-processor.cjs",
@@ -14,20 +16,25 @@
     "generate-thumbnails": "node generate-thumbnails.cjs",
     "setup": "npm install && npm run copy-media && npm run process-media && npm run generate-thumbnails",
     "setup-remote": "npm install && npm run setup-server && npm run process-remote",
-    "build-media": "npm run process-media && npm run generate-thumbnails",
+    "build-media": "npm run media:derivatives && npm run build:data",
     "build-remote": "npm run process-remote",
     "deploy": "firebase deploy",
-    "deploy:hosting": "firebase deploy --only hosting"
+    "deploy:hosting": "firebase deploy --only hosting",
+    "compute:media:jobs": "node scripts/create-compute-media-jobs.cjs",
+    "compute:media:promote": "node scripts/promote-compute-media-results.cjs",
+    "compute:media:run": "node scripts/media-pipeline.cjs",
+    "compute:media:status": "node scripts/media-pipeline.cjs --status",
+    "test": "node --test tests/*.test.*"
   },
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.22.0",
-    "sharp": "^0.33.0"
+    "react-router-dom": "^7.18.0",
+    "sharp": "^0.35.4"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^6.0.1",
-    "vite": "^8.0.3"
+    "@vitejs/plugin-react": "^6.1.1",
+    "vite": "^8.3.0"
   },
   "keywords": [
     "intercambio",

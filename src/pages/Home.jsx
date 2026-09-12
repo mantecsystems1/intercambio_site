@@ -1,15 +1,20 @@
 import { Link } from 'react-router-dom'
+import { useEffect } from 'react'
 import BOSTON_IMG from '../imagens/boston.png'
 import NEWYORK_IMG from '../imagens/newyork.png'
 
 export default function Home() {
+  useEffect(() => {
+    document.title = 'Intercâmbio | Home'
+  }, [])
+
   return (
     <>
       <section className="hero container">
         <div className="hero-text">
           <h1>Meu intercâmbio cultural</h1>
           <p>
-            Uma breve jornada pelas minhas experiências em <strong>Boston</strong> e <strong>New York</strong>{' '}
+            Uma breve jornada pelas minhas experiências em <strong>Boston</strong> e <strong>New York</strong>,
             duas cidades que me inspiraram com sua história, arquitetura e energia.
           </p>
         </div>

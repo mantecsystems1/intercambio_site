@@ -4,6 +4,7 @@
   "publicMediaPath": "/galeria",
   "mediaPath": "C:\\Users\\lemuel\\Desktop\\wordpress\\projetos Intercâmbio\\fotos Intercambio",
   "thumbnailsPath": "/galeria/thumbnails",
+  "mediumPath": "/galeria/medium",
   "cors": {
     "origin": "*",
     "methods": [

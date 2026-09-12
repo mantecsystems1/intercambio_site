@@ -218,7 +218,7 @@ class ThumbnailGenerator {
         this.ensureDir(this.thumbnailsPath);
 
         // Processa todas as pastas de mídia
-        const mediaFolders = ['Boston', 'NewYork'];
+        const mediaFolders = ['Boston', 'NewYork', 'Retorno'];
         
         for (const folder of mediaFolders) {
             const folderPath = path.join(this.mediaPath, folder);

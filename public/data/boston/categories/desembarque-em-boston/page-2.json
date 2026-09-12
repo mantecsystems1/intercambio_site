@@ -1,0 +1,27 @@
+{
+  "city": "boston",
+  "page": 2,
+  "totalPages": 2,
+  "totalItems": 21,
+  "items": [
+    {
+      "src": "https://galeria.portalmantec.com.br/Boston/Desembarque%20em%20Boston/20250601_140243.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Desembarque%20em%20Boston/20250601_140243.jpg",
+      "filename": "20250601_140243.jpg",
+      "device": "Samsung A50",
+      "type": "photo",
+      "category": "Desembarque em Boston",
+      "size": 4305935,
+      "date": "2025-06-01T17:02:43.000Z",
+      "title": "Chegada em Boston - 20250601_140243",
+      "w": 1920,
+      "h": 1080,
+      "tw": 400,
+      "th": 300,
+      "categoryLabel": "Desembarque em Boston",
+      "thumbWebp": "",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Desembarque%20em%20Boston/20250601_140243.jpg",
+      "mediumWebp": ""
+    }
+  ]
+}

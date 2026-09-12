@@ -1,0 +1,41 @@
+version: '3.8'
+services:
+  media-pipeline:
+    image: ${MEDIA_PIPELINE_IMAGE}
+    environment:
+      MANTEC_COMPUTE_URL: https://compute.portalmantec.com.br
+      MANTEC_COMPUTE_API_KEY_FILE: /run/secrets/compute_api_key
+      MEDIA_PUBLIC_BASE: https://galeria.portalmantec.com.br
+      MEDIA_MAX_ACTIVE: '4'
+    secrets:
+      - source: compute_api_key
+        target: compute_api_key
+    volumes:
+      - /mnt/galeria-docker/galeria:/media
+      - /mnt/galeria-docker/pipeline-state:/state
+    read_only: true
+    stop_grace_period: 90s
+    deploy:
+      replicas: 1
+      placement:
+        constraints:
+          - node.hostname == mantec
+      update_config:
+        order: stop-first
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512M
+      restart_policy:
+        condition: on-failure
+        delay: 30s
+        max_attempts: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: '2'
+secrets:
+  compute_api_key:
+    external: true
+    name: mantecsystems_compute_api_key

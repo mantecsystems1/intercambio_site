@@ -1,9 +1,15 @@
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react'
 import { resolveMediaUrls } from '../utils/mediaUrl'
+import { imageCandidates } from '../utils/imageCandidates'
 
 const ITEMS_PER_PAGE = 20
 const CATEGORY_LABELS = {
-  'Suprema Corte Michigan': 'Suprema Corte Massachusets',
+  'Estatua da Liberdade': 'Estátua da Liberdade',
+  'Memorial world Trade Center': 'Memorial World Trade Center',
+  'Primeiro Tratejo à escola': 'Primeiro trajeto à escola',
+  'Suprema Corte Michigan': 'Suprema Corte Massachusetts',
+  'times square': 'Times Square',
+  'Videos': 'Vídeos',
 }
 
 const VIDEO_THUMB_EXT = /\.(mov|mp4|webm)(?:\?.*)?$/i
@@ -16,15 +22,22 @@ function getVideoPreviewSrc(thumb) {
   return ''
 }
 
-export default function Gallery({ dataUrl, title, subtitle, showCategories = false }) {
+export default function Gallery({ dataUrl, title, subtitle, pageTitle, showCategories = false }) {
   const [config, setConfig] = useState(null)
+  const [manifest, setManifest] = useState(null)
   const [allItems, setAllItems] = useState([])
+  const [dataIndex, setDataIndex] = useState(null)
   const [page, setPage] = useState(1)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
   const [lightboxItem, setLightboxItem] = useState(null)
   const [selectedCategory, setSelectedCategory] = useState(null)
   const galleryTopRef = useRef(null)
+  const isPagedData = Boolean(dataIndex?.pages)
+
+  useEffect(() => {
+    document.title = pageTitle || `Intercâmbio | ${title}`
+  }, [pageTitle, title])
 
   const openLightbox = useCallback((item) => {
     setLightboxItem(item)
@@ -33,6 +46,21 @@ export default function Gallery({ dataUrl, title, subtitle, showCategories = fal
   const closeLightbox = useCallback(() => {
     setLightboxItem(null)
   }, [])
+
+  useEffect(() => {
+    if (!isPagedData || loading || !dataIndex) return undefined
+    if (navigator.connection?.saveData || /(^|-)2g$/.test(navigator.connection?.effectiveType || '')) return undefined
+    const nextSource = getPageSource(dataIndex, selectedCategory, page + 1)
+    if (!nextSource) return undefined
+    const controller = new AbortController()
+    const id = window.setTimeout(() => {
+      fetch(nextSource.path, { signal: controller.signal }).catch(() => {})
+    }, 250)
+    return () => {
+      window.clearTimeout(id)
+      controller.abort()
+    }
+  }, [dataIndex, isPagedData, loading, page, selectedCategory])
 
   useEffect(() => {
     setLightboxItem(null)
@@ -50,37 +78,104 @@ export default function Gallery({ dataUrl, title, subtitle, showCategories = fal
 
   useEffect(() => {
     let cancelled = false
+    const controller = new AbortController()
+    const timeout = window.setTimeout(() => controller.abort(), 20000)
     async function load() {
       try {
         setLoading(true)
         setError(null)
         const [configRes, dataRes] = await Promise.all([
-          fetch('/config.json'),
-          fetch(dataUrl),
+          fetch('/config.json', { signal: controller.signal }),
+          fetch(dataUrl, { signal: controller.signal }),
         ])
         if (cancelled) return
         const configData = configRes.ok ? await configRes.json() : {}
+        if (!dataRes.ok) throw new Error('Catálogo indisponível')
         const data = await dataRes.json()
-        const rawItems = data.items || []
+        if (cancelled) return
+        const rawItems = data.pages ? [] : data.items || []
         const rawBase = configData.mediaBaseUrl
         const base =
           typeof rawBase === 'string' && rawBase.trim() ? rawBase.trim() : undefined
         const items = resolveMediaUrls(rawItems, base)
         setConfig(configData)
+        setPage(1)
+        setSelectedCategory(null)
+        setManifest(null)
+        setDataIndex(data.pages ? data : null)
         setAllItems(items)
       } catch (e) {
         if (!cancelled) setError('Erro ao carregar a galeria. Verifique se o servidor está rodando.')
       } finally {
+        window.clearTimeout(timeout)
         if (!cancelled) setLoading(false)
       }
     }
     load()
-    return () => { cancelled = true }
+    return () => { cancelled = true; controller.abort(); window.clearTimeout(timeout) }
   }, [dataUrl])
+
+  useEffect(() => {
+    if (!config?.derivativesManifestUrl) return undefined
+    const controller = new AbortController()
+    const timeout = window.setTimeout(() => controller.abort(), 8000)
+    fetch(config.derivativesManifestUrl, { signal: controller.signal })
+      .then(res => res.ok ? res.json() : null)
+      .then(value => { if (!controller.signal.aborted && value?.version === 1) setManifest(value) })
+      .catch(() => {})
+      .finally(() => window.clearTimeout(timeout))
+    return () => { controller.abort(); window.clearTimeout(timeout) }
+  }, [config])
+
+  useEffect(() => {
+    if (!isPagedData) return undefined
+
+    let cancelled = false
+    const controller = new AbortController()
+    const timeout = window.setTimeout(() => controller.abort(), 20000)
+    async function loadPage() {
+      try {
+        setLoading(true)
+        setError(null)
+        const source = getPageSource(dataIndex, selectedCategory, page)
+        if (!source) {
+          setAllItems([])
+          return
+        }
+
+        const res = await fetch(source.path, { signal: controller.signal })
+        if (!res.ok) throw new Error(`Falha ao carregar ${source.path}`)
+        const data = await res.json()
+        if (cancelled) return
+
+        const rawBase = config?.mediaBaseUrl
+        const base =
+          typeof rawBase === 'string' && rawBase.trim() ? rawBase.trim() : undefined
+        setAllItems(resolveMediaUrls(data.items || [], base))
+      } catch (e) {
+        if (!cancelled) setError('Erro ao carregar a galeria. Verifique se os dados da página estão disponíveis.')
+      } finally {
+        window.clearTimeout(timeout)
+        if (!cancelled) setLoading(false)
+      }
+    }
+
+    loadPage()
+    return () => { cancelled = true; controller.abort(); window.clearTimeout(timeout) }
+  }, [config, dataIndex, isPagedData, page, selectedCategory])
 
   const categories = useMemo(() => {
     if (!showCategories) return []
     const map = new Map()
+    if (dataIndex?.categories) {
+      return dataIndex.categories
+        .map((category) => ({
+          name: category.name,
+          label: category.label || CATEGORY_LABELS[category.name] || category.name,
+          count: category.count,
+        }))
+        .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'))
+    }
     allItems.forEach((item) => {
       const category = item.category || 'Outros'
       if (!map.has(category)) map.set(category, [])
@@ -93,11 +188,12 @@ export default function Gallery({ dataUrl, title, subtitle, showCategories = fal
         count: items.length,
       }))
       .sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'))
-  }, [allItems, showCategories])
+  }, [allItems, dataIndex, showCategories])
 
-  const filteredItems = selectedCategory
-    ? allItems.filter((item) => item.category === selectedCategory)
-    : allItems
+  const enhancedItems = useMemo(() => resolveMediaUrls(allItems, undefined, manifest), [allItems, manifest])
+  const filteredItems = isPagedData ? enhancedItems : selectedCategory
+    ? enhancedItems.filter((item) => item.category === selectedCategory)
+    : enhancedItems
 
   const lightboxIndex = lightboxItem
     ? filteredItems.findIndex(
@@ -138,9 +234,9 @@ export default function Gallery({ dataUrl, title, subtitle, showCategories = fal
     }
   }, [lightboxItem, closeLightbox, openPrevLightbox, openNextLightbox])
 
-  const totalPages = Math.ceil(filteredItems.length / ITEMS_PER_PAGE)
+  const totalPages = getTotalPages(dataIndex, selectedCategory, filteredItems.length)
   const start = (page - 1) * ITEMS_PER_PAGE
-  const currentItems = filteredItems.slice(start, start + ITEMS_PER_PAGE)
+  const currentItems = isPagedData ? filteredItems : filteredItems.slice(start, start + ITEMS_PER_PAGE)
 
   if (error) {
     return (
@@ -171,24 +267,44 @@ export default function Gallery({ dataUrl, title, subtitle, showCategories = fal
 
       <section className="gallery container">
         {showCategories && categories.length > 0 && (
-          <div className="gallery-filters">
-            <button
-              type="button"
-              className={`filter-btn ${selectedCategory ? '' : 'active'}`}
-              onClick={() => setSelectedCategory(null)}
+          <div className="gallery-filter-panel">
+            <label className="filter-select-label" htmlFor={`${title}-category-filter`}>
+              Categoria
+            </label>
+            <select
+              id={`${title}-category-filter`}
+              className="filter-select"
+              value={selectedCategory || ''}
+              onChange={(e) => setSelectedCategory(e.target.value || null)}
             >
-              Todas
-            </button>
-            {categories.map((category) => (
+              <option value="">Todas ({dataIndex?.totalItems || allItems.length})</option>
+              {categories.map((category) => (
+                <option key={category.name} value={category.name}>
+                  {category.label || CATEGORY_LABELS[category.name] || category.name} ({category.count})
+                </option>
+              ))}
+            </select>
+            <div className="gallery-filters" aria-label="Categorias">
+              <button
+                type="button"
+                className={`filter-btn ${selectedCategory ? '' : 'active'}`}
+                onClick={() => setSelectedCategory(null)}
+              >
+                <span>Todas</span>
+                {dataIndex?.totalItems ? <span className="filter-count">{dataIndex.totalItems}</span> : null}
+              </button>
+              {categories.map((category) => (
               <button
                 key={category.name}
                 type="button"
                 className={`filter-btn ${selectedCategory === category.name ? 'active' : ''}`}
                 onClick={() => setSelectedCategory(category.name)}
               >
-                {CATEGORY_LABELS[category.name] || category.name}
+              <span>{category.label || CATEGORY_LABELS[category.name] || category.name}</span>
+              {category.count ? <span className="filter-count">{category.count}</span> : null}
               </button>
-            ))}
+              ))}
+            </div>
           </div>
         )}
         {loading ? (
@@ -299,12 +415,20 @@ export default function Gallery({ dataUrl, title, subtitle, showCategories = fal
                 src={lightboxItem.src}
               />
             ) : (
-              <img
-                className="lightbox-media"
-                src={lightboxItem.src}
-                alt={lightboxItem.title}
-              />
+              <LightboxImage key={lightboxItem.src} item={lightboxItem} useMedium={config?.useMediumImages !== false} />
             )}
+
+            {lightboxItem.src && lightboxItem.medium && lightboxItem.medium !== lightboxItem.src ? (
+              <a
+                className="lightbox-original-link"
+                href={lightboxItem.src}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+              >
+                Abrir original
+              </a>
+            ) : null}
 
             {showNextLightbox && (
               <button
@@ -324,6 +448,20 @@ export default function Gallery({ dataUrl, title, subtitle, showCategories = fal
       ) : null}
     </>
   )
+}
+
+function getPageSource(dataIndex, selectedCategory, page) {
+  if (!dataIndex?.pages) return null
+  if (!selectedCategory) return dataIndex.pages[page - 1] || null
+  const category = dataIndex.categories?.find((item) => item.name === selectedCategory)
+  return category?.pages?.[page - 1] || null
+}
+
+function getTotalPages(dataIndex, selectedCategory, itemCount) {
+  if (!dataIndex?.pages) return Math.ceil(itemCount / ITEMS_PER_PAGE)
+  if (!selectedCategory) return dataIndex.totalPages || dataIndex.pages.length || 1
+  const category = dataIndex.categories?.find((item) => item.name === selectedCategory)
+  return category?.totalPages || category?.pages?.length || 1
 }
 
 function GalleryVideoThumbnail({ item }) {
@@ -356,11 +494,9 @@ function GalleryVideoThumbnail({ item }) {
 }
 
 function GalleryImage({ item, useThumbnails = true, onOpen }) {
-  const [imgError, setImgError] = useState(false)
-  const thumb = item.thumb || item.src
-  const gridSrc = !useThumbnails || imgError ? item.src : thumb
-  const width = item.tw || 400
-  const height = item.th || 300
+  const candidates = useThumbnails ? imageCandidates(item) : [item.src]
+  const width = item.tw || 600
+  const height = item.th || 450
 
   return (
     <button
@@ -369,16 +505,34 @@ function GalleryImage({ item, useThumbnails = true, onOpen }) {
       onClick={() => onOpen(item)}
       aria-label={`Ampliar imagem: ${item.title}`}
     >
-      <img
-        className="gallery-media"
-        src={gridSrc}
-        alt={item.title || ''}
-        width={width}
-        height={height}
-        loading="lazy"
-        decoding="async"
-        onError={() => setImgError(true)}
-      />
+      <ProgressiveImage key={candidates.join('|')} candidates={candidates}
+          className="gallery-media"
+          alt={item.title || ''}
+          width={width}
+          height={height}
+          loading="lazy"
+          decoding="async"
+          sizes="(max-width: 640px) 90vw, (max-width: 1120px) 46vw, 340px"
+        />
     </button>
   )
+}
+function LightboxImage({ item, useMedium }) {
+  const candidates = useMedium ? imageCandidates(item, 'medium') : [item.src]
+  return <ProgressiveImage key={candidates.join('|')} candidates={candidates} pictureClass="lightbox-picture"
+        className="lightbox-media"
+        alt={item.title}
+        decoding="async"
+      />
+}
+
+function ProgressiveImage({ candidates, pictureClass, ...props }) {
+  const [attempt, setAttempt] = useState(0)
+  const src = candidates[attempt]
+  if (!src) return <span className="gallery-image-unavailable" role="img" aria-label={props.alt || 'Imagem indisponível'}>Imagem indisponível</span>
+  const webp = /\.webp(?:\?|$)/i.test(src) && candidates[attempt + 1]
+  return <picture className={pictureClass}>
+    {webp ? <source srcSet={src} type="image/webp" /> : null}
+    <img {...props} src={webp ? candidates[attempt + 1] : src} onError={() => setAttempt(value => value + 1)} />
+  </picture>
 }

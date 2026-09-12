@@ -18,3 +18,5 @@ media/
 # SO / IDE
 .DS_Store
 Thumbs.db
+
+tmp/

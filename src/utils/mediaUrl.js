@@ -1,3 +1,5 @@
+import { applyDerivativeManifest } from './imageCandidates.js'
+
 function resolveToBaseUrl(url, base) {
   const encodePath = (p) => p.split('/').map((s) => encodeURIComponent(s)).join('/')
   if (!url) return url
@@ -34,8 +36,8 @@ function resolveThumbUrl(thumb, src, type, base) {
   return type === 'video' ? '' : resolveToBaseUrl(src, base)
 }
 
-export function resolveMediaUrls(items, mediaBaseUrl) {
-  if (mediaBaseUrl == null || String(mediaBaseUrl).trim() === '') return items
+export function resolveMediaUrls(items, mediaBaseUrl, manifest) {
+  if (mediaBaseUrl == null || String(mediaBaseUrl).trim() === '') return items.map(item => applyDerivativeManifest(item, manifest))
   const base = String(mediaBaseUrl).replace(/\/$/, '')
 
   return items.map((item) => {
@@ -43,7 +45,20 @@ export function resolveMediaUrls(items, mediaBaseUrl) {
     const resolvedSrc = resolveToBaseUrl(src, base)
     const thumb = item.thumb || ''
     const resolvedThumb = resolveThumbUrl(thumb, src, item.type, base) || (item.type === 'video' ? '' : resolvedSrc)
-    return { ...item, src: resolvedSrc, thumb: resolvedThumb }
+    const medium = item.medium || ''
+    const thumbWebp = item.thumbWebp || ''
+    const mediumWebp = item.mediumWebp || ''
+    const resolvedMedium = medium ? resolveToBaseUrl(medium, base) : resolvedSrc
+    const resolvedThumbWebp = thumbWebp ? resolveToBaseUrl(thumbWebp, base) : ''
+    const resolvedMediumWebp = mediumWebp ? resolveToBaseUrl(mediumWebp, base) : ''
+    return applyDerivativeManifest({
+      ...item,
+      src: resolvedSrc,
+      thumb: resolvedThumb,
+      thumbWebp: resolvedThumbWebp,
+      medium: resolvedMedium,
+      mediumWebp: resolvedMediumWebp,
+    }, manifest)
   })
 }
 
@@ -96,3 +111,4 @@ export const DEVICE_ICONS = {
   'iPhone 16': '📱',
   'Desconhecido': '📷',
 }
+

@@ -1,0 +1,60 @@
+{
+  "city": "retorno",
+  "itemsPerPage": 20,
+  "totalItems": 73,
+  "totalPages": 4,
+  "pages": [
+    {
+      "page": 1,
+      "path": "/data/retorno/pages/page-1.json",
+      "count": 20
+    },
+    {
+      "page": 2,
+      "path": "/data/retorno/pages/page-2.json",
+      "count": 20
+    },
+    {
+      "page": 3,
+      "path": "/data/retorno/pages/page-3.json",
+      "count": 20
+    },
+    {
+      "page": 4,
+      "path": "/data/retorno/pages/page-4.json",
+      "count": 13
+    }
+  ],
+  "categories": [
+    {
+      "name": "Retorno",
+      "label": "Retorno",
+      "slug": "retorno",
+      "count": 73,
+      "totalPages": 4,
+      "pages": [
+        {
+          "page": 1,
+          "path": "/data/retorno/categories/retorno/page-1.json",
+          "count": 20
+        },
+        {
+          "page": 2,
+          "path": "/data/retorno/categories/retorno/page-2.json",
+          "count": 20
+        },
+        {
+          "page": 3,
+          "path": "/data/retorno/categories/retorno/page-3.json",
+          "count": 20
+        },
+        {
+          "page": 4,
+          "path": "/data/retorno/categories/retorno/page-4.json",
+          "count": 13
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-09-12T02:26:27.942Z"
+}

@@ -1,6 +1,8 @@
 {
   "mediaBaseUrl": "https://galeria.portalmantec.com.br/",
   "useThumbnails": true,
+  "useMediumImages": true,
+  "derivativesManifestUrl": "https://galeria.portalmantec.com.br/derivatives-manifest.json",
   "devices": {
     "Samsung A50": {
       "name": "Samsung Galaxy A50",

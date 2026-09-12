@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
-import logoIcon from '../imagens/icones/icone1.png'
+import logoIcon from '../imagens/icones/logo-header.webp'
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
