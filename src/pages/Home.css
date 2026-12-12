@@ -98,6 +98,18 @@
   }
 }
 
+/* Título e primeira foto são o LCP: só deslizam, sem começar invisíveis. */
+.hero__title,
+.polaroid:first-child {
+  animation-name: settle;
+}
+
+@keyframes settle {
+  from {
+    transform: translateY(10px);
+  }
+}
+
 /* Mosaico de polaroides */
 .hero__mosaic {
   display: grid;

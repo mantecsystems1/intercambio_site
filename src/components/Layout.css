@@ -18,6 +18,9 @@
 
 .site-main {
   flex: 1;
+  /* Mantém o rodapé abaixo da dobra enquanto a página carrega (evita CLS). */
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100dvh - var(--header-h));
   outline: none;
 }
 

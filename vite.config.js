@@ -25,6 +25,34 @@ function preloadFonts() {
   }
 }
 
+/**
+ * A primeira polaroide da Home é o LCP, mas só aparece depois do JS. Um script mínimo
+ * no <head> pede a imagem já no HTML (apenas na rota /), com o mesmo srcset/sizes do <picture>.
+ */
+function preloadHeroImage() {
+  return {
+    name: 'preload-hero-image',
+    transformIndexHtml: {
+      order: 'post',
+      handler(html, ctx) {
+        if (!ctx.bundle) return html
+        const files = Object.keys(ctx.bundle)
+        const pick = (width) =>
+          files.find((file) => new RegExp(`mosaico-1-${width}-[\\w-]+\\.avif$`).test(file))
+        const small = pick(320)
+        const large = pick(640)
+        if (!small || !large) return html
+        const srcset = `/${small} 320w, /${large} 640w`
+        const code =
+          "if(location.pathname==='/'){var l=document.createElement('link');l.rel='preload';l.as='image';" +
+          `l.type='image/avif';l.fetchPriority='high';l.imageSrcset=${JSON.stringify(srcset)};` +
+          "l.imageSizes='(max-width: 700px) 30vw, 200px';document.head.appendChild(l)}"
+        return [{ tag: 'script', children: code, injectTo: 'head' }]
+      },
+    },
+  }
+}
+
 /** Torna absolutas as URLs de compartilhamento quando SITE_URL está definido. */
 function absoluteSocialUrls() {
   return {
@@ -42,7 +70,7 @@ function absoluteSocialUrls() {
 }
 
 export default defineConfig({
-  plugins: [react(), preloadFonts(), absoluteSocialUrls()],
+  plugins: [react(), preloadFonts(), preloadHeroImage(), absoluteSocialUrls()],
   root: '.',
   publicDir: 'public',
   build: {
