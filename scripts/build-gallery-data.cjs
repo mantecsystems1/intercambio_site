@@ -28,12 +28,14 @@ function cleanDir(dir) {
 }
 
 function slugify(value) {
-  return String(value || 'outros')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '') || 'outros'
+  return (
+    String(value || 'outros')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '') || 'outros'
+  )
 }
 
 function pagePath(city, page) {
@@ -68,7 +70,7 @@ function derivedUrl(src, folder) {
       url.pathname = `/${[...prefix, folder, ...rest].join('/')}`
       return url.toString()
     }
-  } catch (e) {
+  } catch {
     const clean = String(src).replace(/^media\//, '')
     return `media/${folder}/${clean}`
   }
@@ -232,7 +234,10 @@ function prepareItems(rawItems, dimensions = {}, manifest = null) {
 }
 
 function dateRange(items) {
-  const dates = items.map((item) => item.takenAt).filter(Boolean).sort()
+  const dates = items
+    .map((item) => item.takenAt)
+    .filter(Boolean)
+    .sort()
   return { firstDate: dates[0] || null, lastDate: dates[dates.length - 1] || null }
 }
 
@@ -293,11 +298,8 @@ function buildCity(sourceDir, city, sourceFile, dimensions = {}, manifest = null
   const categories = Array.from(categoryMap.entries())
     .map(([name, categoryItems]) => {
       const slug = slugify(name)
-      const categoryPages = writePages(
-        sourceDir,
-        city,
-        categoryItems,
-        (page) => categoryPagePath(city, slug, page)
+      const categoryPages = writePages(sourceDir, city, categoryItems, (page) =>
+        categoryPagePath(city, slug, page)
       )
       return {
         name,
@@ -324,7 +326,9 @@ function buildCity(sourceDir, city, sourceFile, dimensions = {}, manifest = null
     generatedAt: new Date().toISOString(),
   })
 
-  console.log(`${city}: ${items.length} itens, ${allPages.totalPages} páginas, ${categories.length} categorias`)
+  console.log(
+    `${city}: ${items.length} itens, ${allPages.totalPages} páginas, ${categories.length} categorias`
+  )
   return summarizeCity(city, items, categories)
 }
 
@@ -338,7 +342,14 @@ function summarizeCity(city, items, categories) {
     categories: categories
       .slice()
       .sort((a, b) => String(a.firstDate).localeCompare(String(b.firstDate)) || b.count - a.count)
-      .map(({ name, label, slug, count, firstDate, lastDate }) => ({ name, label, slug, count, firstDate, lastDate })),
+      .map(({ name, label, slug, count, firstDate, lastDate }) => ({
+        name,
+        label,
+        slug,
+        count,
+        firstDate,
+        lastDate,
+      })),
   }
 }
 
@@ -346,7 +357,9 @@ function main() {
   const sourceDir = path.join(process.cwd(), 'public', 'data')
   const dimensions = loadDimensions()
   const manifest = loadManifest()
-  const cities = CITY_FILES.map((city) => buildCity(sourceDir, city.key, city.source, dimensions, manifest)).filter(Boolean)
+  const cities = CITY_FILES.map((city) =>
+    buildCity(sourceDir, city.key, city.source, dimensions, manifest)
+  ).filter(Boolean)
   const summaryFile = path.join(process.cwd(), 'src', 'data', 'summary.json')
   ensureDir(path.dirname(summaryFile))
   writeJson(summaryFile, { cities })
@@ -366,4 +379,3 @@ module.exports = {
   slugify,
   normalizeItem,
 }
-

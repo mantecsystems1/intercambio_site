@@ -24,7 +24,11 @@ const PHOTOS = [
   { name: 'card-retorno', src: '/Retorno/25-06-29%2013-01-37%206913.jpg', widths: [480, 900] },
   { name: 'mosaico-1', src: '/Boston/Pier/20250603_153749.jpg', widths: [320, 640] },
   { name: 'mosaico-2', src: '/Boston/EC%20College/25-06-27%2013-16-41%206828.jpg', widths: [320, 640] },
-  { name: 'mosaico-3', src: '/NewYork/Estatua%20da%20Liberdade/25-06-14%2018-01-39%203952.jpg', widths: [320, 640] },
+  {
+    name: 'mosaico-3',
+    src: '/NewYork/Estatua%20da%20Liberdade/25-06-14%2018-01-39%203952.jpg',
+    widths: [320, 640],
+  },
   { name: 'mosaico-4', src: '/NewYork/times%20square/25-06-14%2020-34-18%204055.jpg', widths: [320, 640] },
   { name: 'mosaico-5', src: '/Boston/Quincy%20Center/25-06-21%2010-14-48%206436.jpg', widths: [320, 640] },
   { name: 'mosaico-6', src: '/NewYork/Pier/25-06-15%2013-40-30%204600.jpg', widths: [320, 640] },
@@ -48,8 +52,14 @@ async function writeVariants(name, input, widths) {
   for (const width of widths) {
     const w = Math.min(width, meta.width)
     const base = sharp(input).rotate().resize({ width: w })
-    await base.clone().avif({ quality: 52, effort: 6 }).toFile(path.join(OUT, `${name}-${width}.avif`))
-    await base.clone().webp({ quality: 74 }).toFile(path.join(OUT, `${name}-${width}.webp`))
+    await base
+      .clone()
+      .avif({ quality: 52, effort: 6 })
+      .toFile(path.join(OUT, `${name}-${width}.avif`))
+    await base
+      .clone()
+      .webp({ quality: 74 })
+      .toFile(path.join(OUT, `${name}-${width}.webp`))
     result.push(w)
   }
   const height = Math.round((meta.height * widths[widths.length - 1]) / meta.width)
