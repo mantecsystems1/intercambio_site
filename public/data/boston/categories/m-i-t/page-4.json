@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_154145.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154145.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154145.jpg.84ea461077749ac49413.jpg",
       "filename": "20250609_154145.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -18,15 +18,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154145.jpg.84ea461077749ac49413.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154145.jpg.84ea461077749ac49413.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154145.jpg.84ea461077749ac49413.webp",
       "takenAt": "2025-06-09T15:41:45",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154145.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_154202.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154202.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154202.jpg.d4673aa5c33eed0e1e2e.jpg",
       "filename": "20250609_154202.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -38,15 +38,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154202.jpg.d4673aa5c33eed0e1e2e.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154202.jpg.d4673aa5c33eed0e1e2e.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154202.jpg.d4673aa5c33eed0e1e2e.webp",
       "takenAt": "2025-06-09T15:42:02",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154202.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_154203.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154203.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154203.jpg.acaa1f89bb3e4de9090d.jpg",
       "filename": "20250609_154203.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -58,15 +58,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154203.jpg.acaa1f89bb3e4de9090d.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154203.jpg.acaa1f89bb3e4de9090d.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154203.jpg.acaa1f89bb3e4de9090d.webp",
       "takenAt": "2025-06-09T15:42:03",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154203.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_154206.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154206.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154206.jpg.cbfce3552e94f9983f1a.jpg",
       "filename": "20250609_154206.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -78,11 +78,11 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_154206.jpg.cbfce3552e94f9983f1a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154206.jpg.cbfce3552e94f9983f1a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154206.jpg.cbfce3552e94f9983f1a.webp",
       "takenAt": "2025-06-09T15:42:06",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_154206.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_154217.mp4",
@@ -286,7 +286,7 @@
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_160909.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_160909.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_160909.jpg.2302afef8909a0646a97.jpg",
       "filename": "20250609_160909.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -298,15 +298,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_160909.jpg.2302afef8909a0646a97.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_160909.jpg.2302afef8909a0646a97.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_160909.jpg.2302afef8909a0646a97.webp",
       "takenAt": "2025-06-09T16:09:09",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_160909.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_161213.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161213.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161213.jpg.094fa459b6ae146a0cc9.jpg",
       "filename": "20250609_161213.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -318,15 +318,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161213.jpg.094fa459b6ae146a0cc9.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161213.jpg.094fa459b6ae146a0cc9.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161213.jpg.094fa459b6ae146a0cc9.webp",
       "takenAt": "2025-06-09T16:12:13",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161213.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_161215.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161215.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161215.jpg.ebf5a8897e07d7e72247.jpg",
       "filename": "20250609_161215.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -338,15 +338,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161215.jpg.ebf5a8897e07d7e72247.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161215.jpg.ebf5a8897e07d7e72247.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161215.jpg.ebf5a8897e07d7e72247.webp",
       "takenAt": "2025-06-09T16:12:15",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161215.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_161216.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161216.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161216.jpg.864e4310de9c638d19ee.jpg",
       "filename": "20250609_161216.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -358,15 +358,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161216.jpg.864e4310de9c638d19ee.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161216.jpg.864e4310de9c638d19ee.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161216.jpg.864e4310de9c638d19ee.webp",
       "takenAt": "2025-06-09T16:12:16",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161216.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_161232.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161232.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161232.jpg.5e7abdc48d5670c03048.jpg",
       "filename": "20250609_161232.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -378,15 +378,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161232.jpg.5e7abdc48d5670c03048.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161232.jpg.5e7abdc48d5670c03048.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161232.jpg.5e7abdc48d5670c03048.webp",
       "takenAt": "2025-06-09T16:12:32",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161232.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/M.I.T/20250609_161245.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161245.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161245.jpg.486c63a831e68ffdbd2f.jpg",
       "filename": "20250609_161245.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -398,11 +398,11 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/M.I.T/20250609_161245.jpg.486c63a831e68ffdbd2f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161245.jpg.486c63a831e68ffdbd2f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161245.jpg.486c63a831e68ffdbd2f.webp",
       "takenAt": "2025-06-09T16:12:45",
-      "categoryLabel": "M.I.T",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/M.I.T/20250609_161245.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "M.I.T"
     }
   ]
 }

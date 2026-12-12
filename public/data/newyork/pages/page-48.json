@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-05-53%204331.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-05-53%204331.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-05-53%204331.jpg.e72dde8f965c2eb95aa6.jpg",
       "filename": "25-06-15 10-05-53 4331.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -18,11 +18,11 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-05-53%204331.jpg.e72dde8f965c2eb95aa6.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-05-53%204331.jpg.e72dde8f965c2eb95aa6.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-05-53%204331.jpg.e72dde8f965c2eb95aa6.webp",
       "takenAt": "2025-06-15T10:05:53",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-05-53%204331.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-06-08%204332.mov",
@@ -46,7 +46,7 @@
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-06-16%204333.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-16%204333.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-16%204333.jpg.7cd7e75dce1deaa5a79f.jpg",
       "filename": "25-06-15 10-06-16 4333.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -59,15 +59,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-06-16%204333.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-16%204333.jpg.7cd7e75dce1deaa5a79f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-16%204333.jpg.7cd7e75dce1deaa5a79f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-16%204333.jpg.7cd7e75dce1deaa5a79f.webp",
       "takenAt": "2025-06-15T10:06:16",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-16%204333.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-06-31%204335.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-31%204335.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-31%204335.jpg.2228c4725c7473ae1a06.jpg",
       "filename": "25-06-15 10-06-31 4335.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -80,15 +80,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-06-31%204335.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-31%204335.jpg.2228c4725c7473ae1a06.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-31%204335.jpg.2228c4725c7473ae1a06.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-31%204335.jpg.2228c4725c7473ae1a06.webp",
       "takenAt": "2025-06-15T10:06:31",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-31%204335.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-06-37%204337.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-37%204337.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-37%204337.jpg.1085f3c1cebce2c59767.jpg",
       "filename": "25-06-15 10-06-37 4337.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -101,15 +101,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-06-37%204337.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-06-37%204337.jpg.1085f3c1cebce2c59767.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-37%204337.jpg.1085f3c1cebce2c59767.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-37%204337.jpg.1085f3c1cebce2c59767.webp",
       "takenAt": "2025-06-15T10:06:37",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-06-37%204337.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-07-06%204338.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-06%204338.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-06%204338.jpg.ed89bd117d7dd9df79de.jpg",
       "filename": "25-06-15 10-07-06 4338.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -122,15 +122,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-07-06%204338.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-06%204338.jpg.ed89bd117d7dd9df79de.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-06%204338.jpg.ed89bd117d7dd9df79de.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-06%204338.jpg.ed89bd117d7dd9df79de.webp",
       "takenAt": "2025-06-15T10:07:06",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-06%204338.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-07-07%204339.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-07%204339.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-07%204339.jpg.1cf0d34edf10b16560b9.jpg",
       "filename": "25-06-15 10-07-07 4339.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -143,15 +143,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-07-07%204339.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-07%204339.jpg.1cf0d34edf10b16560b9.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-07%204339.jpg.1cf0d34edf10b16560b9.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-07%204339.jpg.1cf0d34edf10b16560b9.webp",
       "takenAt": "2025-06-15T10:07:07",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-07%204339.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-07-09%204340.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-09%204340.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-09%204340.jpg.b7bf44bebcbde7ec52c2.jpg",
       "filename": "25-06-15 10-07-09 4340.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -164,15 +164,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-07-09%204340.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-09%204340.jpg.b7bf44bebcbde7ec52c2.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-09%204340.jpg.b7bf44bebcbde7ec52c2.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-09%204340.jpg.b7bf44bebcbde7ec52c2.webp",
       "takenAt": "2025-06-15T10:07:09",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-09%204340.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-07-16%204343.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-16%204343.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-16%204343.jpg.c153cb9c4f04ca0ef459.jpg",
       "filename": "25-06-15 10-07-16 4343.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -185,11 +185,11 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-07-16%204343.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-07-16%204343.jpg.c153cb9c4f04ca0ef459.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-16%204343.jpg.c153cb9c4f04ca0ef459.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-16%204343.jpg.c153cb9c4f04ca0ef459.webp",
       "takenAt": "2025-06-15T10:07:16",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-07-16%204343.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-08-54%204344.mov",
@@ -213,7 +213,7 @@
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-08-55%204345.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-55%204345.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-55%204345.jpg.d907a856c130557fc0a5.jpg",
       "filename": "25-06-15 10-08-55 4345.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -226,15 +226,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-08-55%204345.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-55%204345.jpg.d907a856c130557fc0a5.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-55%204345.jpg.d907a856c130557fc0a5.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-55%204345.jpg.d907a856c130557fc0a5.webp",
       "takenAt": "2025-06-15T10:08:55",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-55%204345.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-08-58%204346.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-58%204346.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-58%204346.jpg.4eee29fba575c8fc37af.jpg",
       "filename": "25-06-15 10-08-58 4346.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -247,15 +247,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-08-58%204346.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-58%204346.jpg.4eee29fba575c8fc37af.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-58%204346.jpg.4eee29fba575c8fc37af.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-58%204346.jpg.4eee29fba575c8fc37af.webp",
       "takenAt": "2025-06-15T10:08:58",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-58%204346.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-08-59%204347.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-59%204347.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-59%204347.jpg.0dd42a6c7b7d256cf785.jpg",
       "filename": "25-06-15 10-08-59 4347.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -268,15 +268,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-08-59%204347.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-08-59%204347.jpg.0dd42a6c7b7d256cf785.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-59%204347.jpg.0dd42a6c7b7d256cf785.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-59%204347.jpg.0dd42a6c7b7d256cf785.webp",
       "takenAt": "2025-06-15T10:08:59",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-08-59%204347.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-09-01%204348.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-01%204348.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-01%204348.jpg.290e9c5b8345e3ccb609.jpg",
       "filename": "25-06-15 10-09-01 4348.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -289,15 +289,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-09-01%204348.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-01%204348.jpg.290e9c5b8345e3ccb609.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-01%204348.jpg.290e9c5b8345e3ccb609.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-01%204348.jpg.290e9c5b8345e3ccb609.webp",
       "takenAt": "2025-06-15T10:09:01",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-01%204348.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-09-46%204349.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-46%204349.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-46%204349.jpg.408a4277f0421fea0f83.jpg",
       "filename": "25-06-15 10-09-46 4349.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -310,15 +310,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-09-46%204349.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-46%204349.jpg.408a4277f0421fea0f83.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-46%204349.jpg.408a4277f0421fea0f83.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-46%204349.jpg.408a4277f0421fea0f83.webp",
       "takenAt": "2025-06-15T10:09:46",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-46%204349.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-09-57%204350.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-57%204350.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-57%204350.jpg.bf0ddeb04668fa2acde9.jpg",
       "filename": "25-06-15 10-09-57 4350.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -331,15 +331,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-09-57%204350.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-57%204350.jpg.bf0ddeb04668fa2acde9.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-57%204350.jpg.bf0ddeb04668fa2acde9.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-57%204350.jpg.bf0ddeb04668fa2acde9.webp",
       "takenAt": "2025-06-15T10:09:57",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-57%204350.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-09-58%204351.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-58%204351.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-58%204351.jpg.f6072fe339429f4c48be.jpg",
       "filename": "25-06-15 10-09-58 4351.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -352,15 +352,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-09-58%204351.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-09-58%204351.jpg.f6072fe339429f4c48be.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-58%204351.jpg.f6072fe339429f4c48be.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-58%204351.jpg.f6072fe339429f4c48be.webp",
       "takenAt": "2025-06-15T10:09:58",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-09-58%204351.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-11-49%204352.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-49%204352.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-49%204352.jpg.e670fab8762aa47225a4.jpg",
       "filename": "25-06-15 10-11-49 4352.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -373,15 +373,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-11-49%204352.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-49%204352.jpg.e670fab8762aa47225a4.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-49%204352.jpg.e670fab8762aa47225a4.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-49%204352.jpg.e670fab8762aa47225a4.webp",
       "takenAt": "2025-06-15T10:11:49",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-49%204352.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-11-50%204353.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-50%204353.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-50%204353.jpg.4bbc40e7197e5436d517.jpg",
       "filename": "25-06-15 10-11-50 4353.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -394,15 +394,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-11-50%204353.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-50%204353.jpg.4bbc40e7197e5436d517.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-50%204353.jpg.4bbc40e7197e5436d517.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-50%204353.jpg.4bbc40e7197e5436d517.webp",
       "takenAt": "2025-06-15T10:11:50",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-50%204353.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-11-53%204354.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-53%204354.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-53%204354.jpg.8eb5c07241320ee49ecc.jpg",
       "filename": "25-06-15 10-11-53 4354.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -415,11 +415,11 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Central%20Park/25-06-15%2010-11-53%204354.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Central%20Park/25-06-15%2010-11-53%204354.jpg.8eb5c07241320ee49ecc.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-53%204354.jpg.8eb5c07241320ee49ecc.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-53%204354.jpg.8eb5c07241320ee49ecc.webp",
       "takenAt": "2025-06-15T10:11:53",
-      "categoryLabel": "Central Park",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Central%20Park/25-06-15%2010-11-53%204354.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Central Park"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Desembarque%20em%20Boston/20250601_140243.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Desembarque%20em%20Boston/20250601_140243.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Desembarque%20em%20Boston/20250601_140243.jpg.b78c1641eaf07f7d48d7.jpg",
       "filename": "20250601_140243.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -18,11 +18,11 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Desembarque%20em%20Boston/20250601_140243.jpg.b78c1641eaf07f7d48d7.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Desembarque%20em%20Boston/20250601_140243.jpg.b78c1641eaf07f7d48d7.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Desembarque%20em%20Boston/20250601_140243.jpg.b78c1641eaf07f7d48d7.webp",
       "takenAt": "2025-06-01T14:02:43",
-      "categoryLabel": "Desembarque em Boston",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Desembarque%20em%20Boston/20250601_140243.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Desembarque em Boston"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/20250606_142928.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/20250606_142928.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/20250606_142928.jpg.84a58dde28b344b24b06.jpg",
       "filename": "20250606_142928.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -18,11 +18,11 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/20250606_142928.jpg.84a58dde28b344b24b06.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/20250606_142928.jpg.84a58dde28b344b24b06.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/20250606_142928.jpg.84a58dde28b344b24b06.webp",
       "takenAt": "2025-06-06T14:29:28",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/20250606_142928.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/20250609_154217.mp4",
@@ -86,7 +86,7 @@
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-40-02%2026.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-02%2026.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-02%2026.j.jpg.27a050fdbf26e462a1f6.jpg",
       "filename": "25-06-10 20-40-02 26.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -98,15 +98,15 @@
       "h": 1870,
       "tw": 600,
       "th": 270,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-02%2026.j.jpg.27a050fdbf26e462a1f6.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-02%2026.j.jpg.27a050fdbf26e462a1f6.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-02%2026.j.jpg.27a050fdbf26e462a1f6.webp",
       "takenAt": "2025-06-10T20:40:02",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-02%2026.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-40-05%2031.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-05%2031.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-05%2031.j.jpg.f7c20e1b3031d45b4090.jpg",
       "filename": "25-06-10 20-40-05 31.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -118,15 +118,15 @@
       "h": 1870,
       "tw": 600,
       "th": 270,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-05%2031.j.jpg.f7c20e1b3031d45b4090.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-05%2031.j.jpg.f7c20e1b3031d45b4090.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-05%2031.j.jpg.f7c20e1b3031d45b4090.webp",
       "takenAt": "2025-06-10T20:40:05",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-05%2031.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-40-06%2031.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-06%2031.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-06%2031.j.jpg.7660056f64953d77eadc.jpg",
       "filename": "25-06-10 20-40-06 31.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -138,15 +138,15 @@
       "h": 1870,
       "tw": 600,
       "th": 270,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-40-06%2031.j.jpg.7660056f64953d77eadc.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-06%2031.j.jpg.7660056f64953d77eadc.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-06%2031.j.jpg.7660056f64953d77eadc.webp",
       "takenAt": "2025-06-10T20:40:06",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-40-06%2031.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-44-57%2002.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-57%2002.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-57%2002.j.jpg.ccd27f3f2d2e10b18fdc.jpg",
       "filename": "25-06-10 20-44-57 02.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -158,15 +158,15 @@
       "h": 900,
       "tw": 600,
       "th": 338,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-57%2002.j.jpg.ccd27f3f2d2e10b18fdc.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-57%2002.j.jpg.ccd27f3f2d2e10b18fdc.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-57%2002.j.jpg.ccd27f3f2d2e10b18fdc.webp",
       "takenAt": "2025-06-10T20:44:57",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-57%2002.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-44-57%2073.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-57%2073.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-57%2073.j.jpg.77516868eb5d6b2624f4.jpg",
       "filename": "25-06-10 20-44-57 73.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -178,15 +178,15 @@
       "h": 960,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-57%2073.j.jpg.77516868eb5d6b2624f4.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-57%2073.j.jpg.77516868eb5d6b2624f4.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-57%2073.j.jpg.77516868eb5d6b2624f4.webp",
       "takenAt": "2025-06-10T20:44:57",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-57%2073.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-44-58%2016.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-58%2016.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-58%2016.j.jpg.6de41df0271c92d09100.jpg",
       "filename": "25-06-10 20-44-58 16.j.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -198,15 +198,15 @@
       "h": 1600,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-58%2016.j.jpg.6de41df0271c92d09100.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-58%2016.j.jpg.6de41df0271c92d09100.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-58%2016.j.jpg.6de41df0271c92d09100.webp",
       "takenAt": "2025-06-10T20:44:58",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-58%2016.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-44-58%2076.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-58%2076.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-58%2076.j.jpg.b727947fd3166508b2bf.jpg",
       "filename": "25-06-10 20-44-58 76.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -218,15 +218,15 @@
       "h": 2304,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-58%2076.j.jpg.b727947fd3166508b2bf.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-58%2076.j.jpg.b727947fd3166508b2bf.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-58%2076.j.jpg.b727947fd3166508b2bf.webp",
       "takenAt": "2025-06-10T20:44:58",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-58%2076.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-44-59%2077.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-59%2077.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-59%2077.j.jpg.e045296599cf14db018f.jpg",
       "filename": "25-06-10 20-44-59 77.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -238,15 +238,15 @@
       "h": 2304,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-59%2077.j.jpg.e045296599cf14db018f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-59%2077.j.jpg.e045296599cf14db018f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-59%2077.j.jpg.e045296599cf14db018f.webp",
       "takenAt": "2025-06-10T20:44:59",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-59%2077.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-44-59%2078.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-59%2078.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-59%2078.j.jpg.68060672e9808ea2302a.jpg",
       "filename": "25-06-10 20-44-59 78.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -258,15 +258,15 @@
       "h": 2304,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-44-59%2078.j.jpg.68060672e9808ea2302a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-59%2078.j.jpg.68060672e9808ea2302a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-59%2078.j.jpg.68060672e9808ea2302a.webp",
       "takenAt": "2025-06-10T20:44:59",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-44-59%2078.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-45-03%2068.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-03%2068.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-03%2068.j.jpg.19f8692711eca3792412.jpg",
       "filename": "25-06-10 20-45-03 68.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -278,15 +278,15 @@
       "h": 1600,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-03%2068.j.jpg.19f8692711eca3792412.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-03%2068.j.jpg.19f8692711eca3792412.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-03%2068.j.jpg.19f8692711eca3792412.webp",
       "takenAt": "2025-06-10T20:45:03",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-03%2068.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-45-04%2028.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2028.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2028.j.jpg.c85fdf029ad6b917f2e7.jpg",
       "filename": "25-06-10 20-45-04 28.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -298,15 +298,15 @@
       "h": 1600,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2028.j.jpg.c85fdf029ad6b917f2e7.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2028.j.jpg.c85fdf029ad6b917f2e7.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2028.j.jpg.c85fdf029ad6b917f2e7.webp",
       "takenAt": "2025-06-10T20:45:04",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2028.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-45-04%2031.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2031.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2031.j.jpg.914e74b37f2c11347941.jpg",
       "filename": "25-06-10 20-45-04 31.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -318,15 +318,15 @@
       "h": 1600,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2031.j.jpg.914e74b37f2c11347941.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2031.j.jpg.914e74b37f2c11347941.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2031.j.jpg.914e74b37f2c11347941.webp",
       "takenAt": "2025-06-10T20:45:04",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2031.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-45-04%2034.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2034.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2034.j.jpg.e7bf9ad7385bb5122444.jpg",
       "filename": "25-06-10 20-45-04 34.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -338,15 +338,15 @@
       "h": 1200,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-04%2034.j.jpg.e7bf9ad7385bb5122444.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2034.j.jpg.e7bf9ad7385bb5122444.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2034.j.jpg.e7bf9ad7385bb5122444.webp",
       "takenAt": "2025-06-10T20:45:04",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-04%2034.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-45-10%2071.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-10%2071.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-10%2071.j.jpg.94cddf6a94ff9a1e8cc6.jpg",
       "filename": "25-06-10 20-45-10 71.j.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -358,15 +358,15 @@
       "h": 960,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-10%2071.j.jpg.94cddf6a94ff9a1e8cc6.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-10%2071.j.jpg.94cddf6a94ff9a1e8cc6.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-10%2071.j.jpg.94cddf6a94ff9a1e8cc6.webp",
       "takenAt": "2025-06-10T20:45:10",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-10%2071.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-45-16%2003.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-16%2003.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-16%2003.j.jpg.166e2e97e9b909eb8fa1.jpg",
       "filename": "25-06-10 20-45-16 03.j.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -378,15 +378,15 @@
       "h": 1716,
       "tw": 600,
       "th": 248,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-16%2003.j.jpg.166e2e97e9b909eb8fa1.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-16%2003.j.jpg.166e2e97e9b909eb8fa1.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-16%2003.j.jpg.166e2e97e9b909eb8fa1.webp",
       "takenAt": "2025-06-10T20:45:16",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-16%2003.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/diversas/25-06-10%2020-45-16%2081.j.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-16%2081.j.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-16%2081.j.jpg.9401a30ff445a4931d75.jpg",
       "filename": "25-06-10 20-45-16 81.j.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -398,11 +398,11 @@
       "h": 4160,
       "tw": 600,
       "th": 1066,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/diversas/25-06-10%2020-45-16%2081.j.jpg.9401a30ff445a4931d75.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-16%2081.j.jpg.9401a30ff445a4931d75.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-16%2081.j.jpg.9401a30ff445a4931d75.webp",
       "takenAt": "2025-06-10T20:45:16",
-      "categoryLabel": "diversas",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/diversas/25-06-10%2020-45-16%2081.j.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "diversas"
     }
   ]
 }

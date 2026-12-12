@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Ruas%20de%20Boston/25-06-26%2008-22-03%206798.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Ruas%20de%20Boston/25-06-26%2008-22-03%206798.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Ruas%20de%20Boston/25-06-26%2008-22-03%206798.jpg.6786e1f41f8acd542550.jpg",
       "filename": "25-06-26 08-22-03 6798.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -18,11 +18,11 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Ruas%20de%20Boston/25-06-26%2008-22-03%206798.jpg.6786e1f41f8acd542550.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Ruas%20de%20Boston/25-06-26%2008-22-03%206798.jpg.6786e1f41f8acd542550.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Ruas%20de%20Boston/25-06-26%2008-22-03%206798.jpg.6786e1f41f8acd542550.webp",
       "takenAt": "2025-06-26T08:22:03",
-      "categoryLabel": "Ruas de Boston",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Ruas%20de%20Boston/25-06-26%2008-22-03%206798.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Ruas de Boston"
     }
   ]
 }

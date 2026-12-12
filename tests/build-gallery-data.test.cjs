@@ -47,3 +47,38 @@ test('ordena por data de captura e calcula período e contagens', () => {
   assert.deepEqual(countTypes(items), { photos: 2, videos: 1, livePhotos: 0 })
   assert.equal(items[0].serverPath, undefined)
 })
+
+test('mantém cada par (dia, categoria) contínuo, na ordem em que começou no dia', () => {
+  const items = prepareItems([
+    { type: 'photo', src: 'https://m.test/Boston/a1.jpg', filename: '20250601_080000.jpg', category: 'A' },
+    { type: 'photo', src: 'https://m.test/Boston/b1.jpg', filename: '20250601_090000.jpg', category: 'B' },
+    { type: 'photo', src: 'https://m.test/Boston/a2.jpg', filename: '20250601_100000.jpg', category: 'A' },
+    { type: 'photo', src: 'https://m.test/Boston/c1.jpg', filename: '20250602_070000.jpg', category: 'B' },
+  ])
+  assert.deepEqual(
+    items.map((item) => `${item.takenAt.slice(8, 10)}${item.category}`),
+    ['01A', '01A', '01B', '02B']
+  )
+})
+
+test('preenche os derivados do manifesto só com URLs https da mesma origem', () => {
+  const { applyDerivatives } = require('../build-gallery-data.cjs')
+  const item = { src: 'https://m.test/Boston/a.jpg', thumb: 'https://m.test/thumbnails/Boston/a.jpg' }
+  const manifest = {
+    version: 1,
+    items: {
+      [item.src]: {
+        thumb: 'https://m.test/thumbnails/Boston/a.jpg.abc.jpg',
+        thumbWebp: 'https://m.test/thumbnails/Boston/a.jpg.abc.webp',
+        medium: 'https://outro.test/medium/a.jpg',
+        mediumWebp: 'javascript:alert(1)',
+      },
+    },
+  }
+  const result = applyDerivatives(item, manifest)
+  assert.equal(result.thumb, 'https://m.test/thumbnails/Boston/a.jpg.abc.jpg')
+  assert.equal(result.thumbWebp, 'https://m.test/thumbnails/Boston/a.jpg.abc.webp')
+  assert.equal(result.medium, undefined)
+  assert.equal(result.mediumWebp, undefined)
+  assert.equal(applyDerivatives(item, null), item)
+})

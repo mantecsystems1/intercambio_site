@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Ponte/25-06-14%2014-21-16%203626.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-21-16%203626.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-21-16%203626.jpg.0b75fb605f669f9ae68f.jpg",
       "filename": "25-06-14 14-21-16 3626.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -19,15 +19,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Ponte/25-06-14%2014-21-16%203626.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-21-16%203626.jpg.0b75fb605f669f9ae68f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-21-16%203626.jpg.0b75fb605f669f9ae68f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-21-16%203626.jpg.0b75fb605f669f9ae68f.webp",
       "takenAt": "2025-06-14T14:21:16",
-      "categoryLabel": "Ponte",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-21-16%203626.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Ponte"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Ponte/25-06-14%2014-28-01%203627.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-01%203627.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-01%203627.jpg.da91bcc26530741d81c5.jpg",
       "filename": "25-06-14 14-28-01 3627.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -40,15 +40,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Ponte/25-06-14%2014-28-01%203627.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-01%203627.jpg.da91bcc26530741d81c5.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-01%203627.jpg.da91bcc26530741d81c5.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-01%203627.jpg.da91bcc26530741d81c5.webp",
       "takenAt": "2025-06-14T14:28:01",
-      "categoryLabel": "Ponte",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-01%203627.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Ponte"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Ponte/25-06-14%2014-28-02%203628.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-02%203628.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-02%203628.jpg.c2fa9b02c189dd6ed4de.jpg",
       "filename": "25-06-14 14-28-02 3628.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -61,15 +61,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Ponte/25-06-14%2014-28-02%203628.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-02%203628.jpg.c2fa9b02c189dd6ed4de.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-02%203628.jpg.c2fa9b02c189dd6ed4de.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-02%203628.jpg.c2fa9b02c189dd6ed4de.webp",
       "takenAt": "2025-06-14T14:28:02",
-      "categoryLabel": "Ponte",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-02%203628.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Ponte"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Ponte/25-06-14%2014-28-03%203629.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-03%203629.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-03%203629.jpg.fbdaaf06e842dd4bbf37.jpg",
       "filename": "25-06-14 14-28-03 3629.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -81,11 +81,11 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Ponte/25-06-14%2014-28-03%203629.jpg.fbdaaf06e842dd4bbf37.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-03%203629.jpg.fbdaaf06e842dd4bbf37.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-03%203629.jpg.fbdaaf06e842dd4bbf37.webp",
       "takenAt": "2025-06-14T14:28:03",
-      "categoryLabel": "Ponte",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Ponte/25-06-14%2014-28-03%203629.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Ponte"
     }
   ]
 }

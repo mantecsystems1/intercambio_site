@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-00%204724.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-00%204724.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-00%204724.jpg.5e96f0963753dacd91fb.jpg",
       "filename": "25-06-15 14-37-00 4724.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -18,15 +18,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-00%204724.jpg.5e96f0963753dacd91fb.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-00%204724.jpg.5e96f0963753dacd91fb.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-00%204724.jpg.5e96f0963753dacd91fb.webp",
       "takenAt": "2025-06-15T14:37:00",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-00%204724.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204725.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204725.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204725.jpg.948d0fcb787c0762b3ec.jpg",
       "filename": "25-06-15 14-37-01 4725.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -38,15 +38,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204725.jpg.948d0fcb787c0762b3ec.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204725.jpg.948d0fcb787c0762b3ec.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204725.jpg.948d0fcb787c0762b3ec.webp",
       "takenAt": "2025-06-15T14:37:01",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204725.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204726.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204726.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204726.jpg.4476cb3ffce2466e732b.jpg",
       "filename": "25-06-15 14-37-01 4726.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -58,15 +58,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204726.jpg.4476cb3ffce2466e732b.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204726.jpg.4476cb3ffce2466e732b.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204726.jpg.4476cb3ffce2466e732b.webp",
       "takenAt": "2025-06-15T14:37:01",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-01%204726.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-24%204727.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-24%204727.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-24%204727.jpg.ea2d3f602896c09bb0fc.jpg",
       "filename": "25-06-15 14-37-24 4727.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -78,15 +78,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-24%204727.jpg.ea2d3f602896c09bb0fc.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-24%204727.jpg.ea2d3f602896c09bb0fc.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-24%204727.jpg.ea2d3f602896c09bb0fc.webp",
       "takenAt": "2025-06-15T14:37:24",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-24%204727.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-25%204728.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-25%204728.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-25%204728.jpg.af1fc4a6dbea788b14b9.jpg",
       "filename": "25-06-15 14-37-25 4728.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -98,15 +98,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-25%204728.jpg.af1fc4a6dbea788b14b9.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-25%204728.jpg.af1fc4a6dbea788b14b9.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-25%204728.jpg.af1fc4a6dbea788b14b9.webp",
       "takenAt": "2025-06-15T14:37:25",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-25%204728.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-26%204729.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-26%204729.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-26%204729.jpg.0e94e31dd78ead8b6df5.jpg",
       "filename": "25-06-15 14-37-26 4729.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -118,15 +118,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-26%204729.jpg.0e94e31dd78ead8b6df5.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-26%204729.jpg.0e94e31dd78ead8b6df5.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-26%204729.jpg.0e94e31dd78ead8b6df5.webp",
       "takenAt": "2025-06-15T14:37:26",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-26%204729.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-27%204730.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-27%204730.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-27%204730.jpg.1638e4a0ff751a15dbdf.jpg",
       "filename": "25-06-15 14-37-27 4730.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -138,15 +138,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-27%204730.jpg.1638e4a0ff751a15dbdf.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-27%204730.jpg.1638e4a0ff751a15dbdf.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-27%204730.jpg.1638e4a0ff751a15dbdf.webp",
       "takenAt": "2025-06-15T14:37:27",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-27%204730.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-28%204731.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-28%204731.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-28%204731.jpg.32f04c09f3a29d864e21.jpg",
       "filename": "25-06-15 14-37-28 4731.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -158,15 +158,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-28%204731.jpg.32f04c09f3a29d864e21.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-28%204731.jpg.32f04c09f3a29d864e21.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-28%204731.jpg.32f04c09f3a29d864e21.webp",
       "takenAt": "2025-06-15T14:37:28",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-28%204731.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-37-29%204732.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-29%204732.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-29%204732.jpg.56b5393c00d55c4cefad.jpg",
       "filename": "25-06-15 14-37-29 4732.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -178,11 +178,11 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-37-29%204732.jpg.56b5393c00d55c4cefad.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-29%204732.jpg.56b5393c00d55c4cefad.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-29%204732.jpg.56b5393c00d55c4cefad.webp",
       "takenAt": "2025-06-15T14:37:29",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-37-29%204732.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-45-49%204733.mov",
@@ -226,7 +226,7 @@
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-20%204735.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-20%204735.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-20%204735.jpg.92b50fe6a65caeb35146.jpg",
       "filename": "25-06-15 14-47-20 4735.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -238,15 +238,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-20%204735.jpg.92b50fe6a65caeb35146.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-20%204735.jpg.92b50fe6a65caeb35146.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-20%204735.jpg.92b50fe6a65caeb35146.webp",
       "takenAt": "2025-06-15T14:47:20",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-20%204735.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-21%204736.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-21%204736.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-21%204736.jpg.acf930202118fb7de3f5.jpg",
       "filename": "25-06-15 14-47-21 4736.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -258,15 +258,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-21%204736.jpg.acf930202118fb7de3f5.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-21%204736.jpg.acf930202118fb7de3f5.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-21%204736.jpg.acf930202118fb7de3f5.webp",
       "takenAt": "2025-06-15T14:47:21",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-21%204736.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-24%204737.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-24%204737.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-24%204737.jpg.0bbb9f0c73a98b167cdc.jpg",
       "filename": "25-06-15 14-47-24 4737.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -278,15 +278,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-24%204737.jpg.0bbb9f0c73a98b167cdc.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-24%204737.jpg.0bbb9f0c73a98b167cdc.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-24%204737.jpg.0bbb9f0c73a98b167cdc.webp",
       "takenAt": "2025-06-15T14:47:24",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-24%204737.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-25%204738.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-25%204738.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-25%204738.jpg.c535ef0f5e96047a7332.jpg",
       "filename": "25-06-15 14-47-25 4738.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -298,15 +298,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-25%204738.jpg.c535ef0f5e96047a7332.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-25%204738.jpg.c535ef0f5e96047a7332.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-25%204738.jpg.c535ef0f5e96047a7332.webp",
       "takenAt": "2025-06-15T14:47:25",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-25%204738.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-27%204739.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-27%204739.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-27%204739.jpg.6de7f1c31d8554e3c3e8.jpg",
       "filename": "25-06-15 14-47-27 4739.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -318,15 +318,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-27%204739.jpg.6de7f1c31d8554e3c3e8.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-27%204739.jpg.6de7f1c31d8554e3c3e8.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-27%204739.jpg.6de7f1c31d8554e3c3e8.webp",
       "takenAt": "2025-06-15T14:47:27",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-27%204739.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-30%204740.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-30%204740.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-30%204740.jpg.e2f54665a1b6820611fa.jpg",
       "filename": "25-06-15 14-47-30 4740.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -338,15 +338,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-30%204740.jpg.e2f54665a1b6820611fa.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-30%204740.jpg.e2f54665a1b6820611fa.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-30%204740.jpg.e2f54665a1b6820611fa.webp",
       "takenAt": "2025-06-15T14:47:30",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-30%204740.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-37%204741.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-37%204741.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-37%204741.jpg.8a54f1edbb3060dc4f88.jpg",
       "filename": "25-06-15 14-47-37 4741.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -358,15 +358,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-37%204741.jpg.8a54f1edbb3060dc4f88.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-37%204741.jpg.8a54f1edbb3060dc4f88.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-37%204741.jpg.8a54f1edbb3060dc4f88.webp",
       "takenAt": "2025-06-15T14:47:37",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-37%204741.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-39%204742.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-39%204742.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-39%204742.jpg.9f55a4ce052d8389ac78.jpg",
       "filename": "25-06-15 14-47-39 4742.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -378,15 +378,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-39%204742.jpg.9f55a4ce052d8389ac78.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-39%204742.jpg.9f55a4ce052d8389ac78.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-39%204742.jpg.9f55a4ce052d8389ac78.webp",
       "takenAt": "2025-06-15T14:47:39",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-39%204742.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Empire%20State%20Building/25-06-15%2014-47-49%204743.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-49%204743.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-49%204743.jpg.0efeb043e7ea584c913d.jpg",
       "filename": "25-06-15 14-47-49 4743.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -398,11 +398,11 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Empire%20State%20Building/25-06-15%2014-47-49%204743.jpg.0efeb043e7ea584c913d.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-49%204743.jpg.0efeb043e7ea584c913d.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-49%204743.jpg.0efeb043e7ea584c913d.webp",
       "takenAt": "2025-06-15T14:47:49",
-      "categoryLabel": "Empire State Building",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Empire%20State%20Building/25-06-15%2014-47-49%204743.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Empire State Building"
     }
   ]
 }

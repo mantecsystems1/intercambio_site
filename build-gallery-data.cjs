@@ -161,6 +161,35 @@ function applyDimensions(item, dimensions) {
   return { ...item, w, h, tw, th: Math.round((h * tw) / w) }
 }
 
+// Derivados publicados (miniatura e versão média, JPEG e WebP, com hash no nome).
+// Só aceita URLs https da mesma origem do original.
+function applyDerivatives(item, manifest) {
+  const published = manifest?.items?.[item.src]
+  if (!published) return item
+  const result = { ...item }
+  for (const field of ['thumb', 'thumbWebp', 'medium', 'mediumWebp']) {
+    try {
+      const url = new URL(published[field])
+      if (url.protocol === 'https:' && url.origin === new URL(item.src).origin) result[field] = url.href
+    } catch {
+      /* campo ausente ou inválido: mantém o valor original */
+    }
+  }
+  return result
+}
+
+function loadManifest() {
+  const file = path.join(process.cwd(), 'data-source', 'derivatives-manifest.json')
+  if (!fs.existsSync(file)) return null
+  try {
+    const manifest = JSON.parse(fs.readFileSync(file, 'utf8'))
+    return manifest?.version === 1 ? manifest : null
+  } catch (error) {
+    console.warn(`derivatives-manifest.json inválido, ignorado: ${error.message}`)
+    return null
+  }
+}
+
 function loadDimensions() {
   const file = path.join(process.cwd(), 'data-source', 'dimensions.json')
   if (!fs.existsSync(file)) return {}
@@ -172,13 +201,34 @@ function loadDimensions() {
   }
 }
 
-function prepareItems(rawItems, dimensions = {}) {
-  return mergeLivePhotos(rawItems)
+// Ordem de diário: por dia; dentro do dia, as categorias na ordem em que começaram
+// naquele dia; dentro da categoria, por horário. Assim cada (dia, categoria) fica contínuo.
+function prepareItems(rawItems, dimensions = {}, manifest = null) {
+  const items = mergeLivePhotos(rawItems)
     .map((item) => applyDimensions(item, dimensions))
-    .map((item) => ({ ...item, takenAt: takenAt(item) }))
-    .map((item, index) => ({ item, index }))
-    .sort((a, b) => (a.item.takenAt < b.item.takenAt ? -1 : a.item.takenAt > b.item.takenAt ? 1 : a.index - b.index))
-    .map(({ item }) => normalizeItem(item))
+    .map((item) => (isVideo(item) ? item : applyDerivatives(item, manifest)))
+    .map((item, index) => ({ ...item, takenAt: takenAt(item), _index: index }))
+  const dayOf = (item) => item.takenAt.slice(0, 10)
+  const groupStart = new Map()
+  items.forEach((item) => {
+    const key = `${dayOf(item)}|${item.category || 'Outros'}`
+    const current = groupStart.get(key)
+    if (current === undefined || item.takenAt < current) groupStart.set(key, item.takenAt)
+  })
+  const compare = (a, b) => (a < b ? -1 : a > b ? 1 : 0)
+  return items
+    .sort((a, b) => {
+      const ga = groupStart.get(`${dayOf(a)}|${a.category || 'Outros'}`)
+      const gb = groupStart.get(`${dayOf(b)}|${b.category || 'Outros'}`)
+      return (
+        compare(dayOf(a), dayOf(b)) ||
+        compare(ga, gb) ||
+        compare(a.category || '', b.category || '') ||
+        compare(a.takenAt, b.takenAt) ||
+        a._index - b._index
+      )
+    })
+    .map(({ _index, ...item }) => normalizeItem(item))
 }
 
 function dateRange(items) {
@@ -217,7 +267,7 @@ function writePages(baseDir, city, items, getPath) {
   return { pages, totalPages }
 }
 
-function buildCity(sourceDir, city, sourceFile, dimensions = {}) {
+function buildCity(sourceDir, city, sourceFile, dimensions = {}, manifest = null) {
   const rawPath = fs.existsSync(path.join(process.cwd(), 'data-source', sourceFile))
     ? path.join(process.cwd(), 'data-source', sourceFile)
     : path.join(sourceDir, sourceFile)
@@ -230,7 +280,7 @@ function buildCity(sourceDir, city, sourceFile, dimensions = {}) {
   cleanDir(cityDir)
 
   const raw = JSON.parse(fs.readFileSync(rawPath, 'utf8'))
-  const items = prepareItems(raw.items || [], dimensions)
+  const items = prepareItems(raw.items || [], dimensions, manifest)
 
   const allPages = writePages(sourceDir, city, items, (page) => pagePath(city, page))
   const categoryMap = new Map()
@@ -295,7 +345,8 @@ function summarizeCity(city, items, categories) {
 function main() {
   const sourceDir = path.join(process.cwd(), 'public', 'data')
   const dimensions = loadDimensions()
-  const cities = CITY_FILES.map((city) => buildCity(sourceDir, city.key, city.source, dimensions)).filter(Boolean)
+  const manifest = loadManifest()
+  const cities = CITY_FILES.map((city) => buildCity(sourceDir, city.key, city.source, dimensions, manifest)).filter(Boolean)
   const summaryFile = path.join(process.cwd(), 'src', 'data', 'summary.json')
   ensureDir(path.dirname(summaryFile))
   writeJson(summaryFile, { cities })
@@ -307,6 +358,7 @@ module.exports = {
   takenAtFromFilename,
   mergeLivePhotos,
   applyDimensions,
+  applyDerivatives,
   prepareItems,
   dateRange,
   countTypes,

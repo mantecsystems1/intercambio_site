@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_155840.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_155840.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_155840.jpg.0a6d68b88b9252427e33.jpg",
       "filename": "20250603_155840.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -18,15 +18,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_155840.jpg.0a6d68b88b9252427e33.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_155840.jpg.0a6d68b88b9252427e33.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_155840.jpg.0a6d68b88b9252427e33.webp",
       "takenAt": "2025-06-03T15:58:40",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_155840.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_160537.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_160537.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_160537.jpg.d589478c1ea434c78e16.jpg",
       "filename": "20250603_160537.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -38,15 +38,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_160537.jpg.d589478c1ea434c78e16.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_160537.jpg.d589478c1ea434c78e16.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_160537.jpg.d589478c1ea434c78e16.webp",
       "takenAt": "2025-06-03T16:05:37",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_160537.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161437.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161437.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161437.jpg.d1377865fb48ce56fe15.jpg",
       "filename": "20250603_161437.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -58,15 +58,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161437.jpg.d1377865fb48ce56fe15.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161437.jpg.d1377865fb48ce56fe15.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161437.jpg.d1377865fb48ce56fe15.webp",
       "takenAt": "2025-06-03T16:14:37",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161437.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161513.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161513.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161513.jpg.e53f23c99b14c5df4ef7.jpg",
       "filename": "20250603_161513.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -78,15 +78,15 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161513.jpg.e53f23c99b14c5df4ef7.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161513.jpg.e53f23c99b14c5df4ef7.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161513.jpg.e53f23c99b14c5df4ef7.webp",
       "takenAt": "2025-06-03T16:15:13",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161513.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161516.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161516.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161516.jpg.89a8f49e4becb2fd482e.jpg",
       "filename": "20250603_161516.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -98,15 +98,15 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161516.jpg.89a8f49e4becb2fd482e.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161516.jpg.89a8f49e4becb2fd482e.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161516.jpg.89a8f49e4becb2fd482e.webp",
       "takenAt": "2025-06-03T16:15:16",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161516.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161520.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161520.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161520.jpg.7ba01a5dd8b8926383dd.jpg",
       "filename": "20250603_161520.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -118,15 +118,15 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161520.jpg.7ba01a5dd8b8926383dd.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161520.jpg.7ba01a5dd8b8926383dd.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161520.jpg.7ba01a5dd8b8926383dd.webp",
       "takenAt": "2025-06-03T16:15:20",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161520.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161523.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161523.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161523.jpg.2a1d63fb2018c185b7aa.jpg",
       "filename": "20250603_161523.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -138,15 +138,15 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161523.jpg.2a1d63fb2018c185b7aa.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161523.jpg.2a1d63fb2018c185b7aa.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161523.jpg.2a1d63fb2018c185b7aa.webp",
       "takenAt": "2025-06-03T16:15:23",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161523.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161535.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161535.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161535.jpg.961b02b890e79ae5365f.jpg",
       "filename": "20250603_161535.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -158,15 +158,15 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161535.jpg.961b02b890e79ae5365f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161535.jpg.961b02b890e79ae5365f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161535.jpg.961b02b890e79ae5365f.webp",
       "takenAt": "2025-06-03T16:15:35",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161535.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161544.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161544.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161544.jpg.1affa02f0a2268f55f31.jpg",
       "filename": "20250603_161544.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -178,15 +178,15 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161544.jpg.1affa02f0a2268f55f31.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161544.jpg.1affa02f0a2268f55f31.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161544.jpg.1affa02f0a2268f55f31.webp",
       "takenAt": "2025-06-03T16:15:44",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161544.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161547.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161547.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161547.jpg.21d0f74c7aa21181e6a7.jpg",
       "filename": "20250603_161547.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -198,15 +198,15 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161547.jpg.21d0f74c7aa21181e6a7.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161547.jpg.21d0f74c7aa21181e6a7.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161547.jpg.21d0f74c7aa21181e6a7.webp",
       "takenAt": "2025-06-03T16:15:47",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161547.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161552.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161552.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161552.jpg.857a1de74bf0f49e4e0f.jpg",
       "filename": "20250603_161552.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -218,15 +218,15 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161552.jpg.857a1de74bf0f49e4e0f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161552.jpg.857a1de74bf0f49e4e0f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161552.jpg.857a1de74bf0f49e4e0f.webp",
       "takenAt": "2025-06-03T16:15:52",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161552.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_161555.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161555.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161555.jpg.2a4bcc2d25d3573ef3ab.jpg",
       "filename": "20250603_161555.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -238,11 +238,11 @@
       "h": 3296,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_161555.jpg.2a4bcc2d25d3573ef3ab.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161555.jpg.2a4bcc2d25d3573ef3ab.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161555.jpg.2a4bcc2d25d3573ef3ab.webp",
       "takenAt": "2025-06-03T16:15:55",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_161555.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_173720.jpg",
@@ -286,7 +286,7 @@
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Pier/20250603_173744.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_173744.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_173744.jpg.72db9e1b90118bdd2826.jpg",
       "filename": "20250603_173744.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -298,11 +298,11 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Pier/20250603_173744.jpg.72db9e1b90118bdd2826.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_173744.jpg.72db9e1b90118bdd2826.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_173744.jpg.72db9e1b90118bdd2826.webp",
       "takenAt": "2025-06-03T17:37:44",
-      "categoryLabel": "Pier",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Pier/20250603_173744.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Pier"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Ruas%20de%20Boston/25-06-20%2008-18-46%204C31.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Ruas%20de%20Boston/25-06-20%2008-18-46%204C31.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Ruas%20de%20Boston/25-06-20%2008-18-46%204C31.jpg.8860a6acbb714e72ca15.jpg",
       "filename": "25-06-20 08-18-46 4C31.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -18,15 +18,15 @@
       "h": 3664,
       "tw": 600,
       "th": 1066,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Ruas%20de%20Boston/25-06-20%2008-18-46%204C31.jpg.8860a6acbb714e72ca15.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Ruas%20de%20Boston/25-06-20%2008-18-46%204C31.jpg.8860a6acbb714e72ca15.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Ruas%20de%20Boston/25-06-20%2008-18-46%204C31.jpg.8860a6acbb714e72ca15.webp",
       "takenAt": "2025-06-20T08:18:46",
-      "categoryLabel": "Ruas de Boston",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Ruas%20de%20Boston/25-06-20%2008-18-46%204C31.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Ruas de Boston"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/EC%20College/25-06-20%2010-15-06%206198.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2010-15-06%206198.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2010-15-06%206198.jpg.be957abe4f665bc0cb3b.jpg",
       "filename": "25-06-20 10-15-06 6198.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -38,15 +38,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2010-15-06%206198.jpg.be957abe4f665bc0cb3b.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2010-15-06%206198.jpg.be957abe4f665bc0cb3b.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2010-15-06%206198.jpg.be957abe4f665bc0cb3b.webp",
       "takenAt": "2025-06-20T10:15:06",
-      "categoryLabel": "EC College",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2010-15-06%206198.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "EC College"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/EC%20College/25-06-20%2011-27-07%206199.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-27-07%206199.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-27-07%206199.jpg.4faa6d5d7622cc6dfbbf.jpg",
       "filename": "25-06-20 11-27-07 6199.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -58,15 +58,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-27-07%206199.jpg.4faa6d5d7622cc6dfbbf.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-27-07%206199.jpg.4faa6d5d7622cc6dfbbf.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-27-07%206199.jpg.4faa6d5d7622cc6dfbbf.webp",
       "takenAt": "2025-06-20T11:27:07",
-      "categoryLabel": "EC College",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-27-07%206199.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "EC College"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/EC%20College/25-06-20%2011-33-40%206200.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-33-40%206200.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-33-40%206200.jpg.bcc44ff1b4abd176f147.jpg",
       "filename": "25-06-20 11-33-40 6200.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -78,15 +78,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-33-40%206200.jpg.bcc44ff1b4abd176f147.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-33-40%206200.jpg.bcc44ff1b4abd176f147.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-33-40%206200.jpg.bcc44ff1b4abd176f147.webp",
       "takenAt": "2025-06-20T11:33:40",
-      "categoryLabel": "EC College",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-33-40%206200.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "EC College"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/EC%20College/25-06-20%2011-53-37%206201.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-53-37%206201.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-53-37%206201.jpg.7babae2b5781ca900cf7.jpg",
       "filename": "25-06-20 11-53-37 6201.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -98,15 +98,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2011-53-37%206201.jpg.7babae2b5781ca900cf7.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-53-37%206201.jpg.7babae2b5781ca900cf7.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-53-37%206201.jpg.7babae2b5781ca900cf7.webp",
       "takenAt": "2025-06-20T11:53:37",
-      "categoryLabel": "EC College",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2011-53-37%206201.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "EC College"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/EC%20College/25-06-20%2012-02-09%206202.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2012-02-09%206202.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2012-02-09%206202.jpg.7200f43e809954856503.jpg",
       "filename": "25-06-20 12-02-09 6202.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -118,15 +118,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/EC%20College/25-06-20%2012-02-09%206202.jpg.7200f43e809954856503.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2012-02-09%206202.jpg.7200f43e809954856503.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2012-02-09%206202.jpg.7200f43e809954856503.webp",
       "takenAt": "2025-06-20T12:02:09",
-      "categoryLabel": "EC College",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/EC%20College/25-06-20%2012-02-09%206202.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "EC College"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-17%206203.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-17%206203.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-17%206203.jpg.6fc053d1e5fe67b8a343.jpg",
       "filename": "25-06-20 13-01-17 6203.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -138,15 +138,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-17%206203.jpg.6fc053d1e5fe67b8a343.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-17%206203.jpg.6fc053d1e5fe67b8a343.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-17%206203.jpg.6fc053d1e5fe67b8a343.webp",
       "takenAt": "2025-06-20T13:01:17",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-17%206203.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-20%206204.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-20%206204.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-20%206204.jpg.e251dd8f7fb6611d53e0.jpg",
       "filename": "25-06-20 13-01-20 6204.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -158,15 +158,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-20%206204.jpg.e251dd8f7fb6611d53e0.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-20%206204.jpg.e251dd8f7fb6611d53e0.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-20%206204.jpg.e251dd8f7fb6611d53e0.webp",
       "takenAt": "2025-06-20T13:01:20",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-20%206204.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-25%206205.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-25%206205.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-25%206205.jpg.d5cac8fe8d9b679a74c1.jpg",
       "filename": "25-06-20 13-01-25 6205.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -178,15 +178,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-25%206205.jpg.d5cac8fe8d9b679a74c1.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-25%206205.jpg.d5cac8fe8d9b679a74c1.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-25%206205.jpg.d5cac8fe8d9b679a74c1.webp",
       "takenAt": "2025-06-20T13:01:25",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-25%206205.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-27%206206.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-27%206206.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-27%206206.jpg.26849c4e5979e80c3c36.jpg",
       "filename": "25-06-20 13-01-27 6206.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -198,15 +198,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-27%206206.jpg.26849c4e5979e80c3c36.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-27%206206.jpg.26849c4e5979e80c3c36.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-27%206206.jpg.26849c4e5979e80c3c36.webp",
       "takenAt": "2025-06-20T13:01:27",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-27%206206.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-30%206207.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-30%206207.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-30%206207.jpg.97bfdd02db76615cceaa.jpg",
       "filename": "25-06-20 13-01-30 6207.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -218,15 +218,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-30%206207.jpg.97bfdd02db76615cceaa.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-30%206207.jpg.97bfdd02db76615cceaa.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-30%206207.jpg.97bfdd02db76615cceaa.webp",
       "takenAt": "2025-06-20T13:01:30",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-30%206207.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-37%206208.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-37%206208.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-37%206208.jpg.b3a4f08287bfef853217.jpg",
       "filename": "25-06-20 13-01-37 6208.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -238,15 +238,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-37%206208.jpg.b3a4f08287bfef853217.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-37%206208.jpg.b3a4f08287bfef853217.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-37%206208.jpg.b3a4f08287bfef853217.webp",
       "takenAt": "2025-06-20T13:01:37",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-01-37%206208.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-04%206209.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-04%206209.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-04%206209.jpg.9eb9b38256ea1c22617d.jpg",
       "filename": "25-06-20 13-02-04 6209.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -258,15 +258,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-04%206209.jpg.9eb9b38256ea1c22617d.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-04%206209.jpg.9eb9b38256ea1c22617d.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-04%206209.jpg.9eb9b38256ea1c22617d.webp",
       "takenAt": "2025-06-20T13:02:04",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-04%206209.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-19%206210.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-19%206210.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-19%206210.jpg.77025b8c4e54399a1a07.jpg",
       "filename": "25-06-20 13-02-19 6210.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -278,15 +278,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-19%206210.jpg.77025b8c4e54399a1a07.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-19%206210.jpg.77025b8c4e54399a1a07.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-19%206210.jpg.77025b8c4e54399a1a07.webp",
       "takenAt": "2025-06-20T13:02:19",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-19%206210.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-21%206211.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-21%206211.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-21%206211.jpg.37c9fe1b112938725a96.jpg",
       "filename": "25-06-20 13-02-21 6211.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -298,15 +298,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-21%206211.jpg.37c9fe1b112938725a96.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-21%206211.jpg.37c9fe1b112938725a96.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-21%206211.jpg.37c9fe1b112938725a96.webp",
       "takenAt": "2025-06-20T13:02:21",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-21%206211.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-23%206212.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-23%206212.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-23%206212.jpg.8eaf77a201ac442938c5.jpg",
       "filename": "25-06-20 13-02-23 6212.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -318,15 +318,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-23%206212.jpg.8eaf77a201ac442938c5.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-23%206212.jpg.8eaf77a201ac442938c5.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-23%206212.jpg.8eaf77a201ac442938c5.webp",
       "takenAt": "2025-06-20T13:02:23",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-23%206212.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-31%206213.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-31%206213.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-31%206213.jpg.c3e7249e664e383d0518.jpg",
       "filename": "25-06-20 13-02-31 6213.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -338,15 +338,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-31%206213.jpg.c3e7249e664e383d0518.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-31%206213.jpg.c3e7249e664e383d0518.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-31%206213.jpg.c3e7249e664e383d0518.webp",
       "takenAt": "2025-06-20T13:02:31",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-31%206213.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-32%206214.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-32%206214.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-32%206214.jpg.d5564be6bf030ccb781c.jpg",
       "filename": "25-06-20 13-02-32 6214.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -358,15 +358,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-32%206214.jpg.d5564be6bf030ccb781c.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-32%206214.jpg.d5564be6bf030ccb781c.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-32%206214.jpg.d5564be6bf030ccb781c.webp",
       "takenAt": "2025-06-20T13:02:32",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-32%206214.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-49%206215.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-49%206215.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-49%206215.jpg.39a11fd7e0ac7d73ea16.jpg",
       "filename": "25-06-20 13-02-49 6215.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -378,15 +378,15 @@
       "h": 3088,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-49%206215.jpg.39a11fd7e0ac7d73ea16.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-49%206215.jpg.39a11fd7e0ac7d73ea16.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-49%206215.jpg.39a11fd7e0ac7d73ea16.webp",
       "takenAt": "2025-06-20T13:02:49",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-49%206215.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-56%206216.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-56%206216.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-56%206216.jpg.1f793cf28e7ce05e03ea.jpg",
       "filename": "25-06-20 13-02-56 6216.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -398,11 +398,11 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-56%206216.jpg.1f793cf28e7ce05e03ea.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-56%206216.jpg.1f793cf28e7ce05e03ea.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-56%206216.jpg.1f793cf28e7ce05e03ea.webp",
       "takenAt": "2025-06-20T13:02:56",
-      "categoryLabel": "Suprema Corte Massachusetts",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Suprema%20Corte%20Michigan/25-06-20%2013-02-56%206216.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Suprema Corte Massachusetts"
     }
   ]
 }

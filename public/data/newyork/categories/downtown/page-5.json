@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-38-52%204569.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-52%204569.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-52%204569.jpg.e428365fbeee13095e37.jpg",
       "filename": "25-06-15 11-38-52 4569.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -19,15 +19,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-38-52%204569.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-52%204569.jpg.e428365fbeee13095e37.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-52%204569.jpg.e428365fbeee13095e37.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-52%204569.jpg.e428365fbeee13095e37.webp",
       "takenAt": "2025-06-15T11:38:52",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-52%204569.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-38-57%204570.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-57%204570.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-57%204570.jpg.370e37861f559c553314.jpg",
       "filename": "25-06-15 11-38-57 4570.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -40,15 +40,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-38-57%204570.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-57%204570.jpg.370e37861f559c553314.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-57%204570.jpg.370e37861f559c553314.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-57%204570.jpg.370e37861f559c553314.webp",
       "takenAt": "2025-06-15T11:38:57",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-57%204570.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-38-59%204571.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-59%204571.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-59%204571.jpg.40a6700228de7d783e6c.jpg",
       "filename": "25-06-15 11-38-59 4571.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -61,15 +61,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-38-59%204571.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-59%204571.jpg.40a6700228de7d783e6c.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-59%204571.jpg.40a6700228de7d783e6c.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-59%204571.jpg.40a6700228de7d783e6c.webp",
       "takenAt": "2025-06-15T11:38:59",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-59%204571.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-38-59%20C2FC.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-59%20C2FC.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-59%20C2FC.jpg.3f86322bb3b07b9bba51.jpg",
       "filename": "25-06-15 11-38-59 C2FC.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -81,15 +81,15 @@
       "h": 4096,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-38-59%20C2FC.jpg.3f86322bb3b07b9bba51.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-59%20C2FC.jpg.3f86322bb3b07b9bba51.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-59%20C2FC.jpg.3f86322bb3b07b9bba51.webp",
       "takenAt": "2025-06-15T11:38:59",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-38-59%20C2FC.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-39-13%204572.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-39-13%204572.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-39-13%204572.jpg.01f6e08894fa9445388a.jpg",
       "filename": "25-06-15 11-39-13 4572.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -102,15 +102,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-39-13%204572.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-39-13%204572.jpg.01f6e08894fa9445388a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-39-13%204572.jpg.01f6e08894fa9445388a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-39-13%204572.jpg.01f6e08894fa9445388a.webp",
       "takenAt": "2025-06-15T11:39:13",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-39-13%204572.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-40-34%204573.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-40-34%204573.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-40-34%204573.jpg.8f95ebf5fe84b89921dd.jpg",
       "filename": "25-06-15 11-40-34 4573.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -123,15 +123,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-40-34%204573.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-40-34%204573.jpg.8f95ebf5fe84b89921dd.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-40-34%204573.jpg.8f95ebf5fe84b89921dd.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-40-34%204573.jpg.8f95ebf5fe84b89921dd.webp",
       "takenAt": "2025-06-15T11:40:34",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-40-34%204573.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-40-39%204574.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-40-39%204574.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-40-39%204574.jpg.45c80fa1de35f2cb2a54.jpg",
       "filename": "25-06-15 11-40-39 4574.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -144,15 +144,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-40-39%204574.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-40-39%204574.jpg.45c80fa1de35f2cb2a54.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-40-39%204574.jpg.45c80fa1de35f2cb2a54.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-40-39%204574.jpg.45c80fa1de35f2cb2a54.webp",
       "takenAt": "2025-06-15T11:40:39",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-40-39%204574.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-43-32%204575.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-43-32%204575.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-43-32%204575.jpg.e8565f13a4b084d7f9dd.jpg",
       "filename": "25-06-15 11-43-32 4575.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -165,15 +165,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-43-32%204575.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-43-32%204575.jpg.e8565f13a4b084d7f9dd.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-43-32%204575.jpg.e8565f13a4b084d7f9dd.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-43-32%204575.jpg.e8565f13a4b084d7f9dd.webp",
       "takenAt": "2025-06-15T11:43:32",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-43-32%204575.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-43-57%204576.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-43-57%204576.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-43-57%204576.jpg.89f86a0bda33d3e19825.jpg",
       "filename": "25-06-15 11-43-57 4576.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -186,15 +186,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2011-43-57%204576.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2011-43-57%204576.jpg.89f86a0bda33d3e19825.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-43-57%204576.jpg.89f86a0bda33d3e19825.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-43-57%204576.jpg.89f86a0bda33d3e19825.webp",
       "takenAt": "2025-06-15T11:43:57",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2011-43-57%204576.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2013-25-35%204578.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-35%204578.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-35%204578.jpg.36007de8e19cd0b6d54a.jpg",
       "filename": "25-06-15 13-25-35 4578.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -207,15 +207,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2013-25-35%204578.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-35%204578.jpg.36007de8e19cd0b6d54a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-35%204578.jpg.36007de8e19cd0b6d54a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-35%204578.jpg.36007de8e19cd0b6d54a.webp",
       "takenAt": "2025-06-15T13:25:35",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-35%204578.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2013-25-45%204579.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-45%204579.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-45%204579.jpg.60356c245bedcc494c05.jpg",
       "filename": "25-06-15 13-25-45 4579.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -228,15 +228,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2013-25-45%204579.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-45%204579.jpg.60356c245bedcc494c05.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-45%204579.jpg.60356c245bedcc494c05.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-45%204579.jpg.60356c245bedcc494c05.webp",
       "takenAt": "2025-06-15T13:25:45",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-45%204579.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2013-25-46%204580.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-46%204580.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-46%204580.jpg.a0f1d8c02992c302e253.jpg",
       "filename": "25-06-15 13-25-46 4580.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -249,15 +249,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2013-25-46%204580.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-46%204580.jpg.a0f1d8c02992c302e253.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-46%204580.jpg.a0f1d8c02992c302e253.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-46%204580.jpg.a0f1d8c02992c302e253.webp",
       "takenAt": "2025-06-15T13:25:46",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-46%204580.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Downtown/25-06-15%2013-25-55%204581.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-55%204581.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-55%204581.jpg.e981dccffee79020d7be.jpg",
       "filename": "25-06-15 13-25-55 4581.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -269,11 +269,11 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Downtown/25-06-15%2013-25-55%204581.jpg.e981dccffee79020d7be.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-55%204581.jpg.e981dccffee79020d7be.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-55%204581.jpg.e981dccffee79020d7be.webp",
       "takenAt": "2025-06-15T13:25:55",
-      "categoryLabel": "Downtown",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Downtown/25-06-15%2013-25-55%204581.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Downtown"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-37-38%204066.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-38%204066.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-38%204066.jpg.b02ecd8fa5108a953aaf.jpg",
       "filename": "25-06-14 20-37-38 4066.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -19,15 +19,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-37-38%204066.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-38%204066.jpg.b02ecd8fa5108a953aaf.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-38%204066.jpg.b02ecd8fa5108a953aaf.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-38%204066.jpg.b02ecd8fa5108a953aaf.webp",
       "takenAt": "2025-06-14T20:37:38",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-38%204066.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-37-44%204067.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-44%204067.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-44%204067.jpg.d56466e9b70655c81237.jpg",
       "filename": "25-06-14 20-37-44 4067.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -40,15 +40,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-37-44%204067.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-44%204067.jpg.d56466e9b70655c81237.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-44%204067.jpg.d56466e9b70655c81237.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-44%204067.jpg.d56466e9b70655c81237.webp",
       "takenAt": "2025-06-14T20:37:44",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-44%204067.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-37-51%204068.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-51%204068.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-51%204068.jpg.e99fee91c89167342492.jpg",
       "filename": "25-06-14 20-37-51 4068.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -61,15 +61,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-37-51%204068.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-51%204068.jpg.e99fee91c89167342492.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-51%204068.jpg.e99fee91c89167342492.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-51%204068.jpg.e99fee91c89167342492.webp",
       "takenAt": "2025-06-14T20:37:51",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-51%204068.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-37-52%204069.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-52%204069.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-52%204069.jpg.8719e7bbd209d3f936ec.jpg",
       "filename": "25-06-14 20-37-52 4069.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -82,15 +82,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-37-52%204069.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-37-52%204069.jpg.8719e7bbd209d3f936ec.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-52%204069.jpg.8719e7bbd209d3f936ec.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-52%204069.jpg.8719e7bbd209d3f936ec.webp",
       "takenAt": "2025-06-14T20:37:52",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-37-52%204069.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-38-07%204070.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-07%204070.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-07%204070.jpg.e379a624057d6a487a35.jpg",
       "filename": "25-06-14 20-38-07 4070.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -103,15 +103,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-38-07%204070.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-07%204070.jpg.e379a624057d6a487a35.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-07%204070.jpg.e379a624057d6a487a35.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-07%204070.jpg.e379a624057d6a487a35.webp",
       "takenAt": "2025-06-14T20:38:07",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-07%204070.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-38-08%204071.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-08%204071.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-08%204071.jpg.7f32874280d76d250d45.jpg",
       "filename": "25-06-14 20-38-08 4071.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -124,15 +124,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-38-08%204071.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-08%204071.jpg.7f32874280d76d250d45.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-08%204071.jpg.7f32874280d76d250d45.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-08%204071.jpg.7f32874280d76d250d45.webp",
       "takenAt": "2025-06-14T20:38:08",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-08%204071.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-38-09%204072.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-09%204072.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-09%204072.jpg.75d0d3bb6c0598b22fce.jpg",
       "filename": "25-06-14 20-38-09 4072.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -145,15 +145,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-38-09%204072.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-38-09%204072.jpg.75d0d3bb6c0598b22fce.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-09%204072.jpg.75d0d3bb6c0598b22fce.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-09%204072.jpg.75d0d3bb6c0598b22fce.webp",
       "takenAt": "2025-06-14T20:38:09",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-38-09%204072.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-32%204073.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-32%204073.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-32%204073.jpg.853ef2ce04c6d862d593.jpg",
       "filename": "25-06-14 20-41-32 4073.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -166,15 +166,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-32%204073.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-32%204073.jpg.853ef2ce04c6d862d593.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-32%204073.jpg.853ef2ce04c6d862d593.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-32%204073.jpg.853ef2ce04c6d862d593.webp",
       "takenAt": "2025-06-14T20:41:32",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-32%204073.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-34%204074.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-34%204074.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-34%204074.jpg.5da470260c828c5bc9ad.jpg",
       "filename": "25-06-14 20-41-34 4074.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -187,15 +187,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-34%204074.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-34%204074.jpg.5da470260c828c5bc9ad.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-34%204074.jpg.5da470260c828c5bc9ad.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-34%204074.jpg.5da470260c828c5bc9ad.webp",
       "takenAt": "2025-06-14T20:41:34",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-34%204074.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-37%204075.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-37%204075.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-37%204075.jpg.3402453d9642f51de8de.jpg",
       "filename": "25-06-14 20-41-37 4075.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -208,15 +208,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-37%204075.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-37%204075.jpg.3402453d9642f51de8de.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-37%204075.jpg.3402453d9642f51de8de.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-37%204075.jpg.3402453d9642f51de8de.webp",
       "takenAt": "2025-06-14T20:41:37",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-37%204075.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-38%204076.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-38%204076.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-38%204076.jpg.8bf7ee01bb6a205eb1f0.jpg",
       "filename": "25-06-14 20-41-38 4076.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -229,15 +229,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-38%204076.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-38%204076.jpg.8bf7ee01bb6a205eb1f0.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-38%204076.jpg.8bf7ee01bb6a205eb1f0.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-38%204076.jpg.8bf7ee01bb6a205eb1f0.webp",
       "takenAt": "2025-06-14T20:41:38",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-38%204076.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-41%204077.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-41%204077.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-41%204077.jpg.0ce50882df9316551483.jpg",
       "filename": "25-06-14 20-41-41 4077.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -250,15 +250,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-41%204077.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-41%204077.jpg.0ce50882df9316551483.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-41%204077.jpg.0ce50882df9316551483.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-41%204077.jpg.0ce50882df9316551483.webp",
       "takenAt": "2025-06-14T20:41:41",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-41%204077.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-43%204078.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-43%204078.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-43%204078.jpg.8abdf91b887b5f266448.jpg",
       "filename": "25-06-14 20-41-43 4078.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -271,15 +271,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-43%204078.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-43%204078.jpg.8abdf91b887b5f266448.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-43%204078.jpg.8abdf91b887b5f266448.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-43%204078.jpg.8abdf91b887b5f266448.webp",
       "takenAt": "2025-06-14T20:41:43",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-43%204078.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-46%204079.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-46%204079.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-46%204079.jpg.743711169e02c60bf915.jpg",
       "filename": "25-06-14 20-41-46 4079.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -292,15 +292,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-46%204079.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-46%204079.jpg.743711169e02c60bf915.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-46%204079.jpg.743711169e02c60bf915.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-46%204079.jpg.743711169e02c60bf915.webp",
       "takenAt": "2025-06-14T20:41:46",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-46%204079.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-47%204080.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-47%204080.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-47%204080.jpg.4c7c98b4c4531f702543.jpg",
       "filename": "25-06-14 20-41-47 4080.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -313,15 +313,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-47%204080.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-47%204080.jpg.4c7c98b4c4531f702543.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-47%204080.jpg.4c7c98b4c4531f702543.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-47%204080.jpg.4c7c98b4c4531f702543.webp",
       "takenAt": "2025-06-14T20:41:47",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-47%204080.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-51%204081.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-51%204081.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-51%204081.jpg.2372240a3bb69aab4f12.jpg",
       "filename": "25-06-14 20-41-51 4081.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -334,15 +334,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-51%204081.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-51%204081.jpg.2372240a3bb69aab4f12.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-51%204081.jpg.2372240a3bb69aab4f12.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-51%204081.jpg.2372240a3bb69aab4f12.webp",
       "takenAt": "2025-06-14T20:41:51",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-51%204081.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-53%204082.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-53%204082.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-53%204082.jpg.d3e76bc0a6b6e282a71d.jpg",
       "filename": "25-06-14 20-41-53 4082.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -355,15 +355,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-53%204082.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-53%204082.jpg.d3e76bc0a6b6e282a71d.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-53%204082.jpg.d3e76bc0a6b6e282a71d.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-53%204082.jpg.d3e76bc0a6b6e282a71d.webp",
       "takenAt": "2025-06-14T20:41:53",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-53%204082.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-57%204083.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-57%204083.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-57%204083.jpg.3090c3ffc2a400f62272.jpg",
       "filename": "25-06-14 20-41-57 4083.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -376,15 +376,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-57%204083.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-57%204083.jpg.3090c3ffc2a400f62272.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-57%204083.jpg.3090c3ffc2a400f62272.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-57%204083.jpg.3090c3ffc2a400f62272.webp",
       "takenAt": "2025-06-14T20:41:57",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-57%204083.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-59%204084.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-59%204084.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-59%204084.jpg.1894c94971f4eb87d89e.jpg",
       "filename": "25-06-14 20-41-59 4084.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -397,15 +397,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-41-59%204084.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-41-59%204084.jpg.1894c94971f4eb87d89e.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-59%204084.jpg.1894c94971f4eb87d89e.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-59%204084.jpg.1894c94971f4eb87d89e.webp",
       "takenAt": "2025-06-14T20:41:59",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-41-59%204084.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-42-58%204085.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-42-58%204085.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-42-58%204085.jpg.8d99115e1b612ca07aa0.jpg",
       "filename": "25-06-14 20-42-58 4085.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -418,11 +418,11 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/times%20square/25-06-14%2020-42-58%204085.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/times%20square/25-06-14%2020-42-58%204085.jpg.8d99115e1b612ca07aa0.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-42-58%204085.jpg.8d99115e1b612ca07aa0.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-42-58%204085.jpg.8d99115e1b612ca07aa0.webp",
       "takenAt": "2025-06-14T20:42:58",
-      "categoryLabel": "Times Square",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/times%20square/25-06-14%2020-42-58%204085.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Times Square"
     }
   ]
 }

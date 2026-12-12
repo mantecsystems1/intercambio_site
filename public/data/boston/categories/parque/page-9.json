@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5183.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5183.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5183.JPG.a2ff3fddff002cf25e7a.jpg",
       "filename": "IMG_5183.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -18,15 +18,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5183.JPG.a2ff3fddff002cf25e7a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5183.JPG.a2ff3fddff002cf25e7a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5183.JPG.a2ff3fddff002cf25e7a.webp",
       "takenAt": "2025-06-16T18:52:26.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5183.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5184.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5184.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5184.JPG.6020ed644afae5daaec1.jpg",
       "filename": "IMG_5184.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -38,15 +38,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5184.JPG.6020ed644afae5daaec1.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5184.JPG.6020ed644afae5daaec1.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5184.JPG.6020ed644afae5daaec1.webp",
       "takenAt": "2025-06-16T18:52:38.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5184.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5185.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5185.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5185.JPG.395159a22bf8437281dd.jpg",
       "filename": "IMG_5185.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -58,15 +58,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5185.JPG.395159a22bf8437281dd.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5185.JPG.395159a22bf8437281dd.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5185.JPG.395159a22bf8437281dd.webp",
       "takenAt": "2025-06-16T18:52:39.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5185.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5186.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5186.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5186.JPG.8f42341b10b27256722a.jpg",
       "filename": "IMG_5186.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -78,15 +78,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5186.JPG.8f42341b10b27256722a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5186.JPG.8f42341b10b27256722a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5186.JPG.8f42341b10b27256722a.webp",
       "takenAt": "2025-06-16T18:52:41.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5186.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5187.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5187.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5187.JPG.0684d0c8d4411178d572.jpg",
       "filename": "IMG_5187.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -98,15 +98,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5187.JPG.0684d0c8d4411178d572.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5187.JPG.0684d0c8d4411178d572.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5187.JPG.0684d0c8d4411178d572.webp",
       "takenAt": "2025-06-16T18:52:43.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5187.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5188.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5188.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5188.JPG.5aad6d4bc075757b1365.jpg",
       "filename": "IMG_5188.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -118,15 +118,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5188.JPG.5aad6d4bc075757b1365.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5188.JPG.5aad6d4bc075757b1365.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5188.JPG.5aad6d4bc075757b1365.webp",
       "takenAt": "2025-06-16T18:52:59.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5188.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5189.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5189.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5189.JPG.5691cf6a996d1f4cee92.jpg",
       "filename": "IMG_5189.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -138,15 +138,15 @@
       "h": 4032,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5189.JPG.5691cf6a996d1f4cee92.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5189.JPG.5691cf6a996d1f4cee92.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5189.JPG.5691cf6a996d1f4cee92.webp",
       "takenAt": "2025-06-16T18:53:06.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5189.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5190.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5190.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5190.JPG.0fe6060e4152bc1ef5f2.jpg",
       "filename": "IMG_5190.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -158,15 +158,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5190.JPG.0fe6060e4152bc1ef5f2.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5190.JPG.0fe6060e4152bc1ef5f2.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5190.JPG.0fe6060e4152bc1ef5f2.webp",
       "takenAt": "2025-06-16T18:54:07.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5190.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5191.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5191.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5191.JPG.3904333efb2a39125b14.jpg",
       "filename": "IMG_5191.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -178,15 +178,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5191.JPG.3904333efb2a39125b14.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5191.JPG.3904333efb2a39125b14.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5191.JPG.3904333efb2a39125b14.webp",
       "takenAt": "2025-06-16T18:54:09.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5191.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5192.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5192.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5192.JPG.2dd33d8201b4493f5d87.jpg",
       "filename": "IMG_5192.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -198,15 +198,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5192.JPG.2dd33d8201b4493f5d87.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5192.JPG.2dd33d8201b4493f5d87.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5192.JPG.2dd33d8201b4493f5d87.webp",
       "takenAt": "2025-06-16T18:54:13.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5192.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5193.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5193.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5193.JPG.ed47febddab5513a3b03.jpg",
       "filename": "IMG_5193.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -218,15 +218,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5193.JPG.ed47febddab5513a3b03.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5193.JPG.ed47febddab5513a3b03.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5193.JPG.ed47febddab5513a3b03.webp",
       "takenAt": "2025-06-16T18:54:15.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5193.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5194.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5194.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5194.JPG.d67db4f8101a701f4cea.jpg",
       "filename": "IMG_5194.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -238,15 +238,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5194.JPG.d67db4f8101a701f4cea.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5194.JPG.d67db4f8101a701f4cea.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5194.JPG.d67db4f8101a701f4cea.webp",
       "takenAt": "2025-06-16T18:54:18.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5194.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5195.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5195.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5195.JPG.28bf75a5665410d52696.jpg",
       "filename": "IMG_5195.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -258,15 +258,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5195.JPG.28bf75a5665410d52696.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5195.JPG.28bf75a5665410d52696.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5195.JPG.28bf75a5665410d52696.webp",
       "takenAt": "2025-06-16T18:54:19.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5195.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5196.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5196.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5196.JPG.ea2642e3afc3cbd6b884.jpg",
       "filename": "IMG_5196.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -278,15 +278,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5196.JPG.ea2642e3afc3cbd6b884.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5196.JPG.ea2642e3afc3cbd6b884.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5196.JPG.ea2642e3afc3cbd6b884.webp",
       "takenAt": "2025-06-16T18:54:45.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5196.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5197.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5197.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5197.JPG.4641698dfa45b14bd64d.jpg",
       "filename": "IMG_5197.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -298,15 +298,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5197.JPG.4641698dfa45b14bd64d.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5197.JPG.4641698dfa45b14bd64d.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5197.JPG.4641698dfa45b14bd64d.webp",
       "takenAt": "2025-06-16T18:54:52.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5197.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5198.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5198.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5198.JPG.01eee4fede2323fbe376.jpg",
       "filename": "IMG_5198.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -318,15 +318,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5198.JPG.01eee4fede2323fbe376.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5198.JPG.01eee4fede2323fbe376.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5198.JPG.01eee4fede2323fbe376.webp",
       "takenAt": "2025-06-16T18:54:57.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5198.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5199.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5199.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5199.JPG.e0add8c6d64467f20bb4.jpg",
       "filename": "IMG_5199.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -338,15 +338,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5199.JPG.e0add8c6d64467f20bb4.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5199.JPG.e0add8c6d64467f20bb4.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5199.JPG.e0add8c6d64467f20bb4.webp",
       "takenAt": "2025-06-16T18:54:59.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5199.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5200.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5200.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5200.JPG.ec3ab8466fb0feb0af9f.jpg",
       "filename": "IMG_5200.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -358,15 +358,15 @@
       "h": 3024,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5200.JPG.ec3ab8466fb0feb0af9f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5200.JPG.ec3ab8466fb0feb0af9f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5200.JPG.ec3ab8466fb0feb0af9f.webp",
       "takenAt": "2025-06-16T18:55:06.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5200.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5201.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5201.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5201.JPG.9bd3716d340d5c306dcf.jpg",
       "filename": "IMG_5201.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -378,15 +378,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5201.JPG.9bd3716d340d5c306dcf.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5201.JPG.9bd3716d340d5c306dcf.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5201.JPG.9bd3716d340d5c306dcf.webp",
       "takenAt": "2025-06-16T18:55:52.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5201.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Parque/IMG_5202.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5202.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5202.JPG.de417c22e36eb1c756e0.jpg",
       "filename": "IMG_5202.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -398,11 +398,11 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Parque/IMG_5202.JPG.de417c22e36eb1c756e0.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5202.JPG.de417c22e36eb1c756e0.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5202.JPG.de417c22e36eb1c756e0.webp",
       "takenAt": "2025-06-16T18:55:57.000Z",
-      "categoryLabel": "Parque",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Parque/IMG_5202.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Parque"
     }
   ]
 }

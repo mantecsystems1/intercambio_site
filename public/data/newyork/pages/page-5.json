@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-16%203469.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-16%203469.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-16%203469.jpg.c065383a2c2b9020c44d.jpg",
       "filename": "25-06-14 12-42-16 3469.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -19,15 +19,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-16%203469.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-16%203469.jpg.c065383a2c2b9020c44d.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-16%203469.jpg.c065383a2c2b9020c44d.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-16%203469.jpg.c065383a2c2b9020c44d.webp",
       "takenAt": "2025-06-14T12:42:16",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-16%203469.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-23%203470.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-23%203470.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-23%203470.jpg.398706469501697f8449.jpg",
       "filename": "25-06-14 12-42-23 3470.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -40,15 +40,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-23%203470.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-23%203470.jpg.398706469501697f8449.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-23%203470.jpg.398706469501697f8449.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-23%203470.jpg.398706469501697f8449.webp",
       "takenAt": "2025-06-14T12:42:23",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-23%203470.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-24%203471.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-24%203471.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-24%203471.jpg.2816bb3ad46506a91377.jpg",
       "filename": "25-06-14 12-42-24 3471.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -61,15 +61,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-24%203471.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-24%203471.jpg.2816bb3ad46506a91377.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-24%203471.jpg.2816bb3ad46506a91377.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-24%203471.jpg.2816bb3ad46506a91377.webp",
       "takenAt": "2025-06-14T12:42:24",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-24%203471.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-25%203472.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-25%203472.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-25%203472.jpg.fa463a38df84e167d168.jpg",
       "filename": "25-06-14 12-42-25 3472.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -82,15 +82,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-25%203472.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-25%203472.jpg.fa463a38df84e167d168.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-25%203472.jpg.fa463a38df84e167d168.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-25%203472.jpg.fa463a38df84e167d168.webp",
       "takenAt": "2025-06-14T12:42:25",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-25%203472.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-26%203473.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-26%203473.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-26%203473.jpg.13ddf966e171b6f307b6.jpg",
       "filename": "25-06-14 12-42-26 3473.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -103,15 +103,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-26%203473.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-26%203473.jpg.13ddf966e171b6f307b6.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-26%203473.jpg.13ddf966e171b6f307b6.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-26%203473.jpg.13ddf966e171b6f307b6.webp",
       "takenAt": "2025-06-14T12:42:26",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-26%203473.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-29%203474.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-29%203474.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-29%203474.jpg.9102574d58085847bd1f.jpg",
       "filename": "25-06-14 12-42-29 3474.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -124,15 +124,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-29%203474.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-29%203474.jpg.9102574d58085847bd1f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-29%203474.jpg.9102574d58085847bd1f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-29%203474.jpg.9102574d58085847bd1f.webp",
       "takenAt": "2025-06-14T12:42:29",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-29%203474.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-46%203475.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-46%203475.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-46%203475.jpg.46fdae0a3cf4e0993b00.jpg",
       "filename": "25-06-14 12-42-46 3475.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -145,15 +145,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-42-46%203475.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-42-46%203475.jpg.46fdae0a3cf4e0993b00.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-46%203475.jpg.46fdae0a3cf4e0993b00.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-46%203475.jpg.46fdae0a3cf4e0993b00.webp",
       "takenAt": "2025-06-14T12:42:46",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-42-46%203475.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-43-30%203476.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-30%203476.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-30%203476.jpg.d5684b6bcce585f537b3.jpg",
       "filename": "25-06-14 12-43-30 3476.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -166,15 +166,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-43-30%203476.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-30%203476.jpg.d5684b6bcce585f537b3.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-30%203476.jpg.d5684b6bcce585f537b3.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-30%203476.jpg.d5684b6bcce585f537b3.webp",
       "takenAt": "2025-06-14T12:43:30",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-30%203476.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-43-35%203477.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-35%203477.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-35%203477.jpg.8c3c089129efdbc8e033.jpg",
       "filename": "25-06-14 12-43-35 3477.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -187,15 +187,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-43-35%203477.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-35%203477.jpg.8c3c089129efdbc8e033.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-35%203477.jpg.8c3c089129efdbc8e033.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-35%203477.jpg.8c3c089129efdbc8e033.webp",
       "takenAt": "2025-06-14T12:43:35",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-35%203477.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-43-39%203478.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-39%203478.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-39%203478.jpg.7b5f517884eefc6405da.jpg",
       "filename": "25-06-14 12-43-39 3478.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -208,15 +208,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-43-39%203478.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-43-39%203478.jpg.7b5f517884eefc6405da.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-39%203478.jpg.7b5f517884eefc6405da.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-39%203478.jpg.7b5f517884eefc6405da.webp",
       "takenAt": "2025-06-14T12:43:39",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-43-39%203478.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2012-59-20%20EAB2.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-59-20%20EAB2.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-59-20%20EAB2.jpg.1e5513b5dffaceb323c2.jpg",
       "filename": "25-06-14 12-59-20 EAB2.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -228,15 +228,15 @@
       "h": 3840,
       "tw": 600,
       "th": 1067,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2012-59-20%20EAB2.jpg.1e5513b5dffaceb323c2.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-59-20%20EAB2.jpg.1e5513b5dffaceb323c2.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-59-20%20EAB2.jpg.1e5513b5dffaceb323c2.webp",
       "takenAt": "2025-06-14T12:59:20",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2012-59-20%20EAB2.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-00-10%203481.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-10%203481.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-10%203481.jpg.78076523a77f37dd8ad0.jpg",
       "filename": "25-06-14 13-00-10 3481.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -249,15 +249,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-00-10%203481.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-10%203481.jpg.78076523a77f37dd8ad0.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-10%203481.jpg.78076523a77f37dd8ad0.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-10%203481.jpg.78076523a77f37dd8ad0.webp",
       "takenAt": "2025-06-14T13:00:10",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-10%203481.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-00-12%203482.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-12%203482.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-12%203482.jpg.0dcc58aa8f4259303f36.jpg",
       "filename": "25-06-14 13-00-12 3482.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -270,15 +270,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-00-12%203482.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-12%203482.jpg.0dcc58aa8f4259303f36.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-12%203482.jpg.0dcc58aa8f4259303f36.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-12%203482.jpg.0dcc58aa8f4259303f36.webp",
       "takenAt": "2025-06-14T13:00:12",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-12%203482.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-00-27%203483.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-27%203483.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-27%203483.jpg.20c97bdc427a85f952f5.jpg",
       "filename": "25-06-14 13-00-27 3483.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -291,15 +291,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-00-27%203483.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-27%203483.jpg.20c97bdc427a85f952f5.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-27%203483.jpg.20c97bdc427a85f952f5.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-27%203483.jpg.20c97bdc427a85f952f5.webp",
       "takenAt": "2025-06-14T13:00:27",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-27%203483.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-00-29%203484.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-29%203484.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-29%203484.jpg.fede3923438708cebd3e.jpg",
       "filename": "25-06-14 13-00-29 3484.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -312,15 +312,15 @@
       "tw": 600,
       "th": 450,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-00-29%203484.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-00-29%203484.jpg.fede3923438708cebd3e.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-29%203484.jpg.fede3923438708cebd3e.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-29%203484.jpg.fede3923438708cebd3e.webp",
       "takenAt": "2025-06-14T13:00:29",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-00-29%203484.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-02-32%203485.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-32%203485.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-32%203485.jpg.a498326a73ccf39c9ad9.jpg",
       "filename": "25-06-14 13-02-32 3485.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -333,15 +333,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-02-32%203485.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-32%203485.jpg.a498326a73ccf39c9ad9.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-32%203485.jpg.a498326a73ccf39c9ad9.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-32%203485.jpg.a498326a73ccf39c9ad9.webp",
       "takenAt": "2025-06-14T13:02:32",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-32%203485.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-02-55%203486.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-55%203486.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-55%203486.jpg.b9d35b0c4430fade5e9a.jpg",
       "filename": "25-06-14 13-02-55 3486.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -354,15 +354,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-02-55%203486.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-55%203486.jpg.b9d35b0c4430fade5e9a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-55%203486.jpg.b9d35b0c4430fade5e9a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-55%203486.jpg.b9d35b0c4430fade5e9a.webp",
       "takenAt": "2025-06-14T13:02:55",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-55%203486.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-02-58%203487.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-58%203487.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-58%203487.jpg.5d714916e996477d9272.jpg",
       "filename": "25-06-14 13-02-58 3487.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -375,15 +375,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-02-58%203487.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-02-58%203487.jpg.5d714916e996477d9272.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-58%203487.jpg.5d714916e996477d9272.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-58%203487.jpg.5d714916e996477d9272.webp",
       "takenAt": "2025-06-14T13:02:58",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-02-58%203487.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-09-34%203488.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-09-34%203488.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-09-34%203488.jpg.7a85636e36dd279861a8.jpg",
       "filename": "25-06-14 13-09-34 3488.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -396,15 +396,15 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-09-34%203488.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-09-34%203488.jpg.7a85636e36dd279861a8.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-09-34%203488.jpg.7a85636e36dd279861a8.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-09-34%203488.jpg.7a85636e36dd279861a8.webp",
       "takenAt": "2025-06-14T13:09:34",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-09-34%203488.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-09-40%203489.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-09-40%203489.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-09-40%203489.jpg.a6ba476ef938bbd6f3b5.jpg",
       "filename": "25-06-14 13-09-40 3489.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -417,11 +417,11 @@
       "tw": 600,
       "th": 800,
       "motion": "https://galeria.portalmantec.com.br/NewYork/Viagem/25-06-14%2013-09-40%203489.mov",
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Viagem/25-06-14%2013-09-40%203489.jpg.a6ba476ef938bbd6f3b5.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-09-40%203489.jpg.a6ba476ef938bbd6f3b5.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-09-40%203489.jpg.a6ba476ef938bbd6f3b5.webp",
       "takenAt": "2025-06-14T13:09:40",
-      "categoryLabel": "Viagem",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Viagem/25-06-14%2013-09-40%203489.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Viagem"
     }
   ]
 }

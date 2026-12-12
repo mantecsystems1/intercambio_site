@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Come%C3%A7o/20250531_220413.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Come%C3%A7o/20250531_220413.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Come%C3%A7o/20250531_220413.jpg.7c9eb274fa54de5e4fa6.jpg",
       "filename": "20250531_220413.jpg",
       "device": "Samsung A50",
       "type": "photo",
@@ -18,11 +18,11 @@
       "h": 3567,
       "tw": 600,
       "th": 708,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Come%C3%A7o/20250531_220413.jpg.7c9eb274fa54de5e4fa6.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Come%C3%A7o/20250531_220413.jpg.7c9eb274fa54de5e4fa6.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Come%C3%A7o/20250531_220413.jpg.7c9eb274fa54de5e4fa6.webp",
       "takenAt": "2025-05-31T22:04:13",
-      "categoryLabel": "Começo",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Come%C3%A7o/20250531_220413.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Começo"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Come%C3%A7o/20250531_220941.mp4",

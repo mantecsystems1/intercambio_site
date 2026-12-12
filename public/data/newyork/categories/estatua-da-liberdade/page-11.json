@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-49%203983.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-49%203983.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-49%203983.jpg.28aab08d84149e8a7a87.jpg",
       "filename": "25-06-14 19-09-49 3983.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -18,15 +18,15 @@
       "h": 8064,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-49%203983.jpg.28aab08d84149e8a7a87.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-49%203983.jpg.28aab08d84149e8a7a87.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-49%203983.jpg.28aab08d84149e8a7a87.webp",
       "takenAt": "2025-06-14T19:09:49",
-      "categoryLabel": "Estátua da Liberdade",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-49%203983.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Estátua da Liberdade"
     },
     {
       "src": "https://galeria.portalmantec.com.br/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-54%203984.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-54%203984.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-54%203984.jpg.f7e7b2f9025197767029.jpg",
       "filename": "25-06-14 19-09-54 3984.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -38,11 +38,11 @@
       "h": 8064,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-54%203984.jpg.f7e7b2f9025197767029.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-54%203984.jpg.f7e7b2f9025197767029.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-54%203984.jpg.f7e7b2f9025197767029.webp",
       "takenAt": "2025-06-14T19:09:54",
-      "categoryLabel": "Estátua da Liberdade",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/NewYork/Estatua%20da%20Liberdade/25-06-14%2019-09-54%203984.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Estátua da Liberdade"
     }
   ]
 }

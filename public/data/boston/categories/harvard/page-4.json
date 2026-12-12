@@ -6,7 +6,7 @@
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5326.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5326.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5326.JPG.376388be91a38accfc8b.jpg",
       "filename": "IMG_5326.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -18,15 +18,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5326.JPG.376388be91a38accfc8b.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5326.JPG.376388be91a38accfc8b.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5326.JPG.376388be91a38accfc8b.webp",
       "takenAt": "2025-06-17T18:35:41.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5326.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5327.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5327.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5327.JPG.f0fc7e2146a477635baf.jpg",
       "filename": "IMG_5327.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -38,15 +38,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5327.JPG.f0fc7e2146a477635baf.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5327.JPG.f0fc7e2146a477635baf.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5327.JPG.f0fc7e2146a477635baf.webp",
       "takenAt": "2025-06-17T18:35:43.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5327.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5328.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5328.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5328.JPG.6a418536662608286b5a.jpg",
       "filename": "IMG_5328.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -58,15 +58,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5328.JPG.6a418536662608286b5a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5328.JPG.6a418536662608286b5a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5328.JPG.6a418536662608286b5a.webp",
       "takenAt": "2025-06-17T18:35:44.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5328.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5329.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5329.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5329.JPG.d832fc7de512437cd98d.jpg",
       "filename": "IMG_5329.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -78,15 +78,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5329.JPG.d832fc7de512437cd98d.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5329.JPG.d832fc7de512437cd98d.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5329.JPG.d832fc7de512437cd98d.webp",
       "takenAt": "2025-06-17T18:36:10.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5329.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5330.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5330.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5330.JPG.54d96644afac96411407.jpg",
       "filename": "IMG_5330.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -98,11 +98,11 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5330.JPG.54d96644afac96411407.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5330.JPG.54d96644afac96411407.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5330.JPG.54d96644afac96411407.webp",
       "takenAt": "2025-06-17T18:36:23.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5330.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5331.MOV",
@@ -126,7 +126,7 @@
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5332.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5332.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5332.JPG.d345a97e66b5393b4d45.jpg",
       "filename": "IMG_5332.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -138,15 +138,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5332.JPG.d345a97e66b5393b4d45.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5332.JPG.d345a97e66b5393b4d45.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5332.JPG.d345a97e66b5393b4d45.webp",
       "takenAt": "2025-06-17T18:36:59.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5332.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5333.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5333.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5333.JPG.f4f30970afbe5fb7f3e7.jpg",
       "filename": "IMG_5333.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -158,15 +158,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5333.JPG.f4f30970afbe5fb7f3e7.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5333.JPG.f4f30970afbe5fb7f3e7.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5333.JPG.f4f30970afbe5fb7f3e7.webp",
       "takenAt": "2025-06-17T18:37:05.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5333.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5334.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5334.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5334.JPG.46d3564760f03ff89f24.jpg",
       "filename": "IMG_5334.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -178,15 +178,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5334.JPG.46d3564760f03ff89f24.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5334.JPG.46d3564760f03ff89f24.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5334.JPG.46d3564760f03ff89f24.webp",
       "takenAt": "2025-06-17T18:37:09.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5334.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5335.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5335.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5335.JPG.84740ea81f656d57f729.jpg",
       "filename": "IMG_5335.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -198,15 +198,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5335.JPG.84740ea81f656d57f729.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5335.JPG.84740ea81f656d57f729.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5335.JPG.84740ea81f656d57f729.webp",
       "takenAt": "2025-06-17T18:37:12.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5335.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5336.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5336.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5336.JPG.25829d2d9148230ee290.jpg",
       "filename": "IMG_5336.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -218,15 +218,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5336.JPG.25829d2d9148230ee290.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5336.JPG.25829d2d9148230ee290.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5336.JPG.25829d2d9148230ee290.webp",
       "takenAt": "2025-06-17T18:37:19.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5336.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5337.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5337.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5337.JPG.b31be74119a7feb291b3.jpg",
       "filename": "IMG_5337.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -238,15 +238,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5337.JPG.b31be74119a7feb291b3.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5337.JPG.b31be74119a7feb291b3.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5337.JPG.b31be74119a7feb291b3.webp",
       "takenAt": "2025-06-17T18:37:58.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5337.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5338.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5338.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5338.JPG.041d998db02dec0a5e37.jpg",
       "filename": "IMG_5338.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -258,15 +258,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5338.JPG.041d998db02dec0a5e37.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5338.JPG.041d998db02dec0a5e37.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5338.JPG.041d998db02dec0a5e37.webp",
       "takenAt": "2025-06-17T18:38:01.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5338.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5339.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5339.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5339.JPG.922fab18f0a11e4c852a.jpg",
       "filename": "IMG_5339.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -278,15 +278,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5339.JPG.922fab18f0a11e4c852a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5339.JPG.922fab18f0a11e4c852a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5339.JPG.922fab18f0a11e4c852a.webp",
       "takenAt": "2025-06-17T18:38:03.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5339.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5340.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5340.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5340.JPG.e7c7004f0e7fe3328a15.jpg",
       "filename": "IMG_5340.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -298,15 +298,15 @@
       "h": 4284,
       "tw": 600,
       "th": 450,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5340.JPG.e7c7004f0e7fe3328a15.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5340.JPG.e7c7004f0e7fe3328a15.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5340.JPG.e7c7004f0e7fe3328a15.webp",
       "takenAt": "2025-06-17T18:38:11.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5340.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5341.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5341.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5341.JPG.627879e3a75fecc224ea.jpg",
       "filename": "IMG_5341.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -318,15 +318,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5341.JPG.627879e3a75fecc224ea.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5341.JPG.627879e3a75fecc224ea.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5341.JPG.627879e3a75fecc224ea.webp",
       "takenAt": "2025-06-17T18:38:14.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5341.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5342.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5342.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5342.JPG.b211786ad10ec3427c60.jpg",
       "filename": "IMG_5342.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -338,15 +338,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5342.JPG.b211786ad10ec3427c60.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5342.JPG.b211786ad10ec3427c60.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5342.JPG.b211786ad10ec3427c60.webp",
       "takenAt": "2025-06-17T18:38:16.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5342.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5343.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5343.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5343.JPG.83f10505e43071a011e3.jpg",
       "filename": "IMG_5343.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -358,15 +358,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5343.JPG.83f10505e43071a011e3.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5343.JPG.83f10505e43071a011e3.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5343.JPG.83f10505e43071a011e3.webp",
       "takenAt": "2025-06-17T18:38:18.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5343.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5344.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5344.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5344.JPG.ac96f4e111d6350bb387.jpg",
       "filename": "IMG_5344.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -378,15 +378,15 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5344.JPG.ac96f4e111d6350bb387.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5344.JPG.ac96f4e111d6350bb387.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5344.JPG.ac96f4e111d6350bb387.webp",
       "takenAt": "2025-06-17T18:38:25.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5344.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Boston/Harvard/IMG_5345.JPG",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5345.JPG",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5345.JPG.45443f729d7858a6a74b.jpg",
       "filename": "IMG_5345.JPG",
       "device": "iPhone 16",
       "type": "photo",
@@ -398,11 +398,11 @@
       "h": 5712,
       "tw": 600,
       "th": 800,
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Boston/Harvard/IMG_5345.JPG.45443f729d7858a6a74b.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5345.JPG.45443f729d7858a6a74b.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5345.JPG.45443f729d7858a6a74b.webp",
       "takenAt": "2025-06-17T18:38:27.000Z",
-      "categoryLabel": "Harvard",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Boston/Harvard/IMG_5345.jpg",
-      "mediumWebp": ""
+      "categoryLabel": "Harvard"
     }
   ]
 }
