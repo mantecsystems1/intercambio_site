@@ -1,53 +1,52 @@
 import { useEffect, useState } from 'react'
-import { Outlet } from 'react-router-dom'
+import { Outlet, useLocation } from 'react-router-dom'
 import Header from './Header'
+import Footer from './Footer'
+import { cityFromPath } from '../data/cities'
+import './Layout.css'
 
 export default function Layout() {
+  const { pathname } = useLocation()
   const [showBackToTop, setShowBackToTop] = useState(false)
 
+  // Cor de destaque da rota atual (tokens.css: [data-city]).
   useEffect(() => {
-    const handleScroll = () => {
-      setShowBackToTop(window.scrollY > 320)
-    }
+    document.documentElement.dataset.city = cityFromPath(pathname)?.slug || 'home'
+  }, [pathname])
 
+  // Ao trocar de página, volta ao topo (a galeria restaura a própria posição depois).
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [pathname])
+
+  useEffect(() => {
+    const handleScroll = () => setShowBackToTop(window.scrollY > 600)
     handleScroll()
     window.addEventListener('scroll', handleScroll, { passive: true })
-
-    return () => {
-      window.removeEventListener('scroll', handleScroll)
-    }
+    return () => window.removeEventListener('scroll', handleScroll)
   }, [])
-
-  const handleBackToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' })
-  }
 
   return (
     <>
+      <a className="skip-link" href="#conteudo">
+        Pular para o conteúdo
+      </a>
       <Header />
-      <main>
+      <main id="conteudo" tabIndex={-1} className="site-main">
         <Outlet />
       </main>
       <button
         className={`back-to-top ${showBackToTop ? 'is-visible' : ''}`}
         type="button"
         aria-label="Voltar ao topo"
-        onClick={handleBackToTop}
+        tabIndex={showBackToTop ? 0 : -1}
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
       >
-        ↑
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
       </button>
-      <footer className="site-footer">
-        <div className="container">
-          <p>
-            Este site apresenta registros pessoais de uma experiência de intercâmbio. Caso alguém deseje a remoção de
-            alguma imagem em que apareça, entre em contato que a remoção será realizada prontamente.
-          </p>
-          <p>
-            Contato: <a href="mailto:lemuelpires@gmail.com">lemuelpires@gmail.com</a>
-          </p>
-          <p>{new Date().getFullYear()} Meu Intercâmbio. Feito com carinho.</p>
-        </div>
-      </footer>
+      <Footer />
     </>
   )
 }

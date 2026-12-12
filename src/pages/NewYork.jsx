@@ -1,13 +1,8 @@
-import Gallery from '../components/Gallery'
+import Gallery from '../components/gallery/Gallery'
+import { CITIES } from '../data/cities'
+
+const CITY = CITIES.find((city) => city.slug === 'newyork')
 
 export default function NewYork() {
-  return (
-    <Gallery
-      dataUrl="/data/newyork/index.json"
-      title="New York"
-      subtitle="Momentos marcantes na cidade que nunca dorme."
-      pageTitle="Intercâmbio | New York"
-      showCategories
-    />
-  )
+  return <Gallery city={CITY} />
 }

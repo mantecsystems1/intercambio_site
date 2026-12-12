@@ -1,8 +1,13 @@
 {
   "city": "retorno",
   "itemsPerPage": 20,
-  "totalItems": 73,
-  "totalPages": 4,
+  "totalItems": 50,
+  "photos": 50,
+  "videos": 0,
+  "livePhotos": 23,
+  "firstDate": "2025-06-28T06:01:18",
+  "lastDate": "2025-06-29T18:06:49",
+  "totalPages": 3,
   "pages": [
     {
       "page": 1,
@@ -17,12 +22,7 @@
     {
       "page": 3,
       "path": "/data/retorno/pages/page-3.json",
-      "count": 20
-    },
-    {
-      "page": 4,
-      "path": "/data/retorno/pages/page-4.json",
-      "count": 13
+      "count": 10
     }
   ],
   "categories": [
@@ -30,8 +30,13 @@
       "name": "Retorno",
       "label": "Retorno",
       "slug": "retorno",
-      "count": 73,
-      "totalPages": 4,
+      "count": 50,
+      "photos": 50,
+      "videos": 0,
+      "livePhotos": 23,
+      "firstDate": "2025-06-28T06:01:18",
+      "lastDate": "2025-06-29T18:06:49",
+      "totalPages": 3,
       "pages": [
         {
           "page": 1,
@@ -46,15 +51,10 @@
         {
           "page": 3,
           "path": "/data/retorno/categories/retorno/page-3.json",
-          "count": 20
-        },
-        {
-          "page": 4,
-          "path": "/data/retorno/categories/retorno/page-4.json",
-          "count": 13
+          "count": 10
         }
       ]
     }
   ],
-  "generatedAt": "2026-09-12T02:26:27.942Z"
+  "generatedAt": "2026-12-12T02:00:22.422Z"
 }

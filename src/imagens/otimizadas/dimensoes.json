@@ -1,0 +1,46 @@
+{
+  "card-boston": {
+    "width": 900,
+    "height": 1200
+  },
+  "card-newyork": {
+    "width": 900,
+    "height": 1200
+  },
+  "card-retorno": {
+    "width": 900,
+    "height": 1200
+  },
+  "mosaico-1": {
+    "width": 640,
+    "height": 853
+  },
+  "mosaico-2": {
+    "width": 640,
+    "height": 853
+  },
+  "mosaico-3": {
+    "width": 640,
+    "height": 480
+  },
+  "mosaico-4": {
+    "width": 640,
+    "height": 853
+  },
+  "mosaico-5": {
+    "width": 640,
+    "height": 480
+  },
+  "mosaico-6": {
+    "width": 640,
+    "height": 480
+  },
+  "selo-boston": {
+    "width": 400,
+    "height": 517
+  },
+  "selo-newyork": {
+    "width": 400,
+    "height": 482
+  }
+}

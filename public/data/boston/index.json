@@ -1,8 +1,13 @@
 {
   "city": "boston",
   "itemsPerPage": 20,
-  "totalItems": 2904,
-  "totalPages": 146,
+  "totalItems": 2689,
+  "photos": 2490,
+  "videos": 199,
+  "livePhotos": 215,
+  "firstDate": "2025-05-30T20:34:58",
+  "lastDate": "2025-06-28T16:37:01",
+  "totalPages": 135,
   "pages": [
     {
       "page": 1,
@@ -677,62 +682,7 @@
     {
       "page": 135,
       "path": "/data/boston/pages/page-135.json",
-      "count": 20
-    },
-    {
-      "page": 136,
-      "path": "/data/boston/pages/page-136.json",
-      "count": 20
-    },
-    {
-      "page": 137,
-      "path": "/data/boston/pages/page-137.json",
-      "count": 20
-    },
-    {
-      "page": 138,
-      "path": "/data/boston/pages/page-138.json",
-      "count": 20
-    },
-    {
-      "page": 139,
-      "path": "/data/boston/pages/page-139.json",
-      "count": 20
-    },
-    {
-      "page": 140,
-      "path": "/data/boston/pages/page-140.json",
-      "count": 20
-    },
-    {
-      "page": 141,
-      "path": "/data/boston/pages/page-141.json",
-      "count": 20
-    },
-    {
-      "page": 142,
-      "path": "/data/boston/pages/page-142.json",
-      "count": 20
-    },
-    {
-      "page": 143,
-      "path": "/data/boston/pages/page-143.json",
-      "count": 20
-    },
-    {
-      "page": 144,
-      "path": "/data/boston/pages/page-144.json",
-      "count": 20
-    },
-    {
-      "page": 145,
-      "path": "/data/boston/pages/page-145.json",
-      "count": 20
-    },
-    {
-      "page": 146,
-      "path": "/data/boston/pages/page-146.json",
-      "count": 4
+      "count": 9
     }
   ],
   "categories": [
@@ -741,6 +691,11 @@
       "label": "Acomodações",
       "slug": "acomodacoes",
       "count": 12,
+      "photos": 12,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-04T07:15:05",
+      "lastDate": "2025-06-25T18:13:05",
       "totalPages": 1,
       "pages": [
         {
@@ -754,8 +709,13 @@
       "name": "Cientistas Cristãos",
       "label": "Cientistas Cristãos",
       "slug": "cientistas-cristaos",
-      "count": 431,
-      "totalPages": 22,
+      "count": 220,
+      "photos": 213,
+      "videos": 7,
+      "livePhotos": 211,
+      "firstDate": "2025-06-10T21:57:56",
+      "lastDate": "2025-06-12T18:10:16",
+      "totalPages": 11,
       "pages": [
         {
           "page": 1,
@@ -811,61 +771,6 @@
           "page": 11,
           "path": "/data/boston/categories/cientistas-cristaos/page-11.json",
           "count": 20
-        },
-        {
-          "page": 12,
-          "path": "/data/boston/categories/cientistas-cristaos/page-12.json",
-          "count": 20
-        },
-        {
-          "page": 13,
-          "path": "/data/boston/categories/cientistas-cristaos/page-13.json",
-          "count": 20
-        },
-        {
-          "page": 14,
-          "path": "/data/boston/categories/cientistas-cristaos/page-14.json",
-          "count": 20
-        },
-        {
-          "page": 15,
-          "path": "/data/boston/categories/cientistas-cristaos/page-15.json",
-          "count": 20
-        },
-        {
-          "page": 16,
-          "path": "/data/boston/categories/cientistas-cristaos/page-16.json",
-          "count": 20
-        },
-        {
-          "page": 17,
-          "path": "/data/boston/categories/cientistas-cristaos/page-17.json",
-          "count": 20
-        },
-        {
-          "page": 18,
-          "path": "/data/boston/categories/cientistas-cristaos/page-18.json",
-          "count": 20
-        },
-        {
-          "page": 19,
-          "path": "/data/boston/categories/cientistas-cristaos/page-19.json",
-          "count": 20
-        },
-        {
-          "page": 20,
-          "path": "/data/boston/categories/cientistas-cristaos/page-20.json",
-          "count": 20
-        },
-        {
-          "page": 21,
-          "path": "/data/boston/categories/cientistas-cristaos/page-21.json",
-          "count": 20
-        },
-        {
-          "page": 22,
-          "path": "/data/boston/categories/cientistas-cristaos/page-22.json",
-          "count": 11
         }
       ]
     },
@@ -874,6 +779,11 @@
       "label": "Começo",
       "slug": "comeco",
       "count": 46,
+      "photos": 38,
+      "videos": 8,
+      "livePhotos": 0,
+      "firstDate": "2025-05-30T20:34:58",
+      "lastDate": "2025-06-01T09:38:38",
       "totalPages": 3,
       "pages": [
         {
@@ -898,6 +808,11 @@
       "label": "Desembarque em Boston",
       "slug": "desembarque-em-boston",
       "count": 21,
+      "photos": 21,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-01T08:46:11",
+      "lastDate": "2025-06-01T14:02:43",
       "totalPages": 2,
       "pages": [
         {
@@ -917,6 +832,11 @@
       "label": "diversas",
       "slug": "diversas",
       "count": 29,
+      "photos": 26,
+      "videos": 3,
+      "livePhotos": 0,
+      "firstDate": "2025-06-06T14:29:28",
+      "lastDate": "2025-06-13T14:45:41",
       "totalPages": 2,
       "pages": [
         {
@@ -935,7 +855,12 @@
       "name": "EC College",
       "label": "EC College",
       "slug": "ec-college",
-      "count": 78,
+      "count": 74,
+      "photos": 74,
+      "videos": 0,
+      "livePhotos": 4,
+      "firstDate": "2025-06-02T08:58:34",
+      "lastDate": "2025-06-27T13:24:30",
       "totalPages": 4,
       "pages": [
         {
@@ -956,7 +881,7 @@
         {
           "page": 4,
           "path": "/data/boston/categories/ec-college/page-4.json",
-          "count": 18
+          "count": 14
         }
       ]
     },
@@ -965,6 +890,11 @@
       "label": "Freedom Trail",
       "slug": "freedom-trail",
       "count": 217,
+      "photos": 217,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-21T14:15:48",
+      "lastDate": "2025-06-21T16:51:48",
       "totalPages": 11,
       "pages": [
         {
@@ -1029,6 +959,11 @@
       "label": "Harvard",
       "slug": "harvard",
       "count": 913,
+      "photos": 904,
+      "videos": 9,
+      "livePhotos": 0,
+      "firstDate": "2025-06-10T20:45:11",
+      "lastDate": "2025-06-18T21:30:57.000Z",
       "totalPages": 46,
       "pages": [
         {
@@ -1268,6 +1203,11 @@
       "label": "Igreja no Quincy",
       "slug": "igreja-no-quincy",
       "count": 6,
+      "photos": 6,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-22T18:57:00",
+      "lastDate": "2025-06-22T21:03:22",
       "totalPages": 1,
       "pages": [
         {
@@ -1282,6 +1222,11 @@
       "label": "M.I.T",
       "slug": "m-i-t",
       "count": 208,
+      "photos": 187,
+      "videos": 21,
+      "livePhotos": 0,
+      "firstDate": "2025-06-09T07:35:51",
+      "lastDate": "2025-06-10T20:51:40",
       "totalPages": 11,
       "pages": [
         {
@@ -1346,6 +1291,11 @@
       "label": "Memorial de Guerra",
       "slug": "memorial-de-guerra",
       "count": 66,
+      "photos": 66,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-13T15:05:42",
+      "lastDate": "2025-06-13T15:37:45",
       "totalPages": 4,
       "pages": [
         {
@@ -1375,6 +1325,11 @@
       "label": "Parque",
       "slug": "parque",
       "count": 247,
+      "photos": 244,
+      "videos": 3,
+      "livePhotos": 0,
+      "firstDate": "2025-06-04T15:48:04",
+      "lastDate": "2025-06-17T10:57:17.000Z",
       "totalPages": 13,
       "pages": [
         {
@@ -1449,6 +1404,11 @@
       "label": "Pier",
       "slug": "pier",
       "count": 55,
+      "photos": 55,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-03T15:33:16",
+      "lastDate": "2025-06-03T17:37:44",
       "totalPages": 3,
       "pages": [
         {
@@ -1473,6 +1433,11 @@
       "label": "Pizza em estabelecimento na John Adams",
       "slug": "pizza-em-estabelecimento-na-john-adams",
       "count": 19,
+      "photos": 19,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-27T16:31:26",
+      "lastDate": "2025-06-27T16:44:42",
       "totalPages": 1,
       "pages": [
         {
@@ -1487,6 +1452,11 @@
       "label": "Primeiro trajeto à escola",
       "slug": "primeiro-tratejo-a-escola",
       "count": 59,
+      "photos": 59,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-01T14:02:53",
+      "lastDate": "2025-06-02T08:23:09",
       "totalPages": 3,
       "pages": [
         {
@@ -1511,6 +1481,11 @@
       "label": "Proximidades da escola",
       "slug": "proximidades-da-escola",
       "count": 13,
+      "photos": 13,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-11T08:34:21",
+      "lastDate": "2025-06-11T12:52:18",
       "totalPages": 1,
       "pages": [
         {
@@ -1525,6 +1500,11 @@
       "label": "Quincy Center",
       "slug": "quincy-center",
       "count": 58,
+      "photos": 58,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-21T10:06:54",
+      "lastDate": "2025-06-21T14:15:40",
       "totalPages": 3,
       "pages": [
         {
@@ -1549,6 +1529,11 @@
       "label": "Ruas de Boston",
       "slug": "ruas-de-boston",
       "count": 101,
+      "photos": 80,
+      "videos": 21,
+      "livePhotos": 0,
+      "firstDate": "2025-05-31T14:36:25",
+      "lastDate": "2025-06-26T08:22:03",
       "totalPages": 6,
       "pages": [
         {
@@ -1588,6 +1573,11 @@
       "label": "Suprema Corte Massachusetts",
       "slug": "suprema-corte-michigan",
       "count": 198,
+      "photos": 198,
+      "videos": 0,
+      "livePhotos": 0,
+      "firstDate": "2025-06-20T13:01:17",
+      "lastDate": "2025-06-20T15:16:10",
       "totalPages": 10,
       "pages": [
         {
@@ -1647,6 +1637,11 @@
       "label": "Vídeos",
       "slug": "videos",
       "count": 127,
+      "photos": 0,
+      "videos": 127,
+      "livePhotos": 0,
+      "firstDate": "2025-06-13T08:05:15",
+      "lastDate": "2025-06-28T16:37:01",
       "totalPages": 7,
       "pages": [
         {
@@ -1687,5 +1682,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-09-12T02:26:27.696Z"
+  "generatedAt": "2026-12-12T02:00:22.313Z"
 }

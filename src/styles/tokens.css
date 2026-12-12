@@ -1,0 +1,154 @@
+/*
+ * Design tokens do site. Tudo que é cor, espaço, raio, sombra ou tipografia sai daqui.
+ * Tema: <html data-theme="light|dark">. Cor de destaque: <html data-city="home|boston|newyork|retorno">.
+ */
+:root {
+  color-scheme: light;
+
+  /* Tipografia */
+  --font-display: 'Fraunces Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  /* Escala fluida (360 px → 1280 px) */
+  --step--2: clamp(0.72rem, 0.7rem + 0.1vw, 0.78rem);
+  --step--1: clamp(0.82rem, 0.79rem + 0.15vw, 0.9rem);
+  --step-0: clamp(0.98rem, 0.94rem + 0.2vw, 1.06rem);
+  --step-1: clamp(1.15rem, 1.06rem + 0.45vw, 1.4rem);
+  --step-2: clamp(1.4rem, 1.2rem + 0.9vw, 1.95rem);
+  --step-3: clamp(1.75rem, 1.35rem + 1.8vw, 2.8rem);
+  --step-4: clamp(2.3rem, 1.55rem + 3.4vw, 4.6rem);
+
+  /* Espaços */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: clamp(3rem, 2rem + 4vw, 5.5rem);
+
+  /* Raios */
+  --radius-s: 4px;
+  --radius-m: 8px;
+  --radius-l: 14px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container: 1240px;
+  --gutter: clamp(1rem, 0.6rem + 2vw, 2rem);
+  --header-h: 64px;
+
+  /* Movimento */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 160ms;
+  --dur-med: 320ms;
+  --dur-slow: 700ms;
+
+  /* Cores · tema claro (papel creme e tinta) */
+  --paper: #f6f1e7;
+  --paper-2: #efe7d8;
+  --surface: #fffdf8;
+  --ink: #1f1b16;
+  --ink-2: #5b5248;
+  --ink-3: #6b6156;
+  --line: rgba(31, 27, 22, 0.13);
+  --line-strong: rgba(31, 27, 22, 0.24);
+  --placeholder: #e4d9c6;
+  --header-bg: rgba(246, 241, 231, 0.86);
+  --overlay: #0d0b09;
+  --focus: #1f6b4a;
+
+  --shadow-s: 0 1px 2px rgba(31, 27, 22, 0.1);
+  --shadow-photo: 0 1px 2px rgba(31, 27, 22, 0.12), 0 10px 24px -10px rgba(31, 27, 22, 0.35);
+  --shadow-lift: 0 2px 4px rgba(31, 27, 22, 0.12), 0 22px 40px -16px rgba(31, 27, 22, 0.45);
+
+  /* Destaque padrão (Home): tijolo */
+  --accent: #a4462f;
+  --on-accent: #ffffff;
+  --accent-text: #8f3b27;
+  --accent-2: #2f5d50;
+  --accent-soft: rgba(164, 70, 47, 0.12);
+
+  /* Textura de papel (SVG inline, < 1 KB) */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #14120f;
+  --paper-2: #1c1915;
+  --surface: #211d19;
+  --ink: #ede6d8;
+  --ink-2: #b5ab9b;
+  --ink-3: #a39886;
+  --line: rgba(237, 230, 216, 0.13);
+  --line-strong: rgba(237, 230, 216, 0.26);
+  --placeholder: #2b2620;
+  --header-bg: rgba(20, 18, 15, 0.84);
+  --overlay: #0d0b09;
+  --focus: #7fd1a4;
+
+  --shadow-s: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-photo: 0 1px 2px rgba(0, 0, 0, 0.5), 0 12px 28px -12px rgba(0, 0, 0, 0.8);
+  --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.5), 0 24px 44px -16px rgba(0, 0, 0, 0.9);
+
+  --accent: #e8876b;
+  --on-accent: #14120f;
+  --accent-text: #e8876b;
+  --accent-2: #7fb3a3;
+  --accent-soft: rgba(232, 135, 107, 0.14);
+
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .95 0 0 0 0 .85 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Boston: tijolo e verde-colonial */
+[data-city='boston'] {
+  --accent: #a4462f;
+  --on-accent: #ffffff;
+  --accent-text: #8f3b27;
+  --accent-2: #2f5d50;
+  --accent-soft: rgba(164, 70, 47, 0.12);
+}
+[data-theme='dark'][data-city='boston'],
+[data-theme='dark'] [data-city='boston'] {
+  --accent: #e8876b;
+  --on-accent: #14120f;
+  --accent-text: #e8876b;
+  --accent-2: #7fb3a3;
+  --accent-soft: rgba(232, 135, 107, 0.14);
+}
+
+/* New York: amarelo-táxi e grafite */
+[data-city='newyork'] {
+  --accent: #f2b705;
+  --on-accent: #1f1b16;
+  --accent-text: #7a5a00;
+  --accent-2: #2b2b2b;
+  --accent-soft: rgba(242, 183, 5, 0.18);
+}
+[data-theme='dark'][data-city='newyork'],
+[data-theme='dark'] [data-city='newyork'] {
+  --accent: #f2b705;
+  --on-accent: #1f1b16;
+  --accent-text: #f2c84b;
+  --accent-2: #d9d4c7;
+  --accent-soft: rgba(242, 183, 5, 0.14);
+}
+
+/* De volta ao Brasil: verde e amarelo suaves */
+[data-city='retorno'] {
+  --accent: #23714a;
+  --on-accent: #ffffff;
+  --accent-text: #23714a;
+  --accent-2: #b8860b;
+  --accent-soft: rgba(35, 113, 74, 0.12);
+}
+[data-theme='dark'][data-city='retorno'],
+[data-theme='dark'] [data-city='retorno'] {
+  --accent: #5cc28a;
+  --on-accent: #14120f;
+  --accent-text: #5cc28a;
+  --accent-2: #e9c46a;
+  --accent-soft: rgba(92, 194, 138, 0.14);
+}

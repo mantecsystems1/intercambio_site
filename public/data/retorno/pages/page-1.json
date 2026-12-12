@@ -1,12 +1,12 @@
 {
   "city": "retorno",
   "page": 1,
-  "totalPages": 4,
-  "totalItems": 73,
+  "totalPages": 3,
+  "totalItems": 50,
   "items": [
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2006-01-18%20BFDF.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-01-18%20BFDF.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-01-18%20BFDF.jpg.a5f462c2c55a67bd7c31.jpg",
       "filename": "25-06-28 06-01-18 BFDF.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -18,14 +18,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-01-18%20BFDF.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-01-18%20BFDF.jpg.a5f462c2c55a67bd7c31.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-01-18%20BFDF.jpg.a5f462c2c55a67bd7c31.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-01-18%20BFDF.jpg.a5f462c2c55a67bd7c31.webp",
+      "takenAt": "2025-06-28T06:01:18",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2006-37-23%206B22.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-37-23%206B22.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-37-23%206B22.jpg.90b4ff713685bb1c6a0a.jpg",
       "filename": "25-06-28 06-37-23 6B22.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -37,14 +38,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-37-23%206B22.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-37-23%206B22.jpg.90b4ff713685bb1c6a0a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-37-23%206B22.jpg.90b4ff713685bb1c6a0a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-37-23%206B22.jpg.90b4ff713685bb1c6a0a.webp",
+      "takenAt": "2025-06-28T06:37:23",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2006-38-23%203300.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-38-23%203300.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-38-23%203300.jpg.48e0a0b430eaad69a948.jpg",
       "filename": "25-06-28 06-38-23 3300.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -56,14 +58,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-38-23%203300.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-38-23%203300.jpg.48e0a0b430eaad69a948.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-38-23%203300.jpg.48e0a0b430eaad69a948.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-38-23%203300.jpg.48e0a0b430eaad69a948.webp",
+      "takenAt": "2025-06-28T06:38:23",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2006-47-44%206871.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-47-44%206871.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-47-44%206871.jpg.6fa88fae3967cc3dc9f0.jpg",
       "filename": "25-06-28 06-47-44 6871.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -75,14 +78,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-47-44%206871.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-47-44%206871.jpg.6fa88fae3967cc3dc9f0.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-47-44%206871.jpg.6fa88fae3967cc3dc9f0.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-47-44%206871.jpg.6fa88fae3967cc3dc9f0.webp",
+      "takenAt": "2025-06-28T06:47:44",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2006-47-56%206872.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-47-56%206872.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-47-56%206872.jpg.162c4ba64e7bfe7d7c69.jpg",
       "filename": "25-06-28 06-47-56 6872.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -94,14 +98,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-47-56%206872.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2006-47-56%206872.jpg.162c4ba64e7bfe7d7c69.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-47-56%206872.jpg.162c4ba64e7bfe7d7c69.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2006-47-56%206872.jpg.162c4ba64e7bfe7d7c69.webp",
+      "takenAt": "2025-06-28T06:47:56",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2007-23-23%206873.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-23%206873.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-23%206873.jpg.397c62957f0758263f71.jpg",
       "filename": "25-06-28 07-23-23 6873.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -113,14 +118,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-23%206873.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-23%206873.jpg.397c62957f0758263f71.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-23%206873.jpg.397c62957f0758263f71.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-23%206873.jpg.397c62957f0758263f71.webp",
+      "takenAt": "2025-06-28T07:23:23",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2007-23-24%206874.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-24%206874.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-24%206874.jpg.2ce3c251ff4af40a4388.jpg",
       "filename": "25-06-28 07-23-24 6874.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -132,14 +138,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-24%206874.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-24%206874.jpg.2ce3c251ff4af40a4388.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-24%206874.jpg.2ce3c251ff4af40a4388.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-24%206874.jpg.2ce3c251ff4af40a4388.webp",
+      "takenAt": "2025-06-28T07:23:24",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2007-23-29%206875.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-29%206875.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-29%206875.jpg.f45ba246e6f455a46ae5.jpg",
       "filename": "25-06-28 07-23-29 6875.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -151,14 +158,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-29%206875.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-23-29%206875.jpg.f45ba246e6f455a46ae5.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-29%206875.jpg.f45ba246e6f455a46ae5.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-23-29%206875.jpg.f45ba246e6f455a46ae5.webp",
+      "takenAt": "2025-06-28T07:23:29",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2007-32-34%206876.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-32-34%206876.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-32-34%206876.jpg.5bf34f8852dce599641c.jpg",
       "filename": "25-06-28 07-32-34 6876.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -170,14 +178,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-32-34%206876.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-32-34%206876.jpg.5bf34f8852dce599641c.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-32-34%206876.jpg.5bf34f8852dce599641c.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-32-34%206876.jpg.5bf34f8852dce599641c.webp",
+      "takenAt": "2025-06-28T07:32:34",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2007-32-41%206877.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-32-41%206877.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-32-41%206877.jpg.02c132fcf13b35e89546.jpg",
       "filename": "25-06-28 07-32-41 6877.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -189,14 +198,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-32-41%206877.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2007-32-41%206877.jpg.02c132fcf13b35e89546.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-32-41%206877.jpg.02c132fcf13b35e89546.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2007-32-41%206877.jpg.02c132fcf13b35e89546.webp",
+      "takenAt": "2025-06-28T07:32:41",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2008-00-21%206878.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-21%206878.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-21%206878.jpg.96840c8734ba106bfef9.jpg",
       "filename": "25-06-28 08-00-21 6878.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -208,14 +218,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-21%206878.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-21%206878.jpg.96840c8734ba106bfef9.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-21%206878.jpg.96840c8734ba106bfef9.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-21%206878.jpg.96840c8734ba106bfef9.webp",
+      "takenAt": "2025-06-28T08:00:21",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2008-00-22%206879.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-22%206879.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-22%206879.jpg.be15f0b9d68719a37b22.jpg",
       "filename": "25-06-28 08-00-22 6879.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -227,14 +238,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-22%206879.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-22%206879.jpg.be15f0b9d68719a37b22.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-22%206879.jpg.be15f0b9d68719a37b22.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-22%206879.jpg.be15f0b9d68719a37b22.webp",
+      "takenAt": "2025-06-28T08:00:22",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2008-00-25%206880.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-25%206880.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-25%206880.jpg.311d1a93065e2456b8d3.jpg",
       "filename": "25-06-28 08-00-25 6880.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -246,14 +258,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-25%206880.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-25%206880.jpg.311d1a93065e2456b8d3.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-25%206880.jpg.311d1a93065e2456b8d3.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-25%206880.jpg.311d1a93065e2456b8d3.webp",
+      "takenAt": "2025-06-28T08:00:25",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2008-00-27%206881.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-27%206881.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-27%206881.jpg.e9ff9e0e67f8d01937c3.jpg",
       "filename": "25-06-28 08-00-27 6881.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -265,14 +278,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-27%206881.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-00-27%206881.jpg.e9ff9e0e67f8d01937c3.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-27%206881.jpg.e9ff9e0e67f8d01937c3.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-00-27%206881.jpg.e9ff9e0e67f8d01937c3.webp",
+      "takenAt": "2025-06-28T08:00:27",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2008-39-05%206882.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-39-05%206882.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-39-05%206882.jpg.059f186ae58d4f4c080f.jpg",
       "filename": "25-06-28 08-39-05 6882.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -284,14 +298,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-39-05%206882.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-39-05%206882.jpg.059f186ae58d4f4c080f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-39-05%206882.jpg.059f186ae58d4f4c080f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-39-05%206882.jpg.059f186ae58d4f4c080f.webp",
+      "takenAt": "2025-06-28T08:39:05",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2008-39-06%206883.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-39-06%206883.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-39-06%206883.jpg.f9be6f46c8196bdcb032.jpg",
       "filename": "25-06-28 08-39-06 6883.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -303,14 +318,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-39-06%206883.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2008-39-06%206883.jpg.f9be6f46c8196bdcb032.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-39-06%206883.jpg.f9be6f46c8196bdcb032.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2008-39-06%206883.jpg.f9be6f46c8196bdcb032.webp",
+      "takenAt": "2025-06-28T08:39:06",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2010-33-09%206885.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-09%206885.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-09%206885.jpg.72dce60573592d63865a.jpg",
       "filename": "25-06-28 10-33-09 6885.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -322,14 +338,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-09%206885.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-09%206885.jpg.72dce60573592d63865a.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-09%206885.jpg.72dce60573592d63865a.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-09%206885.jpg.72dce60573592d63865a.webp",
+      "takenAt": "2025-06-28T10:33:09",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2010-33-14%206886.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-14%206886.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-14%206886.jpg.af83f25a47da3a49ed32.jpg",
       "filename": "25-06-28 10-33-14 6886.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -341,14 +358,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-14%206886.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-14%206886.jpg.af83f25a47da3a49ed32.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-14%206886.jpg.af83f25a47da3a49ed32.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-14%206886.jpg.af83f25a47da3a49ed32.webp",
+      "takenAt": "2025-06-28T10:33:14",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2010-33-20%206887.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-20%206887.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-20%206887.jpg.92b31bc334286f4f783b.jpg",
       "filename": "25-06-28 10-33-20 6887.jpg",
       "device": "Desconhecido",
       "type": "photo",
@@ -360,14 +378,15 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-20%206887.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2010-33-20%206887.jpg.92b31bc334286f4f783b.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-20%206887.jpg.92b31bc334286f4f783b.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2010-33-20%206887.jpg.92b31bc334286f4f783b.webp",
+      "takenAt": "2025-06-28T10:33:20",
+      "categoryLabel": "Retorno"
     },
     {
       "src": "https://galeria.portalmantec.com.br/Retorno/25-06-28%2016-36-18%206888.jpg",
-      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2016-36-18%206888.jpg",
+      "thumb": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2016-36-18%206888.jpg.bc6555b3b3fd3a541e7f.jpg",
       "filename": "25-06-28 16-36-18 6888.jpg",
       "device": "iPhone 16",
       "type": "photo",
@@ -379,10 +398,11 @@
       "h": 1080,
       "tw": 400,
       "th": 300,
-      "categoryLabel": "Retorno",
-      "thumbWebp": "",
-      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2016-36-18%206888.jpg",
-      "mediumWebp": ""
+      "thumbWebp": "https://galeria.portalmantec.com.br/thumbnails/Retorno/25-06-28%2016-36-18%206888.jpg.bc6555b3b3fd3a541e7f.webp",
+      "medium": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2016-36-18%206888.jpg.bc6555b3b3fd3a541e7f.jpg",
+      "mediumWebp": "https://galeria.portalmantec.com.br/medium/Retorno/25-06-28%2016-36-18%206888.jpg.bc6555b3b3fd3a541e7f.webp",
+      "takenAt": "2025-06-28T16:36:18",
+      "categoryLabel": "Retorno"
     }
   ]
 }

@@ -1,7 +1,11 @@
 import { applyDerivativeManifest } from './imageCandidates.js'
 
 function resolveToBaseUrl(url, base) {
-  const encodePath = (p) => p.split('/').map((s) => encodeURIComponent(s)).join('/')
+  const encodePath = (p) =>
+    p
+      .split('/')
+      .map((s) => encodeURIComponent(s))
+      .join('/')
   if (!url) return url
   if (url.startsWith('media/')) {
     return base + '/' + encodePath(url.slice(6))
@@ -37,28 +41,33 @@ function resolveThumbUrl(thumb, src, type, base) {
 }
 
 export function resolveMediaUrls(items, mediaBaseUrl, manifest) {
-  if (mediaBaseUrl == null || String(mediaBaseUrl).trim() === '') return items.map(item => applyDerivativeManifest(item, manifest))
+  if (mediaBaseUrl == null || String(mediaBaseUrl).trim() === '')
+    return items.map((item) => applyDerivativeManifest(item, manifest))
   const base = String(mediaBaseUrl).replace(/\/$/, '')
 
   return items.map((item) => {
     const src = item.src || ''
     const resolvedSrc = resolveToBaseUrl(src, base)
     const thumb = item.thumb || ''
-    const resolvedThumb = resolveThumbUrl(thumb, src, item.type, base) || (item.type === 'video' ? '' : resolvedSrc)
+    const resolvedThumb =
+      resolveThumbUrl(thumb, src, item.type, base) || (item.type === 'video' ? '' : resolvedSrc)
     const medium = item.medium || ''
     const thumbWebp = item.thumbWebp || ''
     const mediumWebp = item.mediumWebp || ''
     const resolvedMedium = medium ? resolveToBaseUrl(medium, base) : resolvedSrc
     const resolvedThumbWebp = thumbWebp ? resolveToBaseUrl(thumbWebp, base) : ''
     const resolvedMediumWebp = mediumWebp ? resolveToBaseUrl(mediumWebp, base) : ''
-    return applyDerivativeManifest({
-      ...item,
-      src: resolvedSrc,
-      thumb: resolvedThumb,
-      thumbWebp: resolvedThumbWebp,
-      medium: resolvedMedium,
-      mediumWebp: resolvedMediumWebp,
-    }, manifest)
+    return applyDerivativeManifest(
+      {
+        ...item,
+        src: resolvedSrc,
+        thumb: resolvedThumb,
+        thumbWebp: resolvedThumbWebp,
+        medium: resolvedMedium,
+        mediumWebp: resolvedMediumWebp,
+      },
+      manifest
+    )
   })
 }
 
@@ -80,35 +89,44 @@ export function formatDate(dateString) {
 }
 
 export const CATEGORY_ICONS = {
-  'Acomodações': '🏠',
+  Acomodações: '🏠',
   'Cientistas Cristãos': '⛪',
-  'Começo': '🚀',
+  Começo: '🚀',
   'Desembarque em Boston': '✈️',
-  'diversas': '📸',
+  diversas: '📸',
   'EC College': '🎓',
   'Freedom Trail': '🛤️',
-  'Harvard': '🎓',
+  Harvard: '🎓',
   'Igreja no Quincy': '⛪',
   'M.I.T': '🔬',
   'Memorial de Guerra': '🪦',
-  'Parque': '🌳',
-  'Partida': '✈️',
+  Parque: '🌳',
+  Partida: '✈️',
   'Central Park': '🌳',
-  'Downtown': '🏙️',
+  Downtown: '🏙️',
   'Empire State Building': '🏢',
   'Estatua da Liberdade': '🗽',
   'Memorial world Trade Center': '🕊️',
-  'Pier': '⚓',
-  'Ponte': '🌉',
+  Pier: '⚓',
+  Ponte: '🌉',
   'times square': '🌃',
-  'Videos': '🎥',
-  'Viagem': '✈️',
-  'Retorno': '🏠',
+  Videos: '🎥',
+  Viagem: '✈️',
+  Retorno: '🇧🇷',
+  'Ruas de Boston': '🚶',
+  'Primeiro Tratejo à escola': '🚌',
+  'Proximidades da escola': '📍',
+  'Quincy Center': '🏛️',
+  'Suprema Corte Michigan': '⚖️',
+  'Pizza em estabelecimento na John Adams': '🍕',
+}
+
+export function categoryIcon(name) {
+  return CATEGORY_ICONS[name] || '📷'
 }
 
 export const DEVICE_ICONS = {
   'Samsung A50': '📱',
   'iPhone 16': '📱',
-  'Desconhecido': '📷',
+  Desconhecido: '📷',
 }
-

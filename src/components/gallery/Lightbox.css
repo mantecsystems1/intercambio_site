@@ -1,0 +1,222 @@
+.lightbox {
+  /* O visualizador é sempre escuro, nos dois temas. */
+  --lb-ink: #f2ece0;
+  --lb-ink-2: #c5bba9;
+  position: fixed;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--overlay);
+  color: var(--lb-ink);
+  overscroll-behavior: contain;
+}
+
+.lightbox:not([open]) {
+  display: none;
+}
+
+.lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.lightbox[open] {
+  animation: lightbox-in var(--dur-med) var(--ease-out);
+}
+
+@keyframes lightbox-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.lightbox__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: max(var(--space-3), env(safe-area-inset-top)) var(--gutter) var(--space-2);
+}
+
+.lightbox__counter {
+  white-space: nowrap;
+  color: var(--lb-ink-2);
+  font-size: var(--step--1);
+  font-variant-numeric: tabular-nums;
+}
+
+.lightbox__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.lightbox__action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid rgba(242, 236, 224, 0.25);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--lb-ink);
+  font-size: var(--step--1);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.lightbox__action:hover,
+.lightbox__action[aria-pressed='true'] {
+  background: rgba(242, 236, 224, 0.12);
+}
+
+.lightbox__close,
+.lightbox__nav {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(242, 236, 224, 0.1);
+  color: var(--lb-ink);
+  cursor: pointer;
+}
+
+.lightbox__close:hover,
+.lightbox__nav:hover {
+  background: rgba(242, 236, 224, 0.22);
+}
+
+.lightbox__close svg,
+.lightbox__nav svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lightbox__stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: 0 var(--space-2);
+  touch-action: pan-y pinch-zoom;
+}
+
+.lightbox__media {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  max-width: calc(100% - 2 * var(--space-2));
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-s);
+  cursor: zoom-in;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+video.lightbox__media {
+  width: min(100%, 1200px);
+  background: #000;
+  cursor: default;
+}
+
+.lightbox__stage.is-zoomed {
+  display: block;
+  overflow: auto;
+  touch-action: auto;
+}
+
+.lightbox__stage.is-zoomed .lightbox__media {
+  position: static;
+  max-width: none;
+  max-height: none;
+  width: 200%;
+  cursor: zoom-out;
+}
+
+.lightbox__nav {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  width: 52px;
+  height: 52px;
+}
+
+.lightbox__nav--prev {
+  left: var(--space-3);
+}
+
+.lightbox__nav--next {
+  right: var(--space-3);
+}
+
+.lightbox__stage.is-zoomed .lightbox__nav {
+  position: fixed;
+}
+
+.lightbox__caption {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--gutter) max(var(--space-4), env(safe-area-inset-bottom));
+  text-align: center;
+}
+
+.lightbox__title {
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+}
+
+.lightbox__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1) var(--space-4);
+  color: var(--lb-ink-2);
+  font-size: var(--step--1);
+}
+
+.lightbox .progressive-image.is-missing {
+  color: var(--lb-ink-2);
+}
+
+@media (max-width: 640px) {
+  .lightbox__nav {
+    width: 40px;
+    height: 40px;
+    background: rgba(0, 0, 0, 0.35);
+  }
+
+  .lightbox__nav--prev {
+    left: var(--space-1);
+  }
+
+  .lightbox__nav--next {
+    right: var(--space-1);
+  }
+
+  .lightbox__action {
+    min-height: 34px;
+    padding-inline: 0.6rem;
+    font-size: var(--step--2);
+  }
+}

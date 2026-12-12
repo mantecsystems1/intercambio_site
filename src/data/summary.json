@@ -1,0 +1,277 @@
+{
+  "cities": [
+    {
+      "city": "boston",
+      "totalItems": 2689,
+      "photos": 2490,
+      "videos": 199,
+      "livePhotos": 215,
+      "firstDate": "2025-05-30T20:34:58",
+      "lastDate": "2025-06-28T16:37:01",
+      "categories": [
+        {
+          "name": "Começo",
+          "label": "Começo",
+          "slug": "comeco",
+          "count": 46,
+          "firstDate": "2025-05-30T20:34:58",
+          "lastDate": "2025-06-01T09:38:38"
+        },
+        {
+          "name": "Ruas de Boston",
+          "label": "Ruas de Boston",
+          "slug": "ruas-de-boston",
+          "count": 101,
+          "firstDate": "2025-05-31T14:36:25",
+          "lastDate": "2025-06-26T08:22:03"
+        },
+        {
+          "name": "Desembarque em Boston",
+          "label": "Desembarque em Boston",
+          "slug": "desembarque-em-boston",
+          "count": 21,
+          "firstDate": "2025-06-01T08:46:11",
+          "lastDate": "2025-06-01T14:02:43"
+        },
+        {
+          "name": "Primeiro Tratejo à escola",
+          "label": "Primeiro trajeto à escola",
+          "slug": "primeiro-tratejo-a-escola",
+          "count": 59,
+          "firstDate": "2025-06-01T14:02:53",
+          "lastDate": "2025-06-02T08:23:09"
+        },
+        {
+          "name": "EC College",
+          "label": "EC College",
+          "slug": "ec-college",
+          "count": 74,
+          "firstDate": "2025-06-02T08:58:34",
+          "lastDate": "2025-06-27T13:24:30"
+        },
+        {
+          "name": "Pier",
+          "label": "Pier",
+          "slug": "pier",
+          "count": 55,
+          "firstDate": "2025-06-03T15:33:16",
+          "lastDate": "2025-06-03T17:37:44"
+        },
+        {
+          "name": "Acomodações",
+          "label": "Acomodações",
+          "slug": "acomodacoes",
+          "count": 12,
+          "firstDate": "2025-06-04T07:15:05",
+          "lastDate": "2025-06-25T18:13:05"
+        },
+        {
+          "name": "Parque",
+          "label": "Parque",
+          "slug": "parque",
+          "count": 247,
+          "firstDate": "2025-06-04T15:48:04",
+          "lastDate": "2025-06-17T10:57:17.000Z"
+        },
+        {
+          "name": "diversas",
+          "label": "diversas",
+          "slug": "diversas",
+          "count": 29,
+          "firstDate": "2025-06-06T14:29:28",
+          "lastDate": "2025-06-13T14:45:41"
+        },
+        {
+          "name": "M.I.T",
+          "label": "M.I.T",
+          "slug": "m-i-t",
+          "count": 208,
+          "firstDate": "2025-06-09T07:35:51",
+          "lastDate": "2025-06-10T20:51:40"
+        },
+        {
+          "name": "Harvard",
+          "label": "Harvard",
+          "slug": "harvard",
+          "count": 913,
+          "firstDate": "2025-06-10T20:45:11",
+          "lastDate": "2025-06-18T21:30:57.000Z"
+        },
+        {
+          "name": "Cientistas Cristãos",
+          "label": "Cientistas Cristãos",
+          "slug": "cientistas-cristaos",
+          "count": 220,
+          "firstDate": "2025-06-10T21:57:56",
+          "lastDate": "2025-06-12T18:10:16"
+        },
+        {
+          "name": "Proximidades da escola",
+          "label": "Proximidades da escola",
+          "slug": "proximidades-da-escola",
+          "count": 13,
+          "firstDate": "2025-06-11T08:34:21",
+          "lastDate": "2025-06-11T12:52:18"
+        },
+        {
+          "name": "Videos",
+          "label": "Vídeos",
+          "slug": "videos",
+          "count": 127,
+          "firstDate": "2025-06-13T08:05:15",
+          "lastDate": "2025-06-28T16:37:01"
+        },
+        {
+          "name": "Memorial de Guerra",
+          "label": "Memorial de Guerra",
+          "slug": "memorial-de-guerra",
+          "count": 66,
+          "firstDate": "2025-06-13T15:05:42",
+          "lastDate": "2025-06-13T15:37:45"
+        },
+        {
+          "name": "Suprema Corte Michigan",
+          "label": "Suprema Corte Massachusetts",
+          "slug": "suprema-corte-michigan",
+          "count": 198,
+          "firstDate": "2025-06-20T13:01:17",
+          "lastDate": "2025-06-20T15:16:10"
+        },
+        {
+          "name": "Quincy Center",
+          "label": "Quincy Center",
+          "slug": "quincy-center",
+          "count": 58,
+          "firstDate": "2025-06-21T10:06:54",
+          "lastDate": "2025-06-21T14:15:40"
+        },
+        {
+          "name": "Freedom Trail",
+          "label": "Freedom Trail",
+          "slug": "freedom-trail",
+          "count": 217,
+          "firstDate": "2025-06-21T14:15:48",
+          "lastDate": "2025-06-21T16:51:48"
+        },
+        {
+          "name": "Igreja no Quincy",
+          "label": "Igreja no Quincy",
+          "slug": "igreja-no-quincy",
+          "count": 6,
+          "firstDate": "2025-06-22T18:57:00",
+          "lastDate": "2025-06-22T21:03:22"
+        },
+        {
+          "name": "Pizza em estabelecimento na John Adams",
+          "label": "Pizza em estabelecimento na John Adams",
+          "slug": "pizza-em-estabelecimento-na-john-adams",
+          "count": 19,
+          "firstDate": "2025-06-27T16:31:26",
+          "lastDate": "2025-06-27T16:44:42"
+        }
+      ]
+    },
+    {
+      "city": "newyork",
+      "totalItems": 1629,
+      "photos": 1538,
+      "videos": 91,
+      "livePhotos": 1043,
+      "firstDate": "2025-06-14T08:01:38",
+      "lastDate": "2025-06-15T16:17:48",
+      "categories": [
+        {
+          "name": "Viagem",
+          "label": "Viagem",
+          "slug": "viagem",
+          "count": 115,
+          "firstDate": "2025-06-14T08:01:38",
+          "lastDate": "2025-06-14T13:14:37"
+        },
+        {
+          "name": "Ponte",
+          "label": "Ponte",
+          "slug": "ponte",
+          "count": 124,
+          "firstDate": "2025-06-14T13:24:44",
+          "lastDate": "2025-06-14T14:28:03"
+        },
+        {
+          "name": "Memorial world Trade Center",
+          "label": "Memorial World Trade Center",
+          "slug": "memorial-world-trade-center",
+          "count": 155,
+          "firstDate": "2025-06-14T14:28:03",
+          "lastDate": "2025-06-14T17:18:32"
+        },
+        {
+          "name": "Estatua da Liberdade",
+          "label": "Estátua da Liberdade",
+          "slug": "estatua-da-liberdade",
+          "count": 202,
+          "firstDate": "2025-06-14T17:18:52",
+          "lastDate": "2025-06-14T19:09:54"
+        },
+        {
+          "name": "times square",
+          "label": "Times Square",
+          "slug": "times-square",
+          "count": 135,
+          "firstDate": "2025-06-14T19:26:30",
+          "lastDate": "2025-06-14T21:44:52"
+        },
+        {
+          "name": "Central Park",
+          "label": "Central Park",
+          "slug": "central-park",
+          "count": 355,
+          "firstDate": "2025-06-15T09:06:51",
+          "lastDate": "2025-06-15T16:17:48"
+        },
+        {
+          "name": "Downtown",
+          "label": "Downtown",
+          "slug": "downtown",
+          "count": 93,
+          "firstDate": "2025-06-15T10:48:04",
+          "lastDate": "2025-06-15T13:25:55"
+        },
+        {
+          "name": "Pier",
+          "label": "Pier",
+          "slug": "pier",
+          "count": 91,
+          "firstDate": "2025-06-15T13:38:20",
+          "lastDate": "2025-06-15T13:53:28"
+        },
+        {
+          "name": "Empire State Building",
+          "label": "Empire State Building",
+          "slug": "empire-state-building",
+          "count": 359,
+          "firstDate": "2025-06-15T14:31:19",
+          "lastDate": "2025-06-15T15:56:13"
+        }
+      ]
+    },
+    {
+      "city": "retorno",
+      "totalItems": 50,
+      "photos": 50,
+      "videos": 0,
+      "livePhotos": 23,
+      "firstDate": "2025-06-28T06:01:18",
+      "lastDate": "2025-06-29T18:06:49",
+      "categories": [
+        {
+          "name": "Retorno",
+          "label": "Retorno",
+          "slug": "retorno",
+          "count": 50,
+          "firstDate": "2025-06-28T06:01:18",
+          "lastDate": "2025-06-29T18:06:49"
+        }
+      ]
+    }
+  ]
+}

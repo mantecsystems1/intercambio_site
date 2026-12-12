@@ -1,13 +1,8 @@
-import Gallery from '../components/Gallery'
+import Gallery from '../components/gallery/Gallery'
+import { CITIES } from '../data/cities'
+
+const CITY = CITIES.find((city) => city.slug === 'boston')
 
 export default function Boston() {
-  return (
-    <Gallery
-      dataUrl="/data/boston/index.json"
-      title="Boston"
-      subtitle="Uma seleção de fotos e vídeos tirados durante meu período na cidade."
-      pageTitle="Intercâmbio | Boston"
-      showCategories
-    />
-  )
+  return <Gallery city={CITY} />
 }
