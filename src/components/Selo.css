@@ -1,0 +1,14 @@
+.selo {
+  display: block;
+  padding: 6px;
+  background: #fffdf8;
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-photo);
+  rotate: 4deg;
+}
+
+.selo img {
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius-m) - 3px);
+}
