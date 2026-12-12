@@ -46,6 +46,7 @@
 }
 
 .lightbox__counter {
+  white-space: nowrap;
   color: var(--lb-ink-2);
   font-size: var(--step--1);
   font-variant-numeric: tabular-nums;
@@ -55,8 +56,9 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  justify-content: flex-end;
+  justify-content: center;
   gap: var(--space-2);
+  margin-top: var(--space-2);
 }
 
 .lightbox__action {
@@ -213,6 +215,8 @@ video.lightbox__media {
   }
 
   .lightbox__action {
+    min-height: 34px;
     padding-inline: 0.6rem;
+    font-size: var(--step--2);
   }
 }

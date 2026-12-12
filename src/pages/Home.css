@@ -59,10 +59,18 @@
   font-variant-numeric: tabular-nums;
 }
 
-.hero__stats span + span::before {
-  content: '·';
-  margin-right: var(--space-4);
-  color: var(--accent-text);
+.hero__stats span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.hero__stats span::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 /* Entrada discreta, em cascata */

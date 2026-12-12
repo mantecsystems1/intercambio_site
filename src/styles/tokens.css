@@ -56,7 +56,7 @@
   --line-strong: rgba(31, 27, 22, 0.24);
   --placeholder: #e4d9c6;
   --header-bg: rgba(246, 241, 231, 0.86);
-  --overlay: rgba(16, 13, 10, 0.97);
+  --overlay: #0d0b09;
   --focus: #1f6b4a;
 
   --shadow-s: 0 1px 2px rgba(31, 27, 22, 0.1);
@@ -86,7 +86,7 @@
   --line-strong: rgba(237, 230, 216, 0.26);
   --placeholder: #2b2620;
   --header-bg: rgba(20, 18, 15, 0.84);
-  --overlay: rgba(8, 7, 6, 0.96);
+  --overlay: #0d0b09;
   --focus: #7fd1a4;
 
   --shadow-s: 0 1px 2px rgba(0, 0, 0, 0.4);

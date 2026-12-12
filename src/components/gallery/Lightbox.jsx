@@ -105,29 +105,11 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
         <p className="lightbox__counter" aria-live="polite">
           {formatNumber(index + 1)} / {formatNumber(total)}
         </p>
-        <div className="lightbox__actions">
-          {item.motion && !video ? (
-            <button
-              type="button"
-              className="lightbox__action"
-              aria-pressed={showMotion}
-              onClick={() => setShowMotion((value) => !value)}
-            >
-              {showMotion ? 'Ver foto' : 'Ver em movimento'}
-            </button>
-          ) : null}
-          <a className="lightbox__action" href={item.src} target="_blank" rel="noreferrer">
-            Abrir original
-          </a>
-          <a className="lightbox__action" href={item.src} download={item.filename || true}>
-            Baixar
-          </a>
           <button type="button" className="lightbox__close" onClick={onClose} aria-label="Fechar" autoFocus>
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path d="M6 6l12 12M18 6L6 18" />
             </svg>
           </button>
-        </div>
       </div>
 
       <div
@@ -190,15 +172,38 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
       </div>
 
       <div className="lightbox__caption">
-        <p className="lightbox__title">{title}</p>
+        <p className="lightbox__title">
+          {title === categoryLabel(item) ? <span aria-hidden="true">{categoryIcon(item.category)} </span> : null}
+          {title}
+        </p>
         <p className="lightbox__meta">
           {when ? <span>{when}</span> : null}
-          <span>
-            <span aria-hidden="true">{categoryIcon(item.category)} </span>
-            {categoryLabel(item)}
-          </span>
+          {title !== categoryLabel(item) ? (
+            <span>
+              <span aria-hidden="true">{categoryIcon(item.category)} </span>
+              {categoryLabel(item)}
+            </span>
+          ) : null}
           {item.device && item.device !== 'Desconhecido' ? <span>{item.device}</span> : null}
         </p>
+        <div className="lightbox__actions">
+            {item.motion && !video ? (
+              <button
+                type="button"
+                className="lightbox__action"
+                aria-pressed={showMotion}
+                onClick={() => setShowMotion((value) => !value)}
+              >
+                {showMotion ? 'Ver foto' : 'Ver em movimento'}
+              </button>
+            ) : null}
+            <a className="lightbox__action" href={item.src} target="_blank" rel="noreferrer">
+              Abrir original
+            </a>
+            <a className="lightbox__action" href={item.src} download={item.filename || true}>
+              Baixar
+            </a>
+        </div>
       </div>
     </dialog>
   )

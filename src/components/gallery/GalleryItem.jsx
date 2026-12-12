@@ -46,8 +46,12 @@ function GalleryItem({ item, onOpen, eager = false }) {
           </span>
         ) : null}
         {item.motion ? (
-          <span className="tile__badge" aria-hidden="true">
-            Live
+          <span className="tile__badge" title="Live Photo" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3" />
+              <circle cx="12" cy="12" r="6.5" />
+              <circle cx="12" cy="12" r="10" strokeDasharray="1.5 2.2" />
+            </svg>
           </span>
         ) : null}
       </button>

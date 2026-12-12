@@ -37,10 +37,18 @@
   font-variant-numeric: tabular-nums;
 }
 
-.gallery-header__stats span + span::before {
-  content: '·';
-  margin-right: var(--space-4);
-  color: var(--accent-text);
+.gallery-header__stats span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.gallery-header__stats span::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 .gallery-header__stats-placeholder {
@@ -321,15 +329,22 @@
   position: absolute;
   top: 6px;
   left: 6px;
-  padding: 0.1rem 0.45rem;
-  border-radius: var(--radius-pill);
-  background: rgba(16, 13, 10, 0.6);
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(16, 13, 10, 0.45);
   color: #fff;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   pointer-events: none;
+}
+
+.tile__badge svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
 }
 
 /* ---------- Rodapé da grade ---------- */
