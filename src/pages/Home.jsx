@@ -34,7 +34,12 @@ const TIMELINE = [
   { label: 'EC College', city: 'boston', slug: 'ec-college', date: categoryDate('boston', 'ec-college') },
   { label: 'Harvard e MIT', city: 'boston', slug: 'm-i-t', date: categoryDate('boston', 'm-i-t') },
   { label: 'New York', city: 'newyork', slug: null, date: byCity.newyork?.firstDate },
-  { label: 'Freedom Trail', city: 'boston', slug: 'freedom-trail', date: categoryDate('boston', 'freedom-trail') },
+  {
+    label: 'Freedom Trail',
+    city: 'boston',
+    slug: 'freedom-trail',
+    date: categoryDate('boston', 'freedom-trail'),
+  },
   { label: 'De volta ao Brasil', city: 'retorno', slug: null, date: byCity.retorno?.firstDate },
 ]
 
@@ -56,15 +61,13 @@ export default function Home() {
     <>
       <section className="hero container">
         <div className="hero__text">
-          <p className="kicker reveal">
-            Diário de intercâmbio · {FIRST?.slice(0, 4)}
-          </p>
+          <p className="kicker reveal">Diário de intercâmbio · {FIRST?.slice(0, 4)}</p>
           <h1 className="hero__title reveal">
             Meu intercâmbio <em>cultural</em>
           </h1>
           <p className="hero__lead reveal">
-            Uma breve jornada pelas minhas experiências em <strong>Boston</strong> e <strong>New York</strong>, duas
-            cidades que me inspiraram com sua história, arquitetura e energia.
+            Uma breve jornada pelas minhas experiências em <strong>Boston</strong> e <strong>New York</strong>
+            , duas cidades que me inspiraram com sua história, arquitetura e energia.
           </p>
           <div className="hero__cta reveal">
             <Link className="btn" to="/boston" data-city="boston">
@@ -119,7 +122,9 @@ export default function Home() {
                     {city.selo ? <Selo city={city.selo} className="destino__selo" sizes="96px" /> : null}
                   </div>
                   <div className="destino__body">
-                    {data ? <p className="destino__period">{formatPeriod(data.firstDate, data.lastDate)}</p> : null}
+                    {data ? (
+                      <p className="destino__period">{formatPeriod(data.firstDate, data.lastDate)}</p>
+                    ) : null}
                     <h3 className="destino__title">{city.name}</h3>
                     <p className="destino__teaser">{city.teaser}</p>
                     {data ? (

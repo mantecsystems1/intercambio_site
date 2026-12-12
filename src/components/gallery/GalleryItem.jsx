@@ -3,7 +3,8 @@ import ProgressiveImage from './ProgressiveImage'
 import { altText, aspectRatio, itemId } from '../../lib/gallery'
 import { imageCandidates } from '../../utils/imageCandidates'
 
-const canHover = typeof window !== 'undefined' && window.matchMedia?.('(hover: hover) and (pointer: fine)').matches
+const canHover =
+  typeof window !== 'undefined' && window.matchMedia?.('(hover: hover) and (pointer: fine)').matches
 
 function GalleryItem({ item, onOpen, eager = false }) {
   const [preview, setPreview] = useState(false)
@@ -24,7 +25,9 @@ function GalleryItem({ item, onOpen, eager = false }) {
       >
         {video ? (
           <span className="tile__video-cover" aria-hidden="true">
-            {preview ? <video className="tile__media" src={item.src} muted autoPlay loop playsInline /> : null}
+            {preview ? (
+              <video className="tile__media" src={item.src} muted autoPlay loop playsInline />
+            ) : null}
           </span>
         ) : (
           <ProgressiveImage

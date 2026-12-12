@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { NavLink, useLocation } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 import logoIcon from '../imagens/icones/logo-header.webp'
 import ThemeToggle from './ThemeToggle'
 import './Header.css'
@@ -13,10 +13,9 @@ const LINKS = [
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const { pathname } = useLocation()
+  const closeMenu = () => setMenuOpen(false)
 
-  // Fecha o menu ao navegar e com Esc.
-  useEffect(() => setMenuOpen(false), [pathname])
+  // Fecha o menu com Esc (e ao escolher um link, no onClick).
   useEffect(() => {
     if (!menuOpen) return undefined
     const onKey = (event) => event.key === 'Escape' && setMenuOpen(false)
@@ -27,7 +26,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container site-header__inner">
-        <NavLink to="/" className="site-header__logo">
+        <NavLink to="/" className="site-header__logo" onClick={closeMenu}>
           <img src={logoIcon} alt="" width="36" height="36" />
           <span>Intercâmbio - CPS</span>
         </NavLink>
@@ -56,6 +55,7 @@ export default function Header() {
               end={link.end}
               data-city={link.city}
               className={({ isActive }) => `site-nav__link ${isActive ? 'is-active' : ''}`}
+              onClick={closeMenu}
             >
               {link.label}
             </NavLink>

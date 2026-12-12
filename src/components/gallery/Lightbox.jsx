@@ -24,12 +24,15 @@ function preload(item) {
 export default function Lightbox({ items, index, total, hasMore, onLoadMore, onNavigate, onClose }) {
   const dialogRef = useRef(null)
   const pointerRef = useRef(null)
-  const [zoomed, setZoomed] = useState(false)
-  const [showMotion, setShowMotion] = useState(false)
+  // Zoom e Live Photo valem só para o item em que foram ligados.
+  const [zoomedId, setZoomedId] = useState(null)
+  const [motionId, setMotionId] = useState(null)
   const item = items[index]
   const prev = items[index - 1]
   const next = items[index + 1]
   const id = item ? itemId(item) : ''
+  const zoomed = zoomedId === id
+  const showMotion = motionId === id
 
   // Abre o diálogo e devolve o foco à miniatura ao desmontar.
   useEffect(() => {
@@ -45,10 +48,8 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
     // eslint-disable-next-line react-hooks/exhaustive-deps -- só na montagem/desmontagem
   }, [])
 
-  // Ao trocar de item: zera o zoom, pré-carrega vizinhos e pede mais itens perto do fim.
+  // Ao trocar de item: pré-carrega vizinhos e pede mais itens perto do fim.
   useEffect(() => {
-    setZoomed(false)
-    setShowMotion(false)
     preload(next)
     preload(prev)
     if (hasMore && index >= items.length - 3) onLoadMore()
@@ -98,18 +99,19 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
       }}
       onClick={(event) => {
         // Clique fora da mídia (no fundo) fecha.
-        if (event.target === event.currentTarget || event.target.classList.contains('lightbox__stage')) onClose()
+        if (event.target === event.currentTarget || event.target.classList.contains('lightbox__stage'))
+          onClose()
       }}
     >
       <div className="lightbox__top">
         <p className="lightbox__counter" aria-live="polite">
           {formatNumber(index + 1)} / {formatNumber(total)}
         </p>
-          <button type="button" className="lightbox__close" onClick={onClose} aria-label="Fechar" autoFocus>
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M6 6l12 12M18 6L6 18" />
-            </svg>
-          </button>
+        <button type="button" className="lightbox__close" onClick={onClose} aria-label="Fechar" autoFocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
       </div>
 
       <div
@@ -129,7 +131,10 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
             playsInline
             preload="metadata"
           >
-            <source src={video ? item.src : item.motion} type={getVideoMimeType(video ? item.src : item.motion)} />
+            <source
+              src={video ? item.src : item.motion}
+              type={getVideoMimeType(video ? item.src : item.motion)}
+            />
             Seu navegador não conseguiu reproduzir este vídeo.{' '}
             <a href={video ? item.src : item.motion}>Baixe o arquivo</a>.
           </video>
@@ -140,7 +145,7 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
             candidates={imageCandidates(item, 'medium')}
             alt={[title, categoryLabel(item), when].filter(Boolean).join(' · ')}
             decoding="async"
-            onDoubleClick={() => setZoomed((value) => !value)}
+            onDoubleClick={() => setZoomedId(zoomed ? null : id)}
             title="Clique duas vezes para ampliar"
           />
         )}
@@ -173,7 +178,9 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
 
       <div className="lightbox__caption">
         <p className="lightbox__title">
-          {title === categoryLabel(item) ? <span aria-hidden="true">{categoryIcon(item.category)} </span> : null}
+          {title === categoryLabel(item) ? (
+            <span aria-hidden="true">{categoryIcon(item.category)} </span>
+          ) : null}
           {title}
         </p>
         <p className="lightbox__meta">
@@ -187,22 +194,22 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
           {item.device && item.device !== 'Desconhecido' ? <span>{item.device}</span> : null}
         </p>
         <div className="lightbox__actions">
-            {item.motion && !video ? (
-              <button
-                type="button"
-                className="lightbox__action"
-                aria-pressed={showMotion}
-                onClick={() => setShowMotion((value) => !value)}
-              >
-                {showMotion ? 'Ver foto' : 'Ver em movimento'}
-              </button>
-            ) : null}
-            <a className="lightbox__action" href={item.src} target="_blank" rel="noreferrer">
-              Abrir original
-            </a>
-            <a className="lightbox__action" href={item.src} download={item.filename || true}>
-              Baixar
-            </a>
+          {item.motion && !video ? (
+            <button
+              type="button"
+              className="lightbox__action"
+              aria-pressed={showMotion}
+              onClick={() => setMotionId(showMotion ? null : id)}
+            >
+              {showMotion ? 'Ver foto' : 'Ver em movimento'}
+            </button>
+          ) : null}
+          <a className="lightbox__action" href={item.src} target="_blank" rel="noreferrer">
+            Abrir original
+          </a>
+          <a className="lightbox__action" href={item.src} download={item.filename || true}>
+            Baixar
+          </a>
         </div>
       </div>
     </dialog>

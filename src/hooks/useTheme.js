@@ -28,7 +28,9 @@ function applyTheme(theme) {
  * a escolha fica guardada em localStorage. O index.html aplica o tema antes da pintura.
  */
 export function useTheme() {
-  const [theme, setTheme] = useState(() => savedTheme() || document.documentElement.dataset.theme || systemTheme())
+  const [theme, setTheme] = useState(
+    () => savedTheme() || document.documentElement.dataset.theme || systemTheme()
+  )
 
   useEffect(() => {
     applyTheme(theme)

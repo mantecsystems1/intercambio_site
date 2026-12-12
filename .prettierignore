@@ -1,0 +1,9 @@
+dist
+media
+tmp
+node_modules
+public/data
+data
+data-source
+package-lock.json
+*.md

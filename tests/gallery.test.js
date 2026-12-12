@@ -22,7 +22,11 @@ test('lê o estado da URL com valores seguros', () => {
     pagina: 3,
     foto: 'IMG_1.JPG',
   })
-  assert.deepEqual(parseGalleryParams(new URLSearchParams('pagina=-2')), { categoria: null, pagina: 1, foto: null })
+  assert.deepEqual(parseGalleryParams(new URLSearchParams('pagina=-2')), {
+    categoria: null,
+    pagina: 1,
+    foto: null,
+  })
   assert.equal(parseGalleryParams(new URLSearchParams('pagina=abc')).pagina, 1)
   assert.equal(parseGalleryParams(new URLSearchParams('pagina=99999')).pagina, 999)
 })

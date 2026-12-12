@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useLayoutEffect, useRef } from 'react'
 
 const PREFIX = 'rolagem:'
 
@@ -27,9 +27,11 @@ function write(key, value) {
  */
 export function useScrollMemory(key, ready, { restore = true, fallback } = {}) {
   const restoreRef = useRef(restore)
-  restoreRef.current = restore
   const fallbackRef = useRef(fallback)
-  fallbackRef.current = fallback
+  useLayoutEffect(() => {
+    restoreRef.current = restore
+    fallbackRef.current = fallback
+  })
   const restoredRef = useRef(null)
 
   useEffect(() => {

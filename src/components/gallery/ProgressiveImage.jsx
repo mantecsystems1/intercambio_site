@@ -11,7 +11,11 @@ export default function ProgressiveImage({ candidates, alt, className = '', onFa
 
   if (!src) {
     return (
-      <span className={`progressive-image is-missing ${className}`} role="img" aria-label={alt || 'Imagem indisponível'}>
+      <span
+        className={`progressive-image is-missing ${className}`}
+        role="img"
+        aria-label={alt || 'Imagem indisponível'}
+      >
         Imagem indisponível
       </span>
     )

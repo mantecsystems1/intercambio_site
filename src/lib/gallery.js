@@ -88,7 +88,13 @@ export function aspectRatio(item) {
 
 /** Identificador do item usado em ?foto= (nome do arquivo). */
 export function itemId(item) {
-  return item.filename || String(item.src || '').split('/').pop() || ''
+  return (
+    item.filename ||
+    String(item.src || '')
+      .split('/')
+      .pop() ||
+    ''
+  )
 }
 
 export function categoryLabel(item) {
@@ -109,7 +115,9 @@ export function altText(item) {
   const title = cleanTitle(item)
   const label = categoryLabel(item)
   const date = formatDay(item.takenAt || item.date)
-  return [`${what}: ${title || label}`, title && title !== label ? label : null, date].filter(Boolean).join(' · ')
+  return [`${what}: ${title || label}`, title && title !== label ? label : null, date]
+    .filter(Boolean)
+    .join(' · ')
 }
 
 /**

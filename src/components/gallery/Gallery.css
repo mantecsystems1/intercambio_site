@@ -83,7 +83,13 @@
   scrollbar-width: none;
   overscroll-behavior-x: contain;
   scroll-padding-inline: var(--gutter);
-  mask-image: linear-gradient(90deg, transparent 0, #000 var(--gutter), #000 calc(100% - var(--gutter)), transparent 100%);
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0,
+    #000 var(--gutter),
+    #000 calc(100% - var(--gutter)),
+    transparent 100%
+  );
 }
 
 .gallery-filters__list::-webkit-scrollbar {
