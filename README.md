@@ -93,6 +93,8 @@ npm run build:data
 
 Depois, faça commit de `data-source/` e `public/data/`. Os detalhes da pipeline de mídia estão em
 [docs/plano-midia-workers.md](docs/plano-midia-workers.md) e [docs/operacao-midia.md](docs/operacao-midia.md).
+O resultado da revitalização (antes × depois, Lighthouse e capturas) está em
+[docs/relatorio-revitalizacao.md](docs/relatorio-revitalizacao.md).
 
 > O servidor de mídia hoje não envia `Access-Control-Allow-Origin`, então o navegador não consegue ler o
 > manifesto diretamente. Por isso a cópia do manifesto é aplicada no build.
