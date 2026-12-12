@@ -103,7 +103,17 @@ export const CATEGORY_ICONS = {
   'times square': '🌃',
   'Videos': '🎥',
   'Viagem': '✈️',
-  'Retorno': '🏠',
+  'Retorno': '🇧🇷',
+  'Ruas de Boston': '🚶',
+  'Primeiro Tratejo à escola': '🚌',
+  'Proximidades da escola': '📍',
+  'Quincy Center': '🏛️',
+  'Suprema Corte Michigan': '⚖️',
+  'Pizza em estabelecimento na John Adams': '🍕',
+}
+
+export function categoryIcon(name) {
+  return CATEGORY_ICONS[name] || '📷'
 }
 
 export const DEVICE_ICONS = {

@@ -1,12 +1,8 @@
-import Gallery from '../components/Gallery'
+import Gallery from '../components/gallery/Gallery'
+import { CITIES } from '../data/cities'
+
+const CITY = CITIES.find((city) => city.slug === 'retorno')
 
 export default function Retorno() {
-  return (
-    <Gallery
-      dataUrl="/data/retorno/index.json"
-      title="Volta para o Brasil"
-      subtitle="Uma seleção de fotos e vídeos tirados durante meu retorno ao Brasil."
-      pageTitle="Intercâmbio | Volta ao Brasil"
-    />
-  )
+  return <Gallery city={CITY} />
 }
