@@ -26,4 +26,6 @@ jobs:
         run: |
           docker pull ${{ secrets.DOCKER_USER }}/galeria-intercambio:latest
           cd ~/stacks/05-apps
-          docker stack deploy -c galerias.yml galerias
+          # --with-registry-auth e --resolve-image always fazem o Swarm consultar o
+          # Docker Hub e trocar o digest de :latest; sem isso o serviço fica na imagem antiga.
+          docker stack deploy --with-registry-auth --resolve-image always -c galerias.yml galerias
