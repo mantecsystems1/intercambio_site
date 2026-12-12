@@ -1,20 +1,17 @@
-import React from 'react'
-import ReactDOM from 'react-dom/client'
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import App from './App'
-import './index.css'
-import faviconSrc from './imagens/icones/favicon.png'
+import './styles/tokens.css'
+import './styles/base.css'
 
-const faviconLink = document.head.querySelector("link[rel~='icon']") || document.createElement('link')
-faviconLink.rel = 'icon'
-faviconLink.type = 'image/png'
-faviconLink.href = faviconSrc
-if (!faviconLink.parentElement) document.head.appendChild(faviconLink)
+// A galeria restaura a própria posição de rolagem (ver useScrollMemory).
+if ('scrollRestoration' in window.history) window.history.scrollRestoration = 'manual'
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
     <BrowserRouter>
       <App />
     </BrowserRouter>
-  </React.StrictMode>
+  </StrictMode>
 )
