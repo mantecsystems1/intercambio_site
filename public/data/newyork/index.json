@@ -1,8 +1,13 @@
 {
   "city": "newyork",
   "itemsPerPage": 20,
-  "totalItems": 2672,
-  "totalPages": 134,
+  "totalItems": 1629,
+  "photos": 1538,
+  "videos": 91,
+  "livePhotos": 1043,
+  "firstDate": "2025-06-14T08:01:38",
+  "lastDate": "2025-06-15T16:17:48",
+  "totalPages": 82,
   "pages": [
     {
       "page": 1,
@@ -412,267 +417,7 @@
     {
       "page": 82,
       "path": "/data/newyork/pages/page-82.json",
-      "count": 20
-    },
-    {
-      "page": 83,
-      "path": "/data/newyork/pages/page-83.json",
-      "count": 20
-    },
-    {
-      "page": 84,
-      "path": "/data/newyork/pages/page-84.json",
-      "count": 20
-    },
-    {
-      "page": 85,
-      "path": "/data/newyork/pages/page-85.json",
-      "count": 20
-    },
-    {
-      "page": 86,
-      "path": "/data/newyork/pages/page-86.json",
-      "count": 20
-    },
-    {
-      "page": 87,
-      "path": "/data/newyork/pages/page-87.json",
-      "count": 20
-    },
-    {
-      "page": 88,
-      "path": "/data/newyork/pages/page-88.json",
-      "count": 20
-    },
-    {
-      "page": 89,
-      "path": "/data/newyork/pages/page-89.json",
-      "count": 20
-    },
-    {
-      "page": 90,
-      "path": "/data/newyork/pages/page-90.json",
-      "count": 20
-    },
-    {
-      "page": 91,
-      "path": "/data/newyork/pages/page-91.json",
-      "count": 20
-    },
-    {
-      "page": 92,
-      "path": "/data/newyork/pages/page-92.json",
-      "count": 20
-    },
-    {
-      "page": 93,
-      "path": "/data/newyork/pages/page-93.json",
-      "count": 20
-    },
-    {
-      "page": 94,
-      "path": "/data/newyork/pages/page-94.json",
-      "count": 20
-    },
-    {
-      "page": 95,
-      "path": "/data/newyork/pages/page-95.json",
-      "count": 20
-    },
-    {
-      "page": 96,
-      "path": "/data/newyork/pages/page-96.json",
-      "count": 20
-    },
-    {
-      "page": 97,
-      "path": "/data/newyork/pages/page-97.json",
-      "count": 20
-    },
-    {
-      "page": 98,
-      "path": "/data/newyork/pages/page-98.json",
-      "count": 20
-    },
-    {
-      "page": 99,
-      "path": "/data/newyork/pages/page-99.json",
-      "count": 20
-    },
-    {
-      "page": 100,
-      "path": "/data/newyork/pages/page-100.json",
-      "count": 20
-    },
-    {
-      "page": 101,
-      "path": "/data/newyork/pages/page-101.json",
-      "count": 20
-    },
-    {
-      "page": 102,
-      "path": "/data/newyork/pages/page-102.json",
-      "count": 20
-    },
-    {
-      "page": 103,
-      "path": "/data/newyork/pages/page-103.json",
-      "count": 20
-    },
-    {
-      "page": 104,
-      "path": "/data/newyork/pages/page-104.json",
-      "count": 20
-    },
-    {
-      "page": 105,
-      "path": "/data/newyork/pages/page-105.json",
-      "count": 20
-    },
-    {
-      "page": 106,
-      "path": "/data/newyork/pages/page-106.json",
-      "count": 20
-    },
-    {
-      "page": 107,
-      "path": "/data/newyork/pages/page-107.json",
-      "count": 20
-    },
-    {
-      "page": 108,
-      "path": "/data/newyork/pages/page-108.json",
-      "count": 20
-    },
-    {
-      "page": 109,
-      "path": "/data/newyork/pages/page-109.json",
-      "count": 20
-    },
-    {
-      "page": 110,
-      "path": "/data/newyork/pages/page-110.json",
-      "count": 20
-    },
-    {
-      "page": 111,
-      "path": "/data/newyork/pages/page-111.json",
-      "count": 20
-    },
-    {
-      "page": 112,
-      "path": "/data/newyork/pages/page-112.json",
-      "count": 20
-    },
-    {
-      "page": 113,
-      "path": "/data/newyork/pages/page-113.json",
-      "count": 20
-    },
-    {
-      "page": 114,
-      "path": "/data/newyork/pages/page-114.json",
-      "count": 20
-    },
-    {
-      "page": 115,
-      "path": "/data/newyork/pages/page-115.json",
-      "count": 20
-    },
-    {
-      "page": 116,
-      "path": "/data/newyork/pages/page-116.json",
-      "count": 20
-    },
-    {
-      "page": 117,
-      "path": "/data/newyork/pages/page-117.json",
-      "count": 20
-    },
-    {
-      "page": 118,
-      "path": "/data/newyork/pages/page-118.json",
-      "count": 20
-    },
-    {
-      "page": 119,
-      "path": "/data/newyork/pages/page-119.json",
-      "count": 20
-    },
-    {
-      "page": 120,
-      "path": "/data/newyork/pages/page-120.json",
-      "count": 20
-    },
-    {
-      "page": 121,
-      "path": "/data/newyork/pages/page-121.json",
-      "count": 20
-    },
-    {
-      "page": 122,
-      "path": "/data/newyork/pages/page-122.json",
-      "count": 20
-    },
-    {
-      "page": 123,
-      "path": "/data/newyork/pages/page-123.json",
-      "count": 20
-    },
-    {
-      "page": 124,
-      "path": "/data/newyork/pages/page-124.json",
-      "count": 20
-    },
-    {
-      "page": 125,
-      "path": "/data/newyork/pages/page-125.json",
-      "count": 20
-    },
-    {
-      "page": 126,
-      "path": "/data/newyork/pages/page-126.json",
-      "count": 20
-    },
-    {
-      "page": 127,
-      "path": "/data/newyork/pages/page-127.json",
-      "count": 20
-    },
-    {
-      "page": 128,
-      "path": "/data/newyork/pages/page-128.json",
-      "count": 20
-    },
-    {
-      "page": 129,
-      "path": "/data/newyork/pages/page-129.json",
-      "count": 20
-    },
-    {
-      "page": 130,
-      "path": "/data/newyork/pages/page-130.json",
-      "count": 20
-    },
-    {
-      "page": 131,
-      "path": "/data/newyork/pages/page-131.json",
-      "count": 20
-    },
-    {
-      "page": 132,
-      "path": "/data/newyork/pages/page-132.json",
-      "count": 20
-    },
-    {
-      "page": 133,
-      "path": "/data/newyork/pages/page-133.json",
-      "count": 20
-    },
-    {
-      "page": 134,
-      "path": "/data/newyork/pages/page-134.json",
-      "count": 12
+      "count": 9
     }
   ],
   "categories": [
@@ -680,8 +425,13 @@
       "name": "Central Park",
       "label": "Central Park",
       "slug": "central-park",
-      "count": 662,
-      "totalPages": 34,
+      "count": 355,
+      "photos": 336,
+      "videos": 19,
+      "livePhotos": 307,
+      "firstDate": "2025-06-15T09:06:51",
+      "lastDate": "2025-06-15T16:17:48",
+      "totalPages": 18,
       "pages": [
         {
           "page": 1,
@@ -771,87 +521,7 @@
         {
           "page": 18,
           "path": "/data/newyork/categories/central-park/page-18.json",
-          "count": 20
-        },
-        {
-          "page": 19,
-          "path": "/data/newyork/categories/central-park/page-19.json",
-          "count": 20
-        },
-        {
-          "page": 20,
-          "path": "/data/newyork/categories/central-park/page-20.json",
-          "count": 20
-        },
-        {
-          "page": 21,
-          "path": "/data/newyork/categories/central-park/page-21.json",
-          "count": 20
-        },
-        {
-          "page": 22,
-          "path": "/data/newyork/categories/central-park/page-22.json",
-          "count": 20
-        },
-        {
-          "page": 23,
-          "path": "/data/newyork/categories/central-park/page-23.json",
-          "count": 20
-        },
-        {
-          "page": 24,
-          "path": "/data/newyork/categories/central-park/page-24.json",
-          "count": 20
-        },
-        {
-          "page": 25,
-          "path": "/data/newyork/categories/central-park/page-25.json",
-          "count": 20
-        },
-        {
-          "page": 26,
-          "path": "/data/newyork/categories/central-park/page-26.json",
-          "count": 20
-        },
-        {
-          "page": 27,
-          "path": "/data/newyork/categories/central-park/page-27.json",
-          "count": 20
-        },
-        {
-          "page": 28,
-          "path": "/data/newyork/categories/central-park/page-28.json",
-          "count": 20
-        },
-        {
-          "page": 29,
-          "path": "/data/newyork/categories/central-park/page-29.json",
-          "count": 20
-        },
-        {
-          "page": 30,
-          "path": "/data/newyork/categories/central-park/page-30.json",
-          "count": 20
-        },
-        {
-          "page": 31,
-          "path": "/data/newyork/categories/central-park/page-31.json",
-          "count": 20
-        },
-        {
-          "page": 32,
-          "path": "/data/newyork/categories/central-park/page-32.json",
-          "count": 20
-        },
-        {
-          "page": 33,
-          "path": "/data/newyork/categories/central-park/page-33.json",
-          "count": 20
-        },
-        {
-          "page": 34,
-          "path": "/data/newyork/categories/central-park/page-34.json",
-          "count": 2
+          "count": 15
         }
       ]
     },
@@ -859,8 +529,13 @@
       "name": "Downtown",
       "label": "Downtown",
       "slug": "downtown",
-      "count": 179,
-      "totalPages": 9,
+      "count": 93,
+      "photos": 92,
+      "videos": 1,
+      "livePhotos": 86,
+      "firstDate": "2025-06-15T10:48:04",
+      "lastDate": "2025-06-15T13:25:55",
+      "totalPages": 5,
       "pages": [
         {
           "page": 1,
@@ -885,27 +560,7 @@
         {
           "page": 5,
           "path": "/data/newyork/categories/downtown/page-5.json",
-          "count": 20
-        },
-        {
-          "page": 6,
-          "path": "/data/newyork/categories/downtown/page-6.json",
-          "count": 20
-        },
-        {
-          "page": 7,
-          "path": "/data/newyork/categories/downtown/page-7.json",
-          "count": 20
-        },
-        {
-          "page": 8,
-          "path": "/data/newyork/categories/downtown/page-8.json",
-          "count": 20
-        },
-        {
-          "page": 9,
-          "path": "/data/newyork/categories/downtown/page-9.json",
-          "count": 19
+          "count": 13
         }
       ]
     },
@@ -914,6 +569,11 @@
       "label": "Empire State Building",
       "slug": "empire-state-building",
       "count": 359,
+      "photos": 339,
+      "videos": 20,
+      "livePhotos": 0,
+      "firstDate": "2025-06-15T14:31:19",
+      "lastDate": "2025-06-15T15:56:13",
       "totalPages": 18,
       "pages": [
         {
@@ -1012,8 +672,13 @@
       "name": "Estatua da Liberdade",
       "label": "Estátua da Liberdade",
       "slug": "estatua-da-liberdade",
-      "count": 373,
-      "totalPages": 19,
+      "count": 202,
+      "photos": 187,
+      "videos": 15,
+      "livePhotos": 171,
+      "firstDate": "2025-06-14T17:18:52",
+      "lastDate": "2025-06-14T19:09:54",
+      "totalPages": 11,
       "pages": [
         {
           "page": 1,
@@ -1068,47 +733,7 @@
         {
           "page": 11,
           "path": "/data/newyork/categories/estatua-da-liberdade/page-11.json",
-          "count": 20
-        },
-        {
-          "page": 12,
-          "path": "/data/newyork/categories/estatua-da-liberdade/page-12.json",
-          "count": 20
-        },
-        {
-          "page": 13,
-          "path": "/data/newyork/categories/estatua-da-liberdade/page-13.json",
-          "count": 20
-        },
-        {
-          "page": 14,
-          "path": "/data/newyork/categories/estatua-da-liberdade/page-14.json",
-          "count": 20
-        },
-        {
-          "page": 15,
-          "path": "/data/newyork/categories/estatua-da-liberdade/page-15.json",
-          "count": 20
-        },
-        {
-          "page": 16,
-          "path": "/data/newyork/categories/estatua-da-liberdade/page-16.json",
-          "count": 20
-        },
-        {
-          "page": 17,
-          "path": "/data/newyork/categories/estatua-da-liberdade/page-17.json",
-          "count": 20
-        },
-        {
-          "page": 18,
-          "path": "/data/newyork/categories/estatua-da-liberdade/page-18.json",
-          "count": 20
-        },
-        {
-          "page": 19,
-          "path": "/data/newyork/categories/estatua-da-liberdade/page-19.json",
-          "count": 13
+          "count": 2
         }
       ]
     },
@@ -1116,8 +741,13 @@
       "name": "Memorial world Trade Center",
       "label": "Memorial World Trade Center",
       "slug": "memorial-world-trade-center",
-      "count": 290,
-      "totalPages": 15,
+      "count": 155,
+      "photos": 148,
+      "videos": 7,
+      "livePhotos": 135,
+      "firstDate": "2025-06-14T14:28:03",
+      "lastDate": "2025-06-14T17:18:32",
+      "totalPages": 8,
       "pages": [
         {
           "page": 1,
@@ -1157,42 +787,7 @@
         {
           "page": 8,
           "path": "/data/newyork/categories/memorial-world-trade-center/page-8.json",
-          "count": 20
-        },
-        {
-          "page": 9,
-          "path": "/data/newyork/categories/memorial-world-trade-center/page-9.json",
-          "count": 20
-        },
-        {
-          "page": 10,
-          "path": "/data/newyork/categories/memorial-world-trade-center/page-10.json",
-          "count": 20
-        },
-        {
-          "page": 11,
-          "path": "/data/newyork/categories/memorial-world-trade-center/page-11.json",
-          "count": 20
-        },
-        {
-          "page": 12,
-          "path": "/data/newyork/categories/memorial-world-trade-center/page-12.json",
-          "count": 20
-        },
-        {
-          "page": 13,
-          "path": "/data/newyork/categories/memorial-world-trade-center/page-13.json",
-          "count": 20
-        },
-        {
-          "page": 14,
-          "path": "/data/newyork/categories/memorial-world-trade-center/page-14.json",
-          "count": 20
-        },
-        {
-          "page": 15,
-          "path": "/data/newyork/categories/memorial-world-trade-center/page-15.json",
-          "count": 10
+          "count": 15
         }
       ]
     },
@@ -1200,7 +795,12 @@
       "name": "Pier",
       "label": "Pier",
       "slug": "pier",
-      "count": 92,
+      "count": 91,
+      "photos": 79,
+      "videos": 12,
+      "livePhotos": 1,
+      "firstDate": "2025-06-15T13:38:20",
+      "lastDate": "2025-06-15T13:53:28",
       "totalPages": 5,
       "pages": [
         {
@@ -1226,7 +826,7 @@
         {
           "page": 5,
           "path": "/data/newyork/categories/pier/page-5.json",
-          "count": 12
+          "count": 11
         }
       ]
     },
@@ -1234,8 +834,13 @@
       "name": "Ponte",
       "label": "Ponte",
       "slug": "ponte",
-      "count": 238,
-      "totalPages": 12,
+      "count": 124,
+      "photos": 116,
+      "videos": 8,
+      "livePhotos": 114,
+      "firstDate": "2025-06-14T13:24:44",
+      "lastDate": "2025-06-14T14:28:03",
+      "totalPages": 7,
       "pages": [
         {
           "page": 1,
@@ -1270,32 +875,7 @@
         {
           "page": 7,
           "path": "/data/newyork/categories/ponte/page-7.json",
-          "count": 20
-        },
-        {
-          "page": 8,
-          "path": "/data/newyork/categories/ponte/page-8.json",
-          "count": 20
-        },
-        {
-          "page": 9,
-          "path": "/data/newyork/categories/ponte/page-9.json",
-          "count": 20
-        },
-        {
-          "page": 10,
-          "path": "/data/newyork/categories/ponte/page-10.json",
-          "count": 20
-        },
-        {
-          "page": 11,
-          "path": "/data/newyork/categories/ponte/page-11.json",
-          "count": 20
-        },
-        {
-          "page": 12,
-          "path": "/data/newyork/categories/ponte/page-12.json",
-          "count": 18
+          "count": 4
         }
       ]
     },
@@ -1303,8 +883,13 @@
       "name": "times square",
       "label": "Times Square",
       "slug": "times-square",
-      "count": 256,
-      "totalPages": 13,
+      "count": 135,
+      "photos": 128,
+      "videos": 7,
+      "livePhotos": 121,
+      "firstDate": "2025-06-14T19:26:30",
+      "lastDate": "2025-06-14T21:44:52",
+      "totalPages": 7,
       "pages": [
         {
           "page": 1,
@@ -1339,37 +924,7 @@
         {
           "page": 7,
           "path": "/data/newyork/categories/times-square/page-7.json",
-          "count": 20
-        },
-        {
-          "page": 8,
-          "path": "/data/newyork/categories/times-square/page-8.json",
-          "count": 20
-        },
-        {
-          "page": 9,
-          "path": "/data/newyork/categories/times-square/page-9.json",
-          "count": 20
-        },
-        {
-          "page": 10,
-          "path": "/data/newyork/categories/times-square/page-10.json",
-          "count": 20
-        },
-        {
-          "page": 11,
-          "path": "/data/newyork/categories/times-square/page-11.json",
-          "count": 20
-        },
-        {
-          "page": 12,
-          "path": "/data/newyork/categories/times-square/page-12.json",
-          "count": 20
-        },
-        {
-          "page": 13,
-          "path": "/data/newyork/categories/times-square/page-13.json",
-          "count": 16
+          "count": 15
         }
       ]
     },
@@ -1377,8 +932,13 @@
       "name": "Viagem",
       "label": "Viagem",
       "slug": "viagem",
-      "count": 223,
-      "totalPages": 12,
+      "count": 115,
+      "photos": 113,
+      "videos": 2,
+      "livePhotos": 108,
+      "firstDate": "2025-06-14T08:01:38",
+      "lastDate": "2025-06-14T13:14:37",
+      "totalPages": 6,
       "pages": [
         {
           "page": 1,
@@ -1408,40 +968,10 @@
         {
           "page": 6,
           "path": "/data/newyork/categories/viagem/page-6.json",
-          "count": 20
-        },
-        {
-          "page": 7,
-          "path": "/data/newyork/categories/viagem/page-7.json",
-          "count": 20
-        },
-        {
-          "page": 8,
-          "path": "/data/newyork/categories/viagem/page-8.json",
-          "count": 20
-        },
-        {
-          "page": 9,
-          "path": "/data/newyork/categories/viagem/page-9.json",
-          "count": 20
-        },
-        {
-          "page": 10,
-          "path": "/data/newyork/categories/viagem/page-10.json",
-          "count": 20
-        },
-        {
-          "page": 11,
-          "path": "/data/newyork/categories/viagem/page-11.json",
-          "count": 20
-        },
-        {
-          "page": 12,
-          "path": "/data/newyork/categories/viagem/page-12.json",
-          "count": 3
+          "count": 15
         }
       ]
     }
   ],
-  "generatedAt": "2026-09-12T02:26:27.930Z"
+  "generatedAt": "2026-12-12T01:40:32.351Z"
 }

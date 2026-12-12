@@ -106,6 +106,91 @@ function replaceKnownLabels(value) {
   )
 }
 
+// Data real de captura, lida do nome do arquivo quando ele segue o padrão das câmeras:
+//   Samsung: 20250530_203458.jpg  ·  iPhone exportado: 25-06-14 08-01-38 3389.jpg
+// O campo "date" original costuma ser a data da cópia do arquivo (ex.: 2025-09-16).
+// Retorna "AAAA-MM-DDTHH:mm:ss" (hora local da câmera, sem fuso) ou ''.
+function takenAtFromFilename(filename) {
+  const name = String(filename || '')
+  let match = name.match(/(?:^|[^0-9])(20\d{2})(\d{2})(\d{2})_(\d{2})(\d{2})(\d{2})(?:[^0-9]|$)/)
+  if (!match) {
+    const short = name.match(/^(\d{2})-(\d{2})-(\d{2}) (\d{2})-(\d{2})-(\d{2})/)
+    if (short) match = [short[0], `20${short[1]}`, ...short.slice(2)]
+  }
+  if (!match) return ''
+  const [, y, mo, d, h, mi, se] = match
+  const date = new Date(Date.UTC(+y, +mo - 1, +d, +h, +mi, +se))
+  if (date.getUTCMonth() !== +mo - 1 || date.getUTCDate() !== +d || +h > 23 || +mi > 59 || +se > 59) return ''
+  return `${y}-${mo}-${d}T${h}:${mi}:${se}`
+}
+
+function takenAt(item) {
+  return takenAtFromFilename(item.filename) || String(item.date || '')
+}
+
+function mediaKey(item) {
+  return String(item.serverPath || '').replace(/\\/g, '/')
+}
+
+function baseKey(item) {
+  return (mediaKey(item) || String(item.src || '')).replace(/\.[^./]+$/, '').toLowerCase()
+}
+
+// O iPhone grava cada "Live Photo" como uma foto .jpg + um vídeo .mov curto com o mesmo nome.
+// O vídeo passa a ser o campo "motion" da foto, para não duplicar cada foto na grade.
+function mergeLivePhotos(items) {
+  const photos = new Map()
+  items.forEach((item) => {
+    if (!isVideo(item)) photos.set(baseKey(item), item)
+  })
+  const motions = new Map()
+  const result = []
+  items.forEach((item) => {
+    const photo = isVideo(item) ? photos.get(baseKey(item)) : null
+    if (photo) motions.set(photo, item.src)
+    else result.push(item)
+  })
+  return result.map((item) => (motions.has(item) ? { ...item, motion: motions.get(item) } : item))
+}
+
+function applyDimensions(item, dimensions) {
+  const size = dimensions?.[mediaKey(item)]
+  if (!Array.isArray(size) || !(size[0] > 0) || !(size[1] > 0)) return item
+  const [w, h] = size
+  const tw = Math.min(600, w)
+  return { ...item, w, h, tw, th: Math.round((h * tw) / w) }
+}
+
+function loadDimensions() {
+  const file = path.join(process.cwd(), 'data-source', 'dimensions.json')
+  if (!fs.existsSync(file)) return {}
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'))
+  } catch (error) {
+    console.warn(`dimensions.json inválido, ignorado: ${error.message}`)
+    return {}
+  }
+}
+
+function prepareItems(rawItems, dimensions = {}) {
+  return mergeLivePhotos(rawItems)
+    .map((item) => applyDimensions(item, dimensions))
+    .map((item) => ({ ...item, takenAt: takenAt(item) }))
+    .map((item, index) => ({ item, index }))
+    .sort((a, b) => (a.item.takenAt < b.item.takenAt ? -1 : a.item.takenAt > b.item.takenAt ? 1 : a.index - b.index))
+    .map(({ item }) => normalizeItem(item))
+}
+
+function dateRange(items) {
+  const dates = items.map((item) => item.takenAt).filter(Boolean).sort()
+  return { firstDate: dates[0] || null, lastDate: dates[dates.length - 1] || null }
+}
+
+function countTypes(items) {
+  const videos = items.filter(isVideo).length
+  return { photos: items.length - videos, videos, livePhotos: items.filter((item) => item.motion).length }
+}
+
 function writeJson(file, data) {
   fs.writeFileSync(file, `${JSON.stringify(data, null, 2)}\n`)
 }
@@ -132,7 +217,7 @@ function writePages(baseDir, city, items, getPath) {
   return { pages, totalPages }
 }
 
-function buildCity(sourceDir, city, sourceFile) {
+function buildCity(sourceDir, city, sourceFile, dimensions = {}) {
   const rawPath = fs.existsSync(path.join(process.cwd(), 'data-source', sourceFile))
     ? path.join(process.cwd(), 'data-source', sourceFile)
     : path.join(sourceDir, sourceFile)
@@ -145,7 +230,7 @@ function buildCity(sourceDir, city, sourceFile) {
   cleanDir(cityDir)
 
   const raw = JSON.parse(fs.readFileSync(rawPath, 'utf8'))
-  const items = (raw.items || []).map(normalizeItem)
+  const items = prepareItems(raw.items || [], dimensions)
 
   const allPages = writePages(sourceDir, city, items, (page) => pagePath(city, page))
   const categoryMap = new Map()
@@ -169,6 +254,8 @@ function buildCity(sourceDir, city, sourceFile) {
         label: CATEGORY_LABELS[name] || name,
         slug,
         count: categoryItems.length,
+        ...countTypes(categoryItems),
+        ...dateRange(categoryItems),
         totalPages: categoryPages.totalPages,
         pages: categoryPages.pages,
       }
@@ -179,6 +266,8 @@ function buildCity(sourceDir, city, sourceFile) {
     city,
     itemsPerPage: ITEMS_PER_PAGE,
     totalItems: items.length,
+    ...countTypes(items),
+    ...dateRange(items),
     totalPages: allPages.totalPages,
     pages: allPages.pages,
     categories,
@@ -186,12 +275,43 @@ function buildCity(sourceDir, city, sourceFile) {
   })
 
   console.log(`${city}: ${items.length} itens, ${allPages.totalPages} páginas, ${categories.length} categorias`)
+  return summarizeCity(city, items, categories)
+}
+
+// Resumo pequeno usado pela Home (contadores, período e principais categorias).
+function summarizeCity(city, items, categories) {
+  return {
+    city,
+    totalItems: items.length,
+    ...countTypes(items),
+    ...dateRange(items),
+    categories: categories
+      .slice()
+      .sort((a, b) => String(a.firstDate).localeCompare(String(b.firstDate)) || b.count - a.count)
+      .map(({ name, label, slug, count, firstDate, lastDate }) => ({ name, label, slug, count, firstDate, lastDate })),
+  }
 }
 
 function main() {
   const sourceDir = path.join(process.cwd(), 'public', 'data')
-  CITY_FILES.forEach((city) => buildCity(sourceDir, city.key, city.source))
+  const dimensions = loadDimensions()
+  const cities = CITY_FILES.map((city) => buildCity(sourceDir, city.key, city.source, dimensions)).filter(Boolean)
+  const summaryFile = path.join(process.cwd(), 'src', 'data', 'summary.json')
+  ensureDir(path.dirname(summaryFile))
+  writeJson(summaryFile, { cities })
 }
 
 if (require.main === module) main()
+
+module.exports = {
+  takenAtFromFilename,
+  mergeLivePhotos,
+  applyDimensions,
+  prepareItems,
+  dateRange,
+  countTypes,
+  summarizeCity,
+  slugify,
+  normalizeItem,
+}
 
