@@ -71,6 +71,20 @@ export function resolveMediaUrls(items, mediaBaseUrl, manifest) {
   })
 }
 
+/**
+ * URL segura para usar em href: aceita só endereços relativos, http: e https:. Qualquer outro
+ * esquema (javascript:, data: etc.) vira undefined, e o React deixa o link sem href.
+ */
+export function safeHref(url) {
+  if (typeof url !== 'string' || url.trim() === '') return undefined
+  try {
+    const { protocol } = new URL(url, 'https://base.invalid/')
+    return protocol === 'https:' || protocol === 'http:' ? url : undefined
+  } catch {
+    return undefined
+  }
+}
+
 export function getVideoMimeType(src) {
   if (!src) return 'video/mp4'
   const ext = (src.split('?')[0].split('.').pop() || '').toLowerCase()
