@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import ProgressiveImage from './ProgressiveImage'
 import { categoryLabel, cleanTitle, formatDateTime, formatNumber, itemId } from '../../lib/gallery'
-import { categoryIcon, getVideoMimeType } from '../../utils/mediaUrl'
+import { categoryIcon, getVideoMimeType, safeHref } from '../../utils/mediaUrl'
 import { imageCandidates } from '../../utils/imageCandidates'
 import './Lightbox.css'
 
@@ -136,7 +136,7 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
               type={getVideoMimeType(video ? item.src : item.motion)}
             />
             Seu navegador não conseguiu reproduzir este vídeo.{' '}
-            <a href={video ? item.src : item.motion}>Baixe o arquivo</a>.
+            <a href={safeHref(video ? item.src : item.motion)}>Baixe o arquivo</a>.
           </video>
         ) : (
           <ProgressiveImage
@@ -204,10 +204,10 @@ export default function Lightbox({ items, index, total, hasMore, onLoadMore, onN
               {showMotion ? 'Ver foto' : 'Ver em movimento'}
             </button>
           ) : null}
-          <a className="lightbox__action" href={item.src} target="_blank" rel="noreferrer">
+          <a className="lightbox__action" href={safeHref(item.src)} target="_blank" rel="noreferrer">
             Abrir original
           </a>
-          <a className="lightbox__action" href={item.src} download={item.filename || true}>
+          <a className="lightbox__action" href={safeHref(item.src)} download={item.filename || true}>
             Baixar
           </a>
         </div>

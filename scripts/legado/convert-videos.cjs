@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
+const { execSync, execFileSync } = require('child_process');
 
 // Caminho das mídias
 const MEDIA_PATH = 'C:\\Users\\lemuel\\Desktop\\wordpress\\projetos Intercâmbio\\fotos Intercambio';
@@ -33,7 +33,9 @@ function convertVideo(filePath) {
     try {
         // Converte para H.264 MP4 (compatível com web)
         // -movflags +faststart: Permite que o vídeo comece a tocar antes de baixar tudo
-        execSync(`ffmpeg -i "${filePath}" -vcodec libx264 -acodec aac -movflags +faststart "${newPath}"`, { stdio: 'inherit' });
+        // execFileSync passa os caminhos como argumentos, sem shell: aspas ou $() no nome do
+        // arquivo não viram comandos.
+        execFileSync('ffmpeg', ['-i', filePath, '-vcodec', 'libx264', '-acodec', 'aac', '-movflags', '+faststart', newPath], { stdio: 'inherit' });
         console.log('✓ Convertido com sucesso\n');
     } catch (e) {
         console.error(`❌ Erro ao converter ${path.basename(filePath)}:`, e.message);
